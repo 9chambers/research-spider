@@ -111,8 +111,21 @@ def _num(s):
         return None
 
 
+def window_datasets(families):
+    """The newest COMPLETE FORWARD dataset for each (family, EDGAR day) collected so far."""
+    best = {}
+    for m in research.manifests(research.RESEARCH_DIR):
+        if m["family"] in families and m["environment"] == "FORWARD" and m["status"] == "COMPLETE":
+            for d in m.get("index_dates") or []:
+                k = (m["family"], d)
+                if k not in best or m["created_at"] > best[k]["created_at"]:
+                    best[k] = m
+    return [{"family": f, "day": d, "dataset": m["dataset_id"], "events": m["record_count"],
+             "quarantined": m["quarantine_count"]} for (f, d), m in sorted(best.items())]
+
+
 def summarize(rows):
-    """Findings from the datasets this run produced (filings as filed; no prices joined, no returns)."""
+    """Findings from the given datasets (filings as filed; no prices joined, no returns)."""
     seen, out = set(), {"INS": {"purchases": [], "sales": [], "filings": 0}, "ACT": [], "13F": []}
     for r in rows:
         did = r.get("dataset")
@@ -150,22 +163,29 @@ def summarize(rows):
 
 def report(started, minutes, families, rows):
     REPORTS.mkdir(parents=True, exist_ok=True)
-    s = summarize(rows)
+    collected = window_datasets(families)
+    s = summarize(collected)
     stamp = started.strftime("%Y%m%dT%H%M%SZ")
     pending = {f: [d.isoformat() for d in todo(f)] for f in families}
+    last = {}
+    for r in rows:  # one row per (family, day): the last attempt, with how many attempts it took
+        k = (r["family"], r["day"])
+        last[k] = r | {"attempts": last.get(k, {}).get("attempts", 0) + 1}
     data = {"started_at": started.isoformat(timespec="seconds"), "finished_at": spider.now_iso(), "minutes": minutes,
-            "families": list(families), "jobs": rows, "pending_days": pending, "findings": s,
+            "families": list(families), "jobs": rows, "collected": collected, "pending_days": pending, "findings": s,
             "rules": "FORWARD window only; holdout sealed; values are as filed (shares x price), not returns"}
     jpath = REPORTS / f"auto-{stamp}.json"
     spider.atomic_write(jpath, json.dumps(data, indent=1))
     ins = s["INS"]
     md = [f"# Spider autopilot report {started:%Y-%m-%d %H:%M} UTC", "",
           f"Ran {minutes:.0f} min · families {', '.join(families)} · FORWARD window only (holdout sealed) · "
-          f"facts as filed, no prices joined, no returns.", "", "## Jobs", "",
-          "| family | EDGAR day | status | events | quarantined | dataset |", "|---|---|---|---|---|---|"]
-    md += [f"| {r['family']} | {r['day']} | {r['dataset_status'] or r['status']}"
-           f"{'' if r['published'] else ' (index not yet published)'} | {r['events']} | {r['quarantined']} | "
-           f"`{r['dataset'] or '-'}` |" for r in rows] or ["| - | - | nothing new | | | |"]
+          f"facts as filed, no prices joined, no returns.", "", "## This run", "",
+          "| family | EDGAR day | result | attempts | events | quarantined |", "|---|---|---|---|---|---|"]
+    md += [f"| {r['family']} | {r['day']} | {'collected' if r['published'] else 'index not published yet'} | "
+           f"{r['attempts']} | {r['events']} | {r['quarantined']} |" for r in last.values()] or ["| - | - | nothing new | | | |"]
+    md += ["", "## FORWARD window collected so far (findings below cover all of it)", "",
+           "| family | EDGAR day | events | quarantined | dataset |", "|---|---|---|---|---|"]
+    md += [f"| {c['family']} | {c['day']} | {c['events']} | {c['quarantined']} | `{c['dataset']}` |" for c in collected]
     md += ["", "Still pending (EDGAR has not published these daily indexes yet): " +
            ("; ".join(f"{f}: {', '.join(v)}" for f, v in pending.items() if v) or "none"), ""]
     if "INS" in families:

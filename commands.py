@@ -319,9 +319,9 @@ def _install(a, prof):
     print(f"installed {bin_}\ninstalled {comp}  (add to ~/.zshrc: fpath=(~/.zsh/completions $fpath); autoload -U compinit; compinit)")
     if shutil.which("systemctl") and not a.no_services:
         subprocess.run(["systemctl", "--user", "daemon-reload"], check=False)
-        subprocess.run(["systemctl", "--user", "enable", "--now", "spider-monitor.service", "spider-watchdog.timer"],
+        subprocess.run(["systemctl", "--user", "enable", "--now", "spider-monitor.service", "spider-watchdog.timer", "spider-auto.timer"],
                        check=False)
-        print("enabled spider-monitor.service and spider-watchdog.timer (systemctl --user status spider-monitor)")
+        print("enabled spider-monitor.service, spider-watchdog.timer and spider-auto.timer (daily 04:30 UTC) (systemctl --user status spider-monitor)")
     return 0
 
 

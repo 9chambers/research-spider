@@ -1,0 +1,11 @@
+[Unit]
+Description=Research Spider autopilot: collect FORWARD INS/ACT/13F filings for the lab, write a report
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=@ROOT@
+EnvironmentFile=-%h/.config/spider/env
+ExecStart=@ROOT@/.venv/bin/python @ROOT@/cli.py auto --minutes 45 --poll 10
+TimeoutStartSec=1h
+KillSignal=SIGTERM

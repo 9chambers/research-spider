@@ -658,3 +658,21 @@ def test_resume_without_child_metadata_rereads_index(edgar, tmp_path):
     again.finalize()
     evs, quar, man = events(again)
     assert len(evs) == 2 and man["status"] == "COMPLETE"
+
+
+def test_recent_day_without_published_index_is_incomplete(edgar, monkeypatch):
+    """EDGAR publishes a day's index that evening: a dataset built before then must not claim the day."""
+    import datetime as dt
+    site, run = edgar
+
+    class Clock(dt.datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return dt.datetime(2015, 11, 30, 18, 0, tzinfo=dt.timezone.utc)
+    monkeypatch.setattr(research, "datetime", Clock)
+    acq = run("INS", start="20151130")  # a Monday; the quarter listing has no form.20151130.idx yet
+    _, _, man = events(acq)
+    assert man["status"] == "INCOMPLETE" and man["record_count"] == 0
+    assert any("2015-11-30 not published yet" in (m["reason"] or "") for m in man["missing"])
+    acq = run("INS")  # 2015-11-27 is three days before the clock: published, complete
+    assert events(acq)[2]["status"] == "COMPLETE"

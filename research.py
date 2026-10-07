@@ -26,7 +26,7 @@ import shutil
 import sys
 import tempfile
 from collections import Counter, deque
-from datetime import date, datetime
+from datetime import date, datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -335,6 +335,15 @@ def build_dataset(acq):
     quarantine.sort(key=lambda q: json.dumps(q, sort_keys=True))
     missing = [{"url": u, "state": p["state"], "reason": p.get("reason") or p.get("status")}
                for u, p in acq.pages.items() if p["state"] not in ("completed", "redirect-target")]
+    # EDGAR publishes a day's index late that evening: a recent business day without one is not yet
+    # available, so the dataset cannot claim it. Older business days without an index were closures.
+    read = {p["meta"]["index_date"] for p in acq.pages.values() if p.get("meta") and p.get("depth") == 1}
+    today = datetime.now(timezone.utc).date()
+    d = acq.window[0]
+    while d <= acq.window[1]:
+        if (today - d).days <= 2 and acq.adapter.business_day(d) and d.isoformat() not in read:
+            missing.append({"url": None, "state": "unpublished", "reason": f"EDGAR daily index for {d} not published yet"})
+        d = date.fromordinal(d.toordinal() + 1)
     status = "COMPLETE" if not missing and not torn and acq.status == "completed" else "INCOMPLETE"
     ev_b, q_b = _jsonl(events), _jsonl(quarantine)
     start, end = acq.window
