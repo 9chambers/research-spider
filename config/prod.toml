@@ -1,0 +1,11 @@
+# Long-running / scheduled use (systemd timers, recrawls).
+data_dir = "data/spider"
+monitor_host = "0.0.0.0"
+monitor_port = 8765
+workers = 8
+delay = 1.0
+depth = 3
+max_pages = 5000
+minutes = 240
+min_free_gb = 20
+stall_minutes = 15

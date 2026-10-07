@@ -10,6 +10,9 @@ BLOCKED_HOSTNAMES = {"localhost", "metadata", "metadata.google.internal", "insta
 BLOCKED_SUFFIXES = (".localhost", ".local", ".internal", ".localdomain", ".home.arpa")
 _UNRESERVED = set("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-._~")
 _SAFE = "%/:=&?~+!$,;'@()*[]"  # left as-is by quote(); existing %XX escapes survive
+# Query keys that only track the visitor or carry a session: removed when strip_tracking is on.
+TRACKING = re.compile(r"^(utm_\w+|gclid|gbraid|wbraid|fbclid|msclkid|dclid|yclid|mc_cid|mc_eid|_hsenc|_hsmi|"
+                      r"ref_src|igshid|si|jsessionid|phpsessid|sid|sessionid|session_id|aspsessionid\w*|s_cid)$", re.I)
 
 
 class Blocked(Exception):
@@ -42,12 +45,18 @@ def _remove_dots(path):
     return res or "/"
 
 
-def normalize(url, base=None):
+def strip_query(query):
+    keep = [kv for kv in query.split("&") if kv and not TRACKING.match(kv.split("=", 1)[0])]
+    return "&".join(keep)
+
+
+def normalize(url, base=None, strip_tracking=False):
     """Canonical form used for dedup. Raises Blocked for non-http(s), userinfo, bad host or port.
 
     Drops the fragment, lowercases scheme/host, drops default ports, resolves dot segments, normalises
     percent-encoding, and maps an empty path to "/". Query order and other trailing slashes are kept:
-    rewriting those can change what the server returns.
+    rewriting those can change what the server returns. strip_tracking also removes tracking and
+    session parameters (TRACKING) and ;jsessionid-style path parameters.
     """
     url = (url or "").strip()
     if base:
@@ -75,6 +84,9 @@ def normalize(url, base=None):
         netloc += f":{port}"
     path = _norm_pct(quote(_remove_dots(p.path or "/"), safe=_SAFE))
     query = _norm_pct(quote(p.query, safe=_SAFE))
+    if strip_tracking:
+        path = re.sub(r";(jsessionid|phpsessid|sid)=[^/;?]*", "", path, flags=re.I)
+        query = strip_query(query)
     return urlunsplit((scheme, netloc, path, query, ""))
 
 

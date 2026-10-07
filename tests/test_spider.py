@@ -321,8 +321,9 @@ def test_rate_limit_spacing(site, tmp_path):
     site.page("/b", "B")
     sp = make(site, tmp_path, delay=0.3)
     sp.run()
-    times = [t for _, t in site.hits]
-    assert len(times) == 4 and all(b - a >= 0.29 for a, b in zip(times, times[1:]))
+    times = [t for _, t in site.hits]  # robots.txt, the /sitemap.xml probe (v3), then 3 pages
+    assert [p for p, _ in site.hits][:2] == ["/robots.txt", "/sitemap.xml"]
+    assert len(times) == 5 and all(b - a >= 0.29 for a, b in zip(times, times[1:]))
 
 
 def test_429_retry_after(site, tmp_path):

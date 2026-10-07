@@ -1,0 +1,16 @@
+# Retention for `spider clean` (dry run unless --yes). 0 days = keep forever.
+# Never deleted by clean, whatever this file says: research raw blobs, research datasets, crawl state, manifests.
+[default]
+logs_days = 90
+exports_days = 30
+warc_days = 0
+extracted_days = 0
+raw_days = 0
+records_days = 0
+
+# Per-site overrides, keyed by the site folder name under data/spider/:
+# [sites."quotes.toscrape.com"]
+# raw_days = 30
+
+# Site names or crawl ids that clean must never touch.
+legal_hold = []

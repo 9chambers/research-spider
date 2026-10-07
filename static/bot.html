@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ResearchSpider · about this crawler</title>
+<style>body{max-width:44rem;margin:2rem auto;padding:0 1rem;font:16px/1.6 system-ui,sans-serif;color:#222;background:#fff}
+@media (prefers-color-scheme:dark){body{color:#ddd;background:#111}} code{font-size:.9em}</style></head>
+<body>
+<h1>ResearchSpider</h1>
+<p>If you see <code>ResearchSpider/3.x</code> in your logs, that is a small personal research crawler run by one person.</p>
+<ul>
+<li>It reads and obeys <code>robots.txt</code>, including <code>Crawl-delay</code>. To block it:
+<pre>User-agent: ResearchSpider
+Disallow: /</pre></li>
+<li>It sends at most one request at a time to your site by default, waits at least one second between requests,
+and slows down further when your server slows down or answers 429/503 (it honours <code>Retry-After</code>).</li>
+<li>It uses conditional requests (<code>If-None-Match</code> / <code>If-Modified-Since</code>), so unchanged pages cost you a 304.</li>
+<li>It never submits forms, never follows logins unless the operator has an account there, and never fetches private network addresses.</li>
+</ul>
+<p>Contact: the address in the <code>User-Agent</code> or <code>From</code> header of its requests.</p>
+</body></html>

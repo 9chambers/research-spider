@@ -1,0 +1,24 @@
+#compdef spider
+# zsh completion for the Research Spider CLI
+_spider_ids() { local -a ids; ids=(${(f)"$(ls -1 ${SPIDER_DATA:-@ROOT@/data/spider}/*/state/*.json 2>/dev/null | xargs -n1 basename 2>/dev/null | sed 's/\.json$//')"}); _describe 'crawl' ids }
+_spider() {
+  local -a cmds
+  cmds=(crawl:'crawl sites' sec:'SEC filings' status:'list crawls' resume:'continue a crawl' stop:'stop a crawl'
+        pause:'pause a crawl' continue:'continue a paused crawl' export:'export a crawl or dataset'
+        search:'full-text search' index:'rebuild search index' recrawl:'re-check due pages' datasets:'catalogue'
+        verify:'verify datasets' trace:'trace an event' lineage:'dataset lineage' link:'link entities'
+        entities:'company table' monitor:'start monitor' open:'open monitor' worker:'remote worker'
+        watchdog:'alerts' clean:'retention' backup:'encrypted backup' restore-test:'test a backup'
+        backup-key:'store backup passphrase' login:'store site credential' key:'API keys' doctor:'check setup'
+        check:'tests/lint/types/audit' install:'install command and services')
+  if (( CURRENT == 2 )); then _describe 'command' cmds; return; fi
+  case $words[2] in
+    resume|stop|pause|continue|status) _spider_ids ;;
+    export) (( CURRENT == 3 )) && _spider_ids || _values format json jsonl csv graph warc parquet ;;
+    sec) _values family INS ACT 13F ;;
+    key) _values action add list rm ;;
+    entities) _values action refresh lookup ;;
+    backup|restore-test) _files ;;
+  esac
+}
+_spider "$@"

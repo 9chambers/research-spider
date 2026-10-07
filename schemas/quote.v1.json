@@ -1,0 +1,4 @@
+{"type": "object", "required": ["text", "author"],
+ "properties": {"text": {"type": "string", "minLength": 1}, "author": {"type": "string"},
+                "tags": {"type": "array", "items": {"type": "string"}}, "link": {"type": ["string", "null"]}},
+ "additionalProperties": false}

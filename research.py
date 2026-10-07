@@ -17,6 +17,7 @@ The spider supplies evidence; the quant lab decides what it means. Nothing here 
 labels events, or tunes anything.
 """
 import argparse
+import dataclasses
 import hashlib
 import json
 import os
@@ -25,7 +26,7 @@ import shutil
 import sys
 import tempfile
 from collections import Counter, deque
-from datetime import date, datetime, timezone
+from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -184,6 +185,9 @@ class Acquisition(spider.Spider):
             ("documents", "raw_bytes", "parsed", "validated", "quarantined", "parse_errors"), 0)
         self.recent = deque(r.get("recent", []), maxlen=25)
         self.dataset = r.get("dataset")
+        # The adapter drives the frontier and the raw archive is the evidence: crawl-only features stay off.
+        cfg = dataclasses.replace(cfg, sitemaps=False, conditional=False, near_dup=-1, strip_tracking=False,
+                                  rules=False, index=False, warc=False, render=False, http2=False, seeds=[])
         super().__init__(cfg, data_dir, resume_state, live, seeds=self.adapter.seeds(job["family"], *self.window))
         for u, p in list(self.pages.items()):  # state saved before metadata existed: re-read the index instead
             if p["state"] == "queued" and p.get("source") and "meta" not in p and p["source"] in self.pages:
@@ -313,7 +317,7 @@ def build_dataset(acq):
         key = rec.get("event_id") or f"parse-error|{rec.get('source_url')}|{rec.get('filing_id')}|{rec.get('error')}"
         groups.setdefault(key, []).append(rec)
     events, quarantine, dup_identical = [], [], 0
-    for key, recs in groups.items():
+    for recs in groups.values():
         if len({r.get("raw_sha256") for r in recs}) > 1:
             quarantine += [{"reasons": ["duplicate: same event_id parsed from different raw documents"], "record": r}
                            for r in recs]
@@ -357,6 +361,7 @@ def build_dataset(acq):
                   "quarantine.jsonl": {"sha256": _sha(q_b), "bytes": len(q_b), "records": len(quarantine)}},
         "parsed": {"path": str(parsed_path.relative_to(root)), "sha256": _sha(parsed_bytes)},
         "parser_version": acq.adapter.PARSER_VERSION, "schema_version": acq.adapter.SCHEMA_VERSION,
+        "code": spider.code_version(),  # lineage; not part of the content-addressed dataset id
         "time_basis": "see each event's time_basis; null timestamps are unknown, never estimated",
         "firewall": {"environment": job["environment"], "calendar": cal[job["environment"]],
                      "sealed": {e: cal[e] for e in cal["sealed"]}, "sources": cal["sources"]},
@@ -568,7 +573,7 @@ def main(argv=None):
             cfg.max_pages, cfg.max_runtime = a.max_pages or cfg.max_pages, a.max_runtime or cfg.max_runtime
             acq = Acquisition(state["research"]["job"], cfg, resume_state=state, live=False if a.plain else None)
     except Refused as e:
-        raise SystemExit(f"REFUSED by the research firewall\nReason: {e}")
+        raise SystemExit(f"REFUSED by the research firewall\nReason: {e}") from None
     spider.run_cli(acq, a.monitor, resumed=a.cmd == "resume")
     acq.finalize()
     if acq.dataset:

@@ -1,0 +1,16 @@
+[Unit]
+Description=Research Spider web monitor (LAN, read-only + token-guarded controls)
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=@ROOT@
+EnvironmentFile=-%h/.config/spider/env
+ExecStart=@ROOT@/.venv/bin/python @ROOT@/monitor.py
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=default.target

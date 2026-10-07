@@ -1,0 +1,11 @@
+# Optional: each feature degrades with a clear message when its library is missing.
+playwright      # --render (uses the system Chromium; no browser download needed)
+pypdf           # PDF text
+pdfplumber      # PDF tables
+pyarrow         # parquet export
+h2              # --http2
+charset-normalizer
+pandas          # spider_client .to_pandas()
+ruff            # spider check
+mypy
+pip-audit

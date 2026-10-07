@@ -1,0 +1,14 @@
+# Example site config (practice site built for crawling). See rules.py for every key.
+delay = 0.5
+prefer = ["^/page/"]
+exclude = ["^/login"]
+
+[[rules]]
+name = "quote"
+item = "css:div.quote"
+schema = "quote.v1"
+[rules.fields]
+text = "css:span.text"
+author = "css:small.author"
+tags = { select = "css:div.tags a.tag", all = true }
+link = { select = "css:span > a", attr = "href" }

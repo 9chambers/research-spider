@@ -1,0 +1,27 @@
+# docker compose up -d                 monitor on http://<this machine>:8765 (+ Prometheus/Grafana with --profile metrics)
+# docker compose run --rm spider https://quotes.toscrape.com
+services:
+  spider:
+    build: .
+    image: research-spider:3
+    restart: unless-stopped
+    env_file: [{path: ~/.config/spider/env, required: false}]
+    environment:
+      SPIDER_MONITOR_HOST: 0.0.0.0
+    ports: ["8765:8765"]
+    volumes:
+      - ./data:/app/data
+      - ./sites:/app/sites:ro
+    stop_grace_period: 2m
+  prometheus:
+    profiles: [metrics]
+    image: prom/prometheus:latest
+    volumes: ["./deploy/prometheus.yml:/etc/prometheus/prometheus.yml:ro"]
+    ports: ["9090:9090"]
+  grafana:
+    profiles: [metrics]
+    image: grafana/grafana:latest
+    ports: ["3000:3000"]
+    volumes:
+      - ./deploy/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./deploy/grafana/dashboards:/var/lib/grafana/dashboards:ro

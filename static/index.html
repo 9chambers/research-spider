@@ -29,6 +29,7 @@
   tr.sel { background:#1f2a37; } tr[data-id] { cursor:pointer; }
   button { font:inherit; background:var(--line); color:var(--fg); border:1px solid var(--dim); border-radius:4px; padding:3px 10px; cursor:pointer; }
   button:disabled { opacity:.35; cursor:default; }
+  a { color:var(--accent); }
   pre.log { margin:0; max-height:360px; overflow:auto; white-space:pre-wrap; word-break:break-all; }
 </style>
 </head>
@@ -40,6 +41,8 @@
      \ \_/ /
    RESEARCH SPIDER</pre>
   <div>HOST: ARCH &nbsp; MODE: SAFE CRAWL<br><span class="dim">live monitor (read-only, LAN)</span></div>
+  <nav><a href="/tools#search">search</a> · <a href="/tools#lineage">lineage</a> · <a href="/tools#recrawl">recrawl</a>
+    · <a href="/api/docs">API</a> · <a href="/metrics">metrics</a> · <a href="/bot">about the bot</a></nav>
   <div id="conn">connecting…</div>
 </header>
 <main>
@@ -58,6 +61,7 @@
   <section><h2>SECURITY</h2><ul id="security"></ul><ul id="blocked" class="scroll" style="margin-top:8px"></ul></section>
   <section><h2>ERRORS</h2><ul id="errors" class="scroll"></ul></section>
   <section><h2>QUEUE</h2><div id="qsize" class="dim"></div><ul id="queue" class="scroll"></ul></section>
+  <section class="wide"><h2>HOSTS <span class="dim">(per-host politeness: adaptive delay, latency, errors)</span></h2><table><thead><tr><th>host</th><th>requests</th><th>errors</th><th>latency</th><th>delay</th><th>active</th><th>downloaded</th></tr></thead><tbody id="hosts"></tbody></table></section>
   <section><h2>STORAGE</h2><div id="storage"></div></section>
   <section id="matchbox" hidden><h2>MATCHES</h2><ul id="matches" class="scroll"></ul></section>
   <section class="wide"><h2>RESEARCH ENVIRONMENTS <span class="dim">(firewall: jobs must sit wholly inside one open window)</span></h2><div id="envs" class="tiles" style="grid-template-columns:repeat(auto-fill,minmax(200px,1fr))"></div></section>

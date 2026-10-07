@@ -1,0 +1,8 @@
+[Unit]
+Description=Research Spider watchdog (dead/stalled crawls, error spikes, disk, dataset verify)
+
+[Service]
+Type=oneshot
+WorkingDirectory=@ROOT@
+EnvironmentFile=-%h/.config/spider/env
+ExecStart=@ROOT@/.venv/bin/python @ROOT@/cli.py watchdog

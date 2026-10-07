@@ -1,25 +1,72 @@
 # Research Spider
 
-Polite, single-threaded, same-site research crawler for the Arch box, with a live terminal view and a
-LAN web monitor. Stdlib only (pytest for tests).
+Polite, concurrent research crawler for the Arch box: one `spider` command, a live terminal view, a LAN web
+monitor, SEC acquisition into versioned datasets, and the operations around them (search, recrawl, backups,
+alerts, metrics, API). Core is stdlib; optional extras switch on when their library is installed
+(`requirements-extra.txt`).
 
-```
-python spider.py https://quotes.toscrape.com --depth 2              # terminal live view
-python spider.py https://quotes.toscrape.com --depth 2 --monitor    # + web monitor on :8765
-python monitor.py                                                   # monitor alone (history / other crawls)
-python spider.py https://example.com --find "insider purchase"      # keyword mode (plain text match)
-python spider.py --resume <crawl-id>                                # continue a stopped/crashed crawl
-python spider.py --export <crawl-id> --format json|jsonl|csv|graph  # -> data/spider/<site>/exports/
-```
+## Commands
 
-Monitor: `http://192.168.1.157:8765` from the LAN. `SPIDER_MONITOR_HOST` / `SPIDER_MONITOR_PORT` override
-the bind (default `0.0.0.0:8765`). Only loopback/private clients and IP-literal Host headers are served.
-Controls are limited to pause / resume / stop.
+| Do this | Command |
+|---|---|
+| Crawl a site | `spider https://quotes.toscrape.com` (`-d 3` depth, `-n 500` pages, `--minutes 60`) |
+| Several sites at once | `spider crawl https://a.example https://b.example` |
+| Find text while crawling | `spider https://example.com --find "insider purchase"` |
+| JavaScript pages | `spider https://example.com --render` |
+| SEC filings into a dataset | `spider sec INS` (FORWARD from today) · `spider sec ACT --env DISCOVERY --from 2015-11-27` |
+| What is running / ran | `spider status` · `spider status ID` |
+| Pause / continue / stop | `spider pause ID` · `spider continue ID` · `spider stop ID` (Ctrl+C or SIGTERM also stop cleanly) |
+| Resume | `spider resume ID` (`-n` / `--minutes` to raise a limit) |
+| Export | `spider export ID csv\|json\|jsonl\|graph\|warc\|parquet` · `spider export DATASET parquet` · `spider export research warc` |
+| Search everything | `spider search insider purchase --site www.sec.gov` |
+| Re-check pages that are due | `spider recrawl quotes.toscrape.com` (`--plan` to see the schedule) |
+| Datasets | `spider datasets` · `spider verify` · `spider trace sec:ACCESSION` · `spider lineage DATASET` |
+| Companies → CIK / ticker | `spider entities refresh` · `spider link DATASET` · `spider entities lookup Apple` |
+| Web monitor | `spider open` (browser) · `spider monitor` · http://192.168.1.157:8765 (`/tools`, `/api/docs`, `/metrics`) |
+| Health / alerts | `spider doctor` · `spider watchdog` (runs every 5 min from systemd) |
+| Retention | `spider clean` (dry run) · `spider clean --yes` (rules in `retention.toml`) |
+| Encrypted backup | `spider backup-key` once, then `spider backup /mnt/drive` · `spider restore-test FILE` |
+| Site login (sites you may enter) | add `[auth]` to `sites/HOST.toml`, then `spider login HOST` |
+| API keys | `spider key add laptop` · `spider key list` · `spider key rm laptop` |
+| Help crawl from another machine | `spider crawl URL --remote 8766` here, `spider worker http://192.168.1.157:8766 --token T` there |
+| Tests, lint, types, audit | `spider check` (`--install-hook` runs it before every commit) |
+| Install / reinstall | `.venv/bin/python cli.py install` (command on PATH, zsh completion, systemd units) |
 
-Data (gitignored): `data/spider/<site>/{raw,extracted,manifests,state,logs,exports}`. Raw snapshots are
-never overwritten; `state/hashes.jsonl` drives NEW / CHANGED / UNCHANGED / GONE.
+Profiles: `config/dev.toml` (default), `config/test.toml`, `config/prod.toml`; pick with `SPIDER_PROFILE=prod` or
+`spider --profile prod ...`. Unknown keys and unsafe values are refused at startup. Settings for the systemd units
+go in `~/.config/spider/env` (names and pointers only; secrets live in the keyring).
 
-Tests: `.venv/bin/pytest -q`
+## What the crawler does
+
+- **Engine**: worker pool (`--workers`, default 4) with a per-host budget (one request at a time per host by
+  default; `concurrency` per site), priority frontier (`--prefer REGEX`, sitemap priority), adaptive throttling
+  (slows to the host's latency, doubles the delay on 429/503, honours `Retry-After` and `Crawl-delay`),
+  keep-alive connections pinned to the SSRF-checked address, optional HTTP/2 (`--http2`, falls back per host).
+- **Discovery**: robots.txt sitemaps (index + gzip), tracking/session parameter removal, `rel=canonical`,
+  SimHash near-duplicate detection, trap detection (URL length, repeated segments, per-template caps).
+- **Change tracking**: `If-None-Match` / `If-Modified-Since` against the last crawl (304 = UNCHANGED, links still
+  followed); NEW / CHANGED / UNCHANGED / GONE; adaptive recrawl schedule (1 h–30 d).
+- **Documents**: HTML, PDF (text + tables), DOCX, XLSX, PPTX, ODT/ODS, JSON, XML (RSS/Atom/XBRL/sitemaps), CSV,
+  text; per-type size caps; zip-bomb guard; encoding detection with mojibake repair.
+- **Extraction**: main text without boilerplate, JSON-LD / OpenGraph / microdata, typed tables, PII flags
+  (`--redact` to redact), and declarative per-site rules (CSS/XPath in `sites/HOST.toml`) validated against
+  `schemas/NAME.vN.json`; failures are quarantined with reasons.
+- **Storage**: raw snapshots (never overwritten), extracted JSON, manifests, WARC 1.1 per crawl, Parquet export,
+  SQLite FTS5 search index, structured JSON logs; one request id runs through log, manifest, extracted record
+  and WARC.
+- **Safety** (unchanged from v2): robots.txt obeyed, SSRF guard on every hop (and on every request a rendered
+  page makes), redirect re-validation, size/time/byte limits. Credentials only over https, only to their host,
+  never written to WARC, logs or the repo.
+
+Monitor: `http://192.168.1.157:8765` (LAN/loopback clients and IP-literal Host only). Pause/resume/stop need the
+control token (`journalctl --user -u spider-monitor | grep token`, or set `SPIDER_MONITOR_TOKEN`). `/api/v1/*`
+needs an API key; `/metrics` is Prometheus text. Docker (optional): `docker compose up -d`, with Prometheus +
+Grafana via `docker compose --profile metrics up -d` (dashboard in `deploy/grafana`).
+
+Python: `from spider_client import Client; Client.local().dataset(ID).to_pandas()` — see `examples/quickstart.ipynb`.
+
+Data (gitignored): `data/spider/<site>/{raw,extracted,manifests,state,logs,exports,records,warc}`,
+`data/index.db`, `data/research/...`.
 
 ## Data-acquisition layer (lab feeds)
 
@@ -38,7 +85,7 @@ it means. `DISCOVER → FETCH → PRESERVE → PARSE → VALIDATE → VERSION �
 
 ```
 export SPIDER_SEC_USER_AGENT="Name contact@example.com"     # or: set -a; . ~/.config/qrl/sec.env; set +a
-python research.py acquire sec --family INS --env DISCOVERY --from 2015-11-27 [--to 2015-11-30] [--monitor]
+spider sec INS --env DISCOVERY --from 2015-11-27 [--to 2015-11-30]     # = python research.py acquire sec ...
 python research.py acquire sec --family ACT --env FORWARD --from 2026-10-06
 python research.py resume <job-id>        # after Ctrl+C / stop / limit; the dataset is built on completion
 python research.py datasets               # print feeds/catalogue.json

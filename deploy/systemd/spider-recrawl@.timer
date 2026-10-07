@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily recrawl of %i (enable: systemctl --user enable --now spider-recrawl@SITE.timer)
+
+[Timer]
+OnCalendar=*-*-* 03:30:00
+RandomizedDelaySec=20min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

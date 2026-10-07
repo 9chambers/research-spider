@@ -1,0 +1,11 @@
+[Unit]
+Description=Research Spider recrawl of %i (pages that are due)
+
+[Service]
+Type=oneshot
+WorkingDirectory=@ROOT@
+EnvironmentFile=-%h/.config/spider/env
+Environment=SPIDER_PROFILE=prod
+ExecStart=@ROOT@/.venv/bin/python @ROOT@/cli.py recrawl %i --plain
+TimeoutStopSec=120
+KillSignal=SIGTERM

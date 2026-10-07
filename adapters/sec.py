@@ -165,7 +165,7 @@ def parse_text_header(text):
     m = re.search(r"<SEC-HEADER>(.*?)</SEC-HEADER>", text, re.S)
     if not m:
         raise ParseError("no SEC-HEADER")
-    h, ents, role = {"entities": []}, [], None
+    h, role = {"entities": []}, None
     for line in m.group(1).splitlines():
         if line.startswith("<ACCEPTANCE-DATETIME>"):
             h["acceptance_raw"] = line[len("<ACCEPTANCE-DATETIME>"):].strip()

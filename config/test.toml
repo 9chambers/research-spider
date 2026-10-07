@@ -1,0 +1,8 @@
+# Used by `spider check` and the git pre-commit hook: separate data, loopback-only monitor.
+data_dir = "data-test/spider"
+monitor_host = "127.0.0.1"
+monitor_port = 8775
+workers = 2
+delay = 0.2
+max_pages = 50
+minutes = 5

@@ -1,0 +1,11 @@
+# Default profile (SPIDER_PROFILE unset). Paths are relative to the repo.
+data_dir = "data/spider"
+monitor_host = "0.0.0.0"
+monitor_port = 8765
+workers = 4
+delay = 1.0
+depth = 2
+max_pages = 200
+minutes = 30
+min_free_gb = 5
+stall_minutes = 10

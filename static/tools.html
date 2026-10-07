@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research Spider · tools</title>
+<style>
+  :root { --bg:#0d1117; --panel:#161b22; --line:#30363d; --fg:#c9d1d9; --dim:#8b949e; --ok:#3fb950; --warn:#d29922;
+          --bad:#f85149; --accent:#58a6ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:13px/1.45 ui-monospace,Consolas,"Cascadia Mono",monospace; }
+  header { display:flex; gap:16px; align-items:center; padding:12px 16px; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  a { color:var(--accent); }
+  main { display:grid; gap:12px; padding:12px 16px; }
+  section { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:10px 12px; min-width:0; }
+  h2 { margin:0 0 8px; font-size:11px; letter-spacing:.12em; color:var(--dim); font-weight:600; }
+  input, select, button { font:inherit; background:var(--bg); color:var(--fg); border:1px solid var(--line); border-radius:4px; padding:4px 8px; }
+  button { background:var(--line); cursor:pointer; }
+  table { width:100%; border-collapse:collapse; } td,th { text-align:left; padding:3px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  .dim { color:var(--dim); } .url { word-break:break-all; } .ok { color:var(--ok); } .warn { color:var(--warn); }
+  .chain { display:flex; flex-direction:column; gap:6px; }
+  .node { border:1px solid var(--line); border-radius:6px; padding:6px 10px; }
+  .node b { color:var(--accent); } .arrow { color:var(--dim); padding-left:16px; }
+  pre { margin:4px 0 0; white-space:pre-wrap; word-break:break-all; color:var(--dim); max-height:200px; overflow:auto; }
+  @media (max-width: 640px) { input { width:100%; } }
+</style>
+</head>
+<body>
+<header><b>RESEARCH SPIDER · TOOLS</b><a href="/">← live monitor</a><a href="/api/docs">API docs</a><a href="/metrics">metrics</a></header>
+<main>
+  <section id="search"><h2>FULL-TEXT SEARCH <span class="dim">(pages and dataset events; words, "phrases", OR, NOT, prefix*)</span></h2>
+    <form id="sform"><input id="q" placeholder="search…" size="40" aria-label="search">
+      <input id="ssite" placeholder="site (optional)" size="18" aria-label="site">
+      <select id="skind" aria-label="kind"><option value="">any kind</option><option>html</option><option>pdf</option>
+        <option>event</option><option>docx</option><option>xlsx</option><option>json</option><option>xml</option><option>csv</option></select>
+      <button>search</button></form>
+    <div id="sinfo" class="dim"></div>
+    <table><tbody id="results"></tbody></table>
+  </section>
+  <section id="lineage"><h2>DATASET LINEAGE <span class="dim">(code + job → retrievals → raw blobs → parsed → dataset)</span></h2>
+    <select id="ds" aria-label="dataset"></select> <div id="chain" class="chain" style="margin-top:8px"></div></section>
+  <section id="recrawl"><h2>RECRAWL PLAN <span class="dim">(interval halves after a change, doubles when unchanged; 1 h – 30 d)</span></h2>
+    <select id="site" aria-label="site"></select> <span id="rinfo" class="dim"></span>
+    <table><thead><tr><th>url</th><th>due</th><th>every</th><th>checks</th><th>changes</th></tr></thead><tbody id="plan"></tbody></table></section>
+</main>
+<script src="/tools.js"></script>
+</body>
+</html>

@@ -47,9 +47,17 @@ function render(s) {
     ["blocked", st.blocked], ["skipped", st.skipped], ["links found", st.links], ["queue", s.queue_size],
     ["depth reached", s.max_depth_seen], ["req / min", s.rate_per_min], ["last HTTP", s.last_http ?? "-"],
     ["downloaded", fmtB(st.bytes)], ["new", st.new], ["changed", st.changed], ["unchanged", st.unchanged],
-    ["gone", st.gone]];
+    ["gone", st.gone], ["304 not modified", st.not_modified ?? 0], ["near-dup", st.near_duplicates ?? 0],
+    ["traps cut", st.traps ?? 0], ["sitemap URLs", st.sitemap_urls ?? 0], ["records", st.records ?? 0],
+    ["quarantined", st.quarantined ?? 0], ["in flight", (s.inflight || []).length], ["workers", s.config.workers ?? 1]];
   $("metrics").replaceChildren(...tiles.map(([k, v]) => { const d = el("div", null, "tile"); d.append(el("b", v), el("span", k)); return d; }));
-  $("current").textContent = s.current || (live ? "(waiting)" : "-");
+  $("current").textContent = s.current || (s.inflight && s.inflight.length ? s.inflight.join("  ·  ") : live ? "(waiting)" : "-");
+  $("hosts").replaceChildren(...Object.entries(s.hosts || {}).sort((a, b) => b[1].requests - a[1].requests).map(([h, d]) => {
+    const tr = el("tr");
+    for (const v of [h, d.requests, d.errors, d.latency == null ? "-" : d.latency.toFixed(2) + "s", (d.delay ?? 0).toFixed(1) + "s",
+      d.active ?? 0, fmtB(d.bytes || 0)]) tr.append(el("td", v));
+    return tr;
+  }));
 
   const ev = (e) => line([[e.t.slice(11, 19), "dim"], [e.kind.padEnd(8), e.kind], [e.url, "url"], [e.detail, "dim"]]);
   $("activity").replaceChildren(...s.events.slice(-60).reverse().map(ev));
