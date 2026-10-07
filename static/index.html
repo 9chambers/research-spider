@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research Spider</title>
+<style>
+  :root { --bg:#0d1117; --panel:#161b22; --line:#30363d; --fg:#c9d1d9; --dim:#8b949e;
+          --ok:#3fb950; --warn:#d29922; --bad:#f85149; --accent:#58a6ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:13px/1.45 ui-monospace,Consolas,"Cascadia Mono",monospace; }
+  header { display:flex; gap:24px; align-items:center; padding:12px 16px; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  header pre { margin:0; color:var(--accent); font-size:11px; line-height:1.15; }
+  #conn { margin-left:auto; } #conn.off { color:var(--bad); }
+  main { display:grid; grid-template-columns:repeat(auto-fit,minmax(360px,1fr)); gap:12px; padding:12px 16px; }
+  section { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:10px 12px; min-width:0; }
+  section.wide { grid-column:1/-1; }
+  h2 { margin:0 0 8px; font-size:11px; letter-spacing:.12em; color:var(--dim); font-weight:600; }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fill,minmax(110px,1fr)); gap:8px; }
+  .tile b { display:block; font-size:20px; color:#fff; } .tile span { color:var(--dim); font-size:11px; }
+  .badge { display:inline-block; padding:2px 8px; border-radius:4px; font-weight:700; background:var(--line); }
+  .running,.completed,.SAVED,.ok { color:var(--ok); } .paused,.limit-reached,.RETRY,.skipped,.SKIPPED,.queued { color:var(--warn); }
+  .failed,.dead,.stopped,.BLOCKED,.FAILED,.ERROR,.blocked,.bad { color:var(--bad); } .MATCH { color:var(--accent); }
+  ul { list-style:none; margin:0; padding:0; } li { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .scroll { max-height:300px; overflow:auto; }
+  .tree ul { padding-left:16px; border-left:1px dashed var(--line); margin-left:4px; }
+  .dim { color:var(--dim); } .url { word-break:break-all; }
+  table { width:100%; border-collapse:collapse; } td,th { text-align:left; padding:3px 6px; border-bottom:1px solid var(--line); }
+  tr.sel { background:#1f2a37; } tr[data-id] { cursor:pointer; }
+  button { font:inherit; background:var(--line); color:var(--fg); border:1px solid var(--dim); border-radius:4px; padding:3px 10px; cursor:pointer; }
+  button:disabled { opacity:.35; cursor:default; }
+  pre.log { margin:0; max-height:360px; overflow:auto; white-space:pre-wrap; word-break:break-all; }
+</style>
+</head>
+<body>
+<header>
+  <pre>      /\_/\
+     / o o \
+    (   ^   )
+     \ \_/ /
+   RESEARCH SPIDER</pre>
+  <div>HOST: ARCH &nbsp; MODE: SAFE CRAWL<br><span class="dim">live monitor (read-only, LAN)</span></div>
+  <div id="conn">connecting…</div>
+</header>
+<main>
+  <section><h2>STATUS</h2>
+    <div><span id="status" class="badge">-</span> <span id="reason" class="dim"></span></div>
+    <p style="margin:8px 0 0"><button id="pause" disabled>pause</button> <button id="resume" disabled>resume</button>
+      <button id="stop" disabled>stop</button></p>
+  </section>
+  <section><h2>CURRENT CRAWL</h2><div id="crawl" class="url"></div></section>
+  <section class="wide"><h2>LIVE METRICS</h2><div id="metrics" class="tiles"></div></section>
+  <section class="wide"><h2>CURRENT URL</h2><div id="current" class="url">-</div></section>
+  <section><h2>RECENT ACTIVITY</h2><ul id="activity" class="scroll"></ul></section>
+  <section><h2>SECURITY</h2><ul id="security"></ul><ul id="blocked" class="scroll" style="margin-top:8px"></ul></section>
+  <section><h2>ERRORS</h2><ul id="errors" class="scroll"></ul></section>
+  <section><h2>QUEUE</h2><div id="qsize" class="dim"></div><ul id="queue" class="scroll"></ul></section>
+  <section><h2>STORAGE</h2><div id="storage"></div></section>
+  <section id="matchbox" hidden><h2>MATCHES</h2><ul id="matches" class="scroll"></ul></section>
+  <section class="wide"><h2>CRAWL MAP <span class="dim">(page → link → page; tree follows first discovery)</span></h2>
+    <div id="mapinfo" class="dim"></div><div id="map" class="tree scroll" style="max-height:480px"></div></section>
+  <section class="wide"><h2>HISTORY</h2><table><thead><tr><th>crawl</th><th>status</th><th>saved</th><th>visited</th><th>started</th></tr></thead><tbody id="history"></tbody></table></section>
+  <section class="wide"><details id="logbox"><summary><h2 style="display:inline">LOG (last 200)</h2></summary><pre id="log" class="log"></pre></details></section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
