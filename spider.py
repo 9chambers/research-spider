@@ -147,7 +147,9 @@ def pid_alive(pid):
 
 
 class Spider:
-    def __init__(self, cfg, data_dir=DATA_DIR, resume_state=None, live=None):
+    accept_types = HTML_TYPES  # content types saved; anything else is SKIPPED
+
+    def __init__(self, cfg, data_dir=DATA_DIR, resume_state=None, live=None, seeds=None):
         self.cfg = cfg
         self.start = safety.normalize(cfg.start_url)
         self.host = urlsplit(self.start).hostname
@@ -187,7 +189,8 @@ class Spider:
                 if url not in self.queue:
                     self.queue.appendleft(url)
         if not resume_state:
-            self._add(self.start, 0, None)
+            for u in seeds or [self.start]:
+                self._add(u, 0, None)
         self.state_path = self.site_dir / "state" / f"{self.crawl_id}.json"
         self.control_path = self.site_dir / "state" / f"{self.crawl_id}.control"
         self.status = "ready"
@@ -257,11 +260,18 @@ class Spider:
                 "response_limit": f"{self.cfg.max_response / 1e6:.1f} MB/page, {self.cfg.max_total / 1e6:.0f} MB/crawl",
                 "rate_limit": f"{crawl_delay:.1f}s per host, backoff x2 to {self.cfg.max_backoff:.0f}s",
             },
+            **self.extra_snapshot(),
             "storage": {"dir": str(self.site_dir), "written": self.stats["bytes_written"],
                         "disk_free": disk.free},
             "events": list(self.events), "errors": list(self.errors), "blocked": list(self.blocked),
             "matches": self.matches, "pages": self.pages, "edges": self.edges,
         }
+
+    def extra_snapshot(self):
+        return {}
+
+    def agent(self):
+        return self.cfg.user_agent
 
     def save(self):
         atomic_write(self.state_path, json.dumps(self.snapshot()))
@@ -305,8 +315,8 @@ class Spider:
             self.tick()
 
     # ---------- frontier ----------
-    def _add(self, url, depth, source):
-        self.pages[url] = {"depth": depth, "source": source, "state": "queued"}
+    def _add(self, url, depth, source, **extra):
+        self.pages[url] = {"depth": depth, "source": source, "state": "queued", **extra}
         self.queue.append(url)
 
     def _finish(self, url, state, **info):
@@ -370,8 +380,8 @@ class Spider:
             conn = cls(p.hostname, port, ip, self.cfg.timeout)
             try:
                 conn.request("GET", (p.path or "/") + (f"?{p.query}" if p.query else ""), headers={
-                    "User-Agent": self.cfg.user_agent, "Accept-Encoding": "identity",
-                    "Accept": "text/html,application/xhtml+xml" if not robots else "text/plain"})
+                    "User-Agent": self.agent(), "Accept-Encoding": "identity",
+                    "Accept": ", ".join(sorted(self.accept_types)) if not robots else "text/plain"})
                 sock = conn.sock  # http.client drops conn.sock for close-delimited responses
                 resp = conn.getresponse()
                 self.stats["requests"] += 1
@@ -395,7 +405,7 @@ class Spider:
 
     def _read(self, resp, url, headers, robots, sock):
         ctype = headers.get("content-type", "").split(";")[0].strip().lower()
-        if not robots and ctype not in HTML_TYPES:
+        if not robots and ctype not in self.accept_types:
             raise Skipped(f"content-type:{ctype or 'missing'}")
         limit = 512_000 if robots else self.cfg.max_response
         if int(headers.get("content-length") or 0) > limit:
@@ -662,6 +672,16 @@ def render(s, size=None):
                ("rate limit", sec["rate_limit"]))]
     for b in s["blocked"][-3:]:
         lines.append(f"  ✗ BLOCKED  {b['detail']}  URL: {b['url']}")
+    if (r := s.get("research")):
+        j, rs, ds = r["job"], r["stats"], r.get("dataset")
+        lines += ["", f"RESEARCH  source {j['source']}  family {j['family']}  environment {j['environment']}  "
+                      f"window {j['start']}..{j['end']}",
+                  f"  documents {rs['documents']} ({human(rs['raw_bytes'])})  parsed {rs['parsed']}  "
+                  f"validated {rs['validated']}  quarantined {rs['quarantined']}  parse errors {rs['parse_errors']}",
+                  f"  dataset: {ds['dataset_id'] + '  ' + ds['status'] if ds else 'built when the job completes'}"]
+        for e in r["recent"][-3:]:
+            lines.append(f"  {'✓' if e['ok'] else '✗'} {e['event_id'] or '-'} {e['form'] or ''} {e['company'] or ''} "
+                         f"{e['accepted_at'] or ''} {e['reason'] or ''} sha256:{e['sha256'][:12]}")
     lines += ["", "RECENT ACTIVITY"]
     lines += [f"  {e['t'][11:19]} {e['kind']:9} {e['url']} {e['detail']}" for e in s["events"][-10:]]
     if s["matches"]:
@@ -687,7 +707,8 @@ def summary(s):
         out += [f"  MATCH {m['count']:>5}  {m['url']}  {m['title']}" for m in s["matches"]]
     if s["status"] != "completed":
         more = "  --max-pages N / --max-runtime S" if s["status"] == "limit-reached" else ""
-        out.append(f"\nresume with: python spider.py --resume {s['crawl_id']}{more}")
+        cmd = "research.py resume " if s.get("research") else "spider.py --resume "
+        out.append(f"\nresume with: python {cmd}{s['crawl_id']}{more}")
     return "\n".join(out)
 
 
@@ -747,6 +768,8 @@ def main(argv=None):
         return 0
     if a.resume:
         state = json.loads(find_state(a.resume).read_text())
+        if "research" in state:
+            raise SystemExit(f"{a.resume} is a research acquisition; use: python research.py resume {a.resume}")
         if state["status"] == "completed":
             raise SystemExit(f"{a.resume} already completed; start a new crawl to re-check pages for changes")
         if state["status"] in ("running", "paused") and state.get("pid") != os.getpid() and pid_alive(state["pid"]):
@@ -768,9 +791,16 @@ def main(argv=None):
         spider = Spider(cfg, resume_state=state, live=False if a.plain else None)
     except safety.Blocked as b:
         raise SystemExit(f"BLOCKED start URL\nReason: {b.reason}\nURL: {b.url}")
+    run_cli(spider, a.monitor, resumed=bool(state))
+    keep_serving(a.monitor)
+    return 0
+
+
+def run_cli(spider, with_monitor, resumed=False):
+    """Banner, optional web monitor, Ctrl+C handling, run, final summary. Shared with research.py."""
     print(LOGO, "\n", f"\nRESEARCH SPIDER v{VERSION}\nSTATUS: READY\nHOST: ARCH\nMODE: SAFE CRAWL\n"
-          f"CRAWL: {spider.crawl_id}{'  (resumed)' if state else ''}", sep="")
-    if a.monitor:
+          f"CRAWL: {spider.crawl_id}{'  (resumed)' if resumed else ''}", sep="")
+    if with_monitor:
         import monitor
         monitor.start_background()
     if spider.live:
@@ -782,15 +812,16 @@ def main(argv=None):
     signal.signal(signal.SIGINT, first_ctrl_c)
     spider.run()
     print(summary(spider.snapshot()))
-    if a.monitor:
-        print(f"\nweb monitor still serving; Ctrl+C to exit")
+
+
+def keep_serving(with_monitor):
+    if with_monitor:
+        print("\nweb monitor still serving; Ctrl+C to exit")
         try:
             while True:
                 time.sleep(3600)
         except KeyboardInterrupt:
             pass
-    return 0
-
 
 if __name__ == "__main__":
     sys.exit(main())

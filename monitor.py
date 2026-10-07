@@ -18,11 +18,13 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
+import research
 import spider
 
 HOST = os.environ.get("SPIDER_MONITOR_HOST", "0.0.0.0")
 PORT = int(os.environ.get("SPIDER_MONITOR_PORT", "8765"))
 DATA_DIR = spider.DATA_DIR
+RESEARCH_DIR = research.RESEARCH_DIR
 # Viewing is open to the LAN; stop/pause/resume needs this token (printed on the Arch terminal).
 TOKEN = os.environ.get("SPIDER_MONITOR_TOKEN") or secrets.token_urlsafe(9)
 STATIC = Path(__file__).resolve().parent / "static"
@@ -59,7 +61,8 @@ def read_state(path):
     s = json.loads(path.read_text())  # written atomically by the crawler, so never half a file
     if s["status"] in ("ready", "running", "paused") and not spider.pid_alive(s["pid"]):
         s["status"] = "dead"
-        s["stop_reason"] = f"crawler process exited; resume with: python spider.py --resume {s['crawl_id']}"
+        s["stop_reason"] = (f"crawler process exited; resume with: python "
+                            f"{'research.py resume ' if 'research' in s else 'spider.py --resume '}{s['crawl_id']}")
     return s
 
 
@@ -111,6 +114,8 @@ class Handler(BaseHTTPRequestHandler):
             return self._send(200, (STATIC / name).read_bytes(), ctype)
         if u.path == "/api/crawls":
             return self._json(list_crawls())
+        if u.path == "/api/research":  # read-only: datasets, environments, sources, data health
+            return self._json(research.status(RESEARCH_DIR))
         m = re.fullmatch(r"/api/crawl/([^/]+)(/log)?", u.path)
         path = m and state_path(m.group(1))
         if not path:

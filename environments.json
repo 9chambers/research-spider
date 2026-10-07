@@ -1,0 +1,20 @@
+{
+  "_comment": "Research firewall. Copied from the quant lab's frozen records (read-only, lab commit 4210e99, 2026-10-07); the lab is the authority. Windows are inclusive EDGAR filing dates. Dates outside every window are refused.",
+  "calendars": {
+    "sec-equity": {
+      "families": ["INS", "ACT", "13F"],
+      "sources": [
+        "INS docs/research_families/INS/preregistration_draft.md D29 (frozen): discovery 2006-2015, validation 2016-2020, holdout 2021-2025",
+        "ACT-13D docs/research_families/ACT-13D/preregistration_draft.md AD32 (frozen): same periods",
+        "FOMC-A proposal: nothing after 2020-12-31 while the INS holdout is sealed (cross-sectional equity firewall)",
+        "INS-FWD docs/research_families/INS-FWD/preregistration.md (frozen 2026-10-06): forward collection from 2026-10-06",
+        "13F has no lab family yet; the shared equity calendar applies because the INS holdout seal covers it"
+      ],
+      "DISCOVERY": ["2006-01-01", "2015-12-31"],
+      "VALIDATION": ["2016-01-01", "2020-12-31"],
+      "HOLDOUT": ["2021-01-01", "2025-12-31"],
+      "FORWARD": ["2026-10-06", null],
+      "sealed": ["HOLDOUT"]
+    }
+  }
+}

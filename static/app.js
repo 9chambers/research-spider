@@ -78,6 +78,48 @@ function render(s) {
     line([["MATCH", "MATCH"], [String(m.count).padStart(4)], [m.url, "url"], [m.title, "dim"]])) : [el("li", "no matches yet", "dim")]));
 
   renderMap(s);
+  renderJob(s.research);
+}
+
+function tiles(pairs) {
+  return pairs.map(([k, v, cls]) => { const d = el("div", null, "tile"); d.append(el("b", v, cls), el("span", k)); return d; });
+}
+
+function renderJob(r) {
+  for (const id of ["jobbox", "eventbox", "provbox"]) $(id).hidden = !r;
+  if (!r) return;
+  const j = r.job, st = r.stats, ds = r.dataset;
+  $("job").replaceChildren(ul(...[["source", j.source], ["family", j.family], ["environment", j.environment],
+    ["window", `${j.start} .. ${j.end}`], ["dataset", ds ? `${ds.dataset_id} (${ds.status})` : "built when the job completes"]]
+    .map(([k, v]) => line([[k, "dim"], [v, k === "dataset" && ds ? ds.status : ""]]))));
+  $("jobtiles").replaceChildren(...tiles([["documents fetched", st.documents], ["raw bytes", fmtB(st.raw_bytes)],
+    ["new events", st.parsed], ["validated", st.validated, "ok"], ["quarantined", st.quarantined, st.quarantined ? "paused" : ""],
+    ["parse errors", st.parse_errors, st.parse_errors ? "bad" : ""]]));
+  const rec = r.recent.slice().reverse();
+  $("events").replaceChildren(...(rec.length ? rec.map((e) => line([[e.ok ? "✓" : "✗", e.ok ? "ok" : "bad"],
+    [e.event_id || "-"], [e.form || "", "dim"], [e.company || ""], [e.accepted_at || "", "dim"], [e.reason || "", "paused"]]))
+    : [el("li", "no events yet", "dim")]));
+  $("prov").replaceChildren(...(rec.length ? rec.map((e) => line([[e.event_id || "(parse error)"], ["→ sha256:" + e.sha256.slice(0, 16), "dim"],
+    ["→", "dim"], [e.url, "url"]])) : [el("li", "no documents yet", "dim")]));
+}
+
+function renderResearch(r) {
+  $("envs").replaceChildren(...["DISCOVERY", "VALIDATION", "HOLDOUT", "FORWARD"].map((name) => {
+    const e = r.environments[name], d = el("div", null, "tile");
+    const win = Object.values(e.windows).filter(Boolean).map((w) => `${w[0]} .. ${w[1] || "open"}`).join(", ");
+    d.append(el("b", name + (e.sealed ? " 🔒" : ""), e.sealed ? "bad" : ""), el("span", win),
+      el("div", e.sealed ? "SEALED: the spider refuses it" : `${e.datasets} datasets · ${e.events} events · ${e.quarantined} quarantined`, "dim"));
+    return d;
+  }));
+  $("sources").replaceChildren(...Object.entries(r.sources).map(([n, s]) => line([[s.status === "ready" ? "✓" : "–", s.status === "ready" ? "ok" : "dim"],
+    [n.padEnd(6)], [s.status === "ready" ? `${s.host}  ${Object.keys(s.families).join(" ")}  ${s.parser}` : s.status, "dim"]])));
+  $("datasets").replaceChildren(...(r.datasets.length ? r.datasets.map((d) => {
+    const tr = el("tr"), bad = d.health !== "ok";
+    tr.append(el("td", d.dataset_id), el("td", d.environment), el("td", d.status, d.status), el("td", d.record_count),
+      el("td", d.quarantine_count + (d.quarantine_count ? " " + JSON.stringify(d.quarantine_reasons) : "")), el("td", d.documents),
+      el("td", bad ? "✗ " + d.health.join("; ") : "✓ hashes ok", bad ? "bad" : "ok"));
+    return tr;
+  }) : [(() => { const tr = el("tr"); tr.append(el("td", "no datasets yet", "dim")); return tr; })()]));
 }
 
 function renderMap(s) {
@@ -100,7 +142,9 @@ function renderMap(s) {
     return li;
   };
   const root = el("ul");
-  root.append(node(s.target, new Set([s.target])));
+  const roots = s.pages[s.target] ? [s.target] : Object.keys(s.pages).filter((u) => !s.pages[u].source);  // acquisitions start from seeds
+  const seen = new Set(roots);
+  for (const r of roots) root.append(node(r, seen));
   $("map").replaceChildren(root);
   $("mapinfo").textContent = `${Object.keys(s.pages).length} pages, ${s.edges.length} page→page links` +
     (budget <= 0 ? " (tree truncated at 500 nodes; full graph: spider.py --export ID --format graph)" : "");
@@ -146,6 +190,7 @@ async function tick() {
     const active = crawls.find((c) => c.status === "running" || c.status === "paused");
     if (!pinned || !crawls.some((c) => c.crawl_id === selected)) selected = (active || crawls[0] || {}).crawl_id || null;
     renderHistory(crawls);
+    renderResearch(await getJSON("/api/research"));
     if (selected) render(await getJSON("/api/crawl/" + encodeURIComponent(selected)));
     if (selected && $("logbox").open) {
       const log = await getJSON(`/api/crawl/${encodeURIComponent(selected)}/log?n=200`);

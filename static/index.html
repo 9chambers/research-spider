@@ -20,7 +20,7 @@
   .tile b { display:block; font-size:20px; color:#fff; } .tile span { color:var(--dim); font-size:11px; }
   .badge { display:inline-block; padding:2px 8px; border-radius:4px; font-weight:700; background:var(--line); }
   .running,.completed,.SAVED,.ok { color:var(--ok); } .paused,.limit-reached,.RETRY,.skipped,.SKIPPED,.queued { color:var(--warn); }
-  .failed,.dead,.stopped,.BLOCKED,.FAILED,.ERROR,.blocked,.bad { color:var(--bad); } .MATCH { color:var(--accent); }
+  .failed,.dead,.stopped,.BLOCKED,.FAILED,.ERROR,.blocked,.bad { color:var(--bad); } .MATCH,.EVENT,.DATASET { color:var(--accent); } .QUARANTINE,.INCOMPLETE { color:var(--warn); } .COMPLETE { color:var(--ok); }
   ul { list-style:none; margin:0; padding:0; } li { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .scroll { max-height:300px; overflow:auto; }
   .tree ul { padding-left:16px; border-left:1px dashed var(--line); margin-left:4px; }
@@ -60,6 +60,12 @@
   <section><h2>QUEUE</h2><div id="qsize" class="dim"></div><ul id="queue" class="scroll"></ul></section>
   <section><h2>STORAGE</h2><div id="storage"></div></section>
   <section id="matchbox" hidden><h2>MATCHES</h2><ul id="matches" class="scroll"></ul></section>
+  <section class="wide"><h2>RESEARCH ENVIRONMENTS <span class="dim">(firewall: jobs must sit wholly inside one open window)</span></h2><div id="envs" class="tiles" style="grid-template-columns:repeat(auto-fill,minmax(200px,1fr))"></div></section>
+  <section id="jobbox" hidden><h2>RESEARCH JOB</h2><div id="job"></div><div id="jobtiles" class="tiles" style="margin-top:8px"></div></section>
+  <section id="eventbox" hidden><h2>NEW EVENTS <span class="dim">(✓ validated · ✗ quarantined)</span></h2><ul id="events" class="scroll"></ul></section>
+  <section id="provbox" hidden class="wide"><h2>PROVENANCE <span class="dim">(event → raw sha256 → source URL; full chain: research.py trace EVENT_ID)</span></h2><ul id="prov" class="scroll"></ul></section>
+  <section><h2>SOURCE STATUS</h2><ul id="sources"></ul></section>
+  <section class="wide"><h2>DATASETS · DATA HEALTH</h2><table><thead><tr><th>dataset</th><th>env</th><th>status</th><th>events</th><th>quarantined</th><th>docs</th><th>health</th></tr></thead><tbody id="datasets"></tbody></table></section>
   <section class="wide"><h2>CRAWL MAP <span class="dim">(page → link → page; tree follows first discovery)</span></h2>
     <div id="mapinfo" class="dim"></div><div id="map" class="tree scroll" style="max-height:480px"></div></section>
   <section class="wide"><h2>HISTORY</h2><table><thead><tr><th>crawl</th><th>status</th><th>saved</th><th>visited</th><th>started</th></tr></thead><tbody id="history"></tbody></table></section>
