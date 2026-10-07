@@ -4,6 +4,7 @@
   spider URL                          crawl a site (same as: spider crawl URL)
   spider crawl URL [URL...] [-d 2] [-n 200] [--find TEXT] [--render] [--monitor]
   spider sec INS [--from DATE] [--to DATE] [--env FORWARD]     SEC filings into a dataset
+  spider auto [--minutes 60]          unattended: collect lab data (INS, ACT, 13F FORWARD), then report
   spider status [ID]                  list crawls / show one          spider stop|pause|continue ID
   spider resume ID [-n PAGES] [--minutes M]
   spider export ID [json|jsonl|csv|graph|warc|parquet]            spider export research warc

@@ -23,10 +23,34 @@
   .node b { color:var(--accent); } .arrow { color:var(--dim); padding-left:16px; }
   pre { margin:4px 0 0; white-space:pre-wrap; word-break:break-all; color:var(--dim); max-height:200px; overflow:auto; }
   @media (max-width: 640px) { input { width:100%; } }
+  .brand { display:flex; align-items:flex-start; gap:18px; max-width:100%; overflow-x:auto; }
+  .brand pre { margin:0; white-space:pre; word-break:normal; max-height:none; overflow:visible; font-size:11px; line-height:1; background:linear-gradient(90deg,#39d0d8,#58a6ff 35%,#a371f7 70%,#f778ba);
+    -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .brand .spider { transform-origin:50% 0; animation:bob 3.2s ease-in-out infinite; filter:drop-shadow(0 0 6px #58a6ff55); }
+  @keyframes bob { 0%,100% { transform:translateY(0) rotate(0deg); } 50% { transform:translateY(5px) rotate(1.5deg); } }
+  @media (prefers-reduced-motion: reduce) { .brand .spider { animation:none; } }
+  @media (max-width: 640px) { .brand pre { font-size:6.5px; } .brand { gap:8px; } }
 </style>
 </head>
 <body>
-<header><b>RESEARCH SPIDER · TOOLS</b><a href="/">← live monitor</a><a href="/api/docs">API docs</a><a href="/metrics">metrics</a></header>
+<header><div class="brand" aria-label="Research Spider"><pre class="spider" aria-hidden="true">             │
+             │
+ ╲       ╲   │   ╱       ╱
+  ╲       ╲  │  ╱       ╱
+   ╲▁▁▁    ╲▄█▄╱    ▁▁▁╱
+       ▔▔▔▔█●█●█▔▔▔▔
+   ╱▔▔▔▔▔▔▄█████▄▔▔▔▔▔▔╲
+  ╱   ▁▁▁▁███████▁▁▁▁   ╲
+ ╱   ╱    ▀█████▀    ╲   ╲
+    ╱       ▀▀▀       ╲</pre><pre class="word" aria-hidden="true">
+         R  E  S  E  A  R  C  H
+███████╗██████╗ ██╗██████╗ ███████╗██████╗ 
+██╔════╝██╔══██╗██║██╔══██╗██╔════╝██╔══██╗
+███████╗██████╔╝██║██║  ██║█████╗  ██████╔╝
+╚════██║██╔═══╝ ██║██║  ██║██╔══╝  ██╔══██╗
+███████║██║     ██║██████╔╝███████╗██║  ██║
+╚══════╝╚═╝     ╚═╝╚═════╝ ╚══════╝╚═╝  ╚═╝
+  polite · concurrent · evidence-first   v3.0</pre></div><b>TOOLS</b><a href="/">← live monitor</a><a href="/api/docs">API docs</a><a href="/metrics">metrics</a></header>
 <main>
   <section id="search"><h2>FULL-TEXT SEARCH <span class="dim">(pages and dataset events; words, "phrases", OR, NOT, prefix*)</span></h2>
     <form id="sform"><input id="q" placeholder="search…" size="40" aria-label="search">

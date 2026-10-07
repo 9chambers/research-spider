@@ -65,11 +65,42 @@ BINARY_EXT = re.compile(
     r"pdf|docx?|xlsx?|pptx?|odt|ods|epub|woff2?|ttf|otf|eot|css|js|json|xml|rss|csv|txt|xbrl)$", re.I)
 TERMINAL_STATUSES = {"completed", "stopped", "limit-reached", "failed"}
 NEW_STATS = ("not_modified", "near_duplicates", "traps", "records", "quarantined", "sitemap_urls")
-LOGO = r"""      /\_/\
-     / o o \
-    (   ^   )
-     \ \_/ /
-   RESEARCH SPIDER"""
+_SPIDER_ART = [
+    "             │             ",
+    "             │             ",
+    " ╲       ╲   │   ╱       ╱ ",
+    "  ╲       ╲  │  ╱       ╱  ",
+    "   ╲▁▁▁    ╲▄█▄╱    ▁▁▁╱   ",
+    "       ▔▔▔▔█●█●█▔▔▔▔       ",
+    "   ╱▔▔▔▔▔▔▄█████▄▔▔▔▔▔▔╲   ",
+    "  ╱   ▁▁▁▁███████▁▁▁▁   ╲  ",
+    " ╱   ╱    ▀█████▀    ╲   ╲ ",
+    "    ╱       ▀▀▀       ╲    ",
+]
+_WORD = [
+    "███████╗██████╗ ██╗██████╗ ███████╗██████╗ ",
+    "██╔════╝██╔══██╗██║██╔══██╗██╔════╝██╔══██╗",
+    "███████╗██████╔╝██║██║  ██║█████╗  ██████╔╝",
+    "╚════██║██╔═══╝ ██║██║  ██║██╔══╝  ██╔══██╗",
+    "███████║██║     ██║██████╔╝███████╗██║  ██║",
+    "╚══════╝╚═╝     ╚═╝╚═════╝ ╚══════╝╚═╝  ╚═╝",
+]
+_SIDE = ["", "         R  E  S  E  A  R  C  H", *_WORD, f"  polite · concurrent · evidence-first   v{VERSION}", ""]
+LOGO = "\n".join(f"{a}   {b}".rstrip() for a, b in zip(_SPIDER_ART, _SIDE))
+_GRADIENT = (51, 45, 39, 33, 63, 99, 135, 171, 207, 213)  # 256-colour cyan -> blue -> violet -> pink
+
+
+def logo(color=False, width=None):
+    """The banner, cut to `width` columns; with color=True, a left-to-right 256-colour gradient (terminals only)."""
+    plain = [line[:width] if width else line for line in LOGO.splitlines()]
+    if not color:
+        return "\n".join(plain)
+    out = []
+    span = max(len(line) for line in LOGO.splitlines())  # one gradient across the whole banner, by column
+    for line in plain:
+        out.append("".join(c if c == " " else f"\x1b[38;5;{_GRADIENT[min(len(_GRADIENT) - 1, i * len(_GRADIENT) // span)]}m{c}"
+                           for i, c in enumerate(line)) + "\x1b[0m")
+    return "\n".join(out)
 
 
 def contact():
@@ -1349,7 +1380,7 @@ def render(s, size=None):
     """Terminal view. The web monitor renders the very same state dict."""
     width = (size.columns if size else 100) - 1
     st, sec = s["stats"], s["security"]
-    lines = [*LOGO.splitlines(), "",
+    lines = ["",
              f"STATUS: {s['status'].upper()}{'  (' + s['stop_reason'] + ')' if s['stop_reason'] else ''}"
              f"   HOST: ARCH   MODE: SAFE CRAWL   CRAWL: {s['crawl_id']}",
              f"TARGET: {s['target']}   depth<={s['config']['depth']}   elapsed {s['elapsed']:.0f}s   "
@@ -1392,7 +1423,7 @@ def render(s, size=None):
     if s["matches"]:
         lines += ["", f"MATCHES for \"{s['config']['find']}\""]
         lines += [f"  MATCH {m['count']:>4}  {m['url']}  {m['title']}" for m in s["matches"][-5:]]
-    return "\n".join(line[:width] for line in lines)
+    return logo(color=bool(size), width=width) + "\n" + "\n".join(line[:width] for line in lines)
 
 
 def summary(s):
@@ -1562,7 +1593,7 @@ def resume_spider(crawl_id, depth=None, max_pages=None, max_runtime=None, live=N
 
 def run_cli(spider, with_monitor, resumed=False):
     """Banner, optional web monitor, Ctrl+C / SIGTERM handling, run, final summary. Shared with research.py."""
-    print(LOGO, "\n", f"\nRESEARCH SPIDER v{VERSION}\nSTATUS: READY\nHOST: ARCH\nMODE: SAFE CRAWL\n"
+    print(logo(color=sys.stdout.isatty()), "\n", f"\nRESEARCH SPIDER v{VERSION}\nSTATUS: READY\nHOST: ARCH\nMODE: SAFE CRAWL\n"
           f"CRAWL: {spider.crawl_id}{'  (resumed)' if resumed else ''}", sep="")
     if with_monitor:
         import monitor

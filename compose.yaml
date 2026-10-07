@@ -1,7 +1,11 @@
-# docker compose up -d                 monitor on http://<this machine>:8765 (+ Prometheus/Grafana with --profile metrics)
-# docker compose run --rm spider https://quotes.toscrape.com
+# Metrics stack (Prometheus + Grafana) for the spider monitor that runs on this host:
+#   docker compose --profile metrics up -d        Grafana http://<this machine>:3000 (admin password: ~/.config/spider/grafana.env)
+# The spider itself in a container (instead of the systemd monitor; stop that first, both want :8765):
+#   docker compose --profile app up -d
+#   docker compose run --rm spider https://quotes.toscrape.com
 services:
   spider:
+    profiles: [app]
     build: .
     image: research-spider:3
     restart: unless-stopped
@@ -16,12 +20,28 @@ services:
   prometheus:
     profiles: [metrics]
     image: prom/prometheus:latest
-    volumes: ["./deploy/prometheus.yml:/etc/prometheus/prometheus.yml:ro"]
-    ports: ["9090:9090"]
+    restart: unless-stopped
+    network_mode: host          # scrapes the host's monitor at 127.0.0.1:8765 (the monitor only serves loopback/LAN)
+    command: ["--config.file=/etc/prometheus/prometheus.yml", "--web.listen-address=127.0.0.1:9090",
+              "--storage.tsdb.retention.time=90d"]
+    volumes:
+      - ./deploy/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus-data:/prometheus
   grafana:
     profiles: [metrics]
     image: grafana/grafana:latest
-    ports: ["3000:3000"]
+    restart: unless-stopped
+    network_mode: host          # http://<this machine>:3000
+    env_file: [{path: ~/.config/spider/grafana.env, required: true}]
+    environment:
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_ANALYTICS_CHECK_FOR_UPDATES: "false"
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /var/lib/grafana/dashboards/research-spider.json
     volumes:
       - ./deploy/grafana/provisioning:/etc/grafana/provisioning:ro
       - ./deploy/grafana/dashboards:/var/lib/grafana/dashboards:ro
+      - grafana-data:/var/lib/grafana
+volumes:
+  prometheus-data:
+  grafana-data:

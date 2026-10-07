@@ -376,6 +376,21 @@ def _worker(a, prof):
     return 0
 
 
+def _auto(a, prof):
+    import autopilot
+    fams = tuple(f.strip().upper() for f in a.families.split(",") if f.strip())
+    bad = [f for f in fams if f not in autopilot.FAMILIES]
+    if bad:
+        sys.exit(f"unknown families {bad}; choose from {', '.join(autopilot.FAMILIES)}")
+    stamp = lambda: datetime.now(timezone.utc).strftime("%H:%M:%S")  # noqa: E731
+    path, data = autopilot.run(a.minutes, fams, a.poll, log=lambda m: print(f"{stamp()} {m}", flush=True))
+    print(f"\nreport: {path}")
+    if a.email:
+        sent = ops.notify("Spider autopilot report", path.read_text()[:20000]) if os.environ.get("SPIDER_ALERT_EMAIL") else []
+        print(f"report emailed: {'yes' if 'email' in sent else 'no (set SPIDER_ALERT_EMAIL and msmtp)'}")
+    return 0
+
+
 def _watchdog(a, prof):
     fired = ops.watchdog(min_free_gb=prof.get("min_free_gb", 5), stall_minutes=prof.get("stall_minutes", 10))
     for key, msg, via in fired:
@@ -488,6 +503,12 @@ def parser():
     w.add_argument("--token")
     w.add_argument("--name")
     w.set_defaults(fn=_worker)
+    au = sub.add_parser("auto", help="run unattended (default 60 min) collecting lab data, then write a report")
+    au.add_argument("--minutes", type=float, default=60)
+    au.add_argument("--families", default="INS,ACT,13F")
+    au.add_argument("--poll", type=float, default=15, help="minutes between checks for newly published EDGAR days")
+    au.add_argument("--email", action="store_true", help="email the report (SPIDER_ALERT_EMAIL)")
+    au.set_defaults(fn=_auto)
     sub.add_parser("watchdog", help="check for stuck/dead crawls, errors, disk, verify; alert").set_defaults(fn=_watchdog)
     cl = sub.add_parser("clean", help="apply retention.toml (dry run without --yes)")
     cl.add_argument("--yes", action="store_true")

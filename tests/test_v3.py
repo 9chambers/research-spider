@@ -693,3 +693,31 @@ def test_sigterm_stops_cleanly_and_resumes(srv, tmp_path):
     assert p.returncode == 0 and "STOPPED" in out and "terminated (SIGTERM)" in out
     state = json.loads(next((tmp_path / "spider").glob("*/state/*.json")).read_text())
     assert state["status"] == "stopped" and state["queue"]
+
+
+# ---------- autopilot ----------
+def test_autopilot_collects_forward_days_and_reports(edgar, tmp_path, monkeypatch):
+    import autopilot
+    import research
+    site, _ = edgar
+    monkeypatch.setattr(research, "RESEARCH_DIR", tmp_path / "research")
+    monkeypatch.setattr(spider, "DATA_DIR", tmp_path / "spider")
+    monkeypatch.setattr(autopilot, "REPORTS", tmp_path / "reports")
+    cals = research.calendars()
+    cals["sec-equity"]["FORWARD"] = ["2015-11-27", None]  # point FORWARD at the synthetic day (test only)
+    cals["sec-equity"]["DISCOVERY"] = ["2006-01-01", "2015-11-26"]
+    monkeypatch.setattr(research, "calendars", lambda *a, **k: cals)
+    monkeypatch.setattr(autopilot, "todo", lambda f, today=None: [] if "2015-11-27" in autopilot.days_done(f)
+                        else [__import__("datetime").date(2015, 11, 27)])
+    orig = research.Acquisition.__init__
+
+    def init(self, *a, **kw):
+        orig(self, *a, **{**kw, "data_dir": tmp_path / "spider", "research_dir": tmp_path / "research"})
+        self.ip_blocked = lambda ip: None if ip == "127.0.0.1" else safety.ip_blocked(ip)
+    monkeypatch.setattr(research.Acquisition, "__init__", init)
+    path, data = autopilot.run(minutes=5, families=("INS", "ACT"), log=lambda m: None, sleep=lambda s: None)
+    assert [(r["family"], r["dataset_status"]) for r in data["jobs"]] == [("INS", "COMPLETE"), ("ACT", "COMPLETE")]
+    assert data["findings"]["INS"]["purchases"][0]["issuer"] == "SYNTH CORP"
+    assert data["findings"]["ACT"] and data["pending_days"] == {"INS": [], "ACT": []}
+    text = path.read_text()
+    assert "## INS" in text and "SYNTH CORP" in text and "no returns" in text
