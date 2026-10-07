@@ -674,7 +674,8 @@ def summary(s):
         out.append(f"  {'MATCH':5} {'COUNT':>5}  URL  TITLE")
         out += [f"  MATCH {m['count']:>5}  {m['url']}  {m['title']}" for m in s["matches"]]
     if s["status"] != "completed":
-        out.append(f"\nresume with: python spider.py --resume {s['crawl_id']}")
+        more = "  --max-pages N / --max-runtime S" if s["status"] == "limit-reached" else ""
+        out.append(f"\nresume with: python spider.py --resume {s['crawl_id']}{more}")
     return "\n".join(out)
 
 
@@ -713,12 +714,12 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="Research Spider: polite same-site research crawler")
     ap.add_argument("url", nargs="?")
     d = Config()
-    ap.add_argument("--depth", type=int, default=d.depth)
-    ap.add_argument("--max-pages", type=int, default=d.max_pages)
+    ap.add_argument("--depth", type=int, help=f"default {d.depth}")
+    ap.add_argument("--max-pages", type=int, help=f"default {d.max_pages}")
     ap.add_argument("--delay", type=float, default=d.delay, help="min seconds between requests per host")
     ap.add_argument("--max-response-mb", type=float, default=d.max_response / 1e6)
     ap.add_argument("--max-total-mb", type=float, default=d.max_total / 1e6)
-    ap.add_argument("--max-runtime", type=float, default=d.max_runtime, help="seconds")
+    ap.add_argument("--max-runtime", type=float, help=f"seconds, default {d.max_runtime:.0f}")
     ap.add_argument("--retries", type=int, default=d.retries)
     ap.add_argument("--retry-delay", type=float, default=d.retry_delay)
     ap.add_argument("--find", default="", help="report pages containing this text (case-insensitive)")
@@ -739,11 +740,15 @@ def main(argv=None):
         if state["status"] in ("running", "paused") and state.get("pid") != os.getpid() and pid_alive(state["pid"]):
             raise SystemExit(f"{a.resume} is still running (pid {state['pid']})")
         cfg = Config(**{f.name: state["config"][f.name] for f in fields(Config) if f.name in state["config"]})
+        for name in ("depth", "max_pages", "max_runtime"):  # raising a limit is how a limit-reached crawl continues
+            if getattr(a, name) is not None:
+                setattr(cfg, name, getattr(a, name))
     elif a.url:
         state = None
-        cfg = Config(start_url=a.url, depth=a.depth, max_pages=a.max_pages, delay=max(0.2, a.delay),
+        cfg = Config(start_url=a.url, depth=d.depth if a.depth is None else a.depth,
+                     max_pages=a.max_pages or d.max_pages, delay=max(0.2, a.delay),
                      max_response=int(a.max_response_mb * 1e6), max_total=int(a.max_total_mb * 1e6),
-                     max_runtime=a.max_runtime, retries=a.retries, retry_delay=a.retry_delay, find=a.find)
+                     max_runtime=a.max_runtime or d.max_runtime, retries=a.retries, retry_delay=a.retry_delay, find=a.find)
     else:
         ap.error("give a start URL, --resume or --export")
 
