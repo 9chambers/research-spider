@@ -11,6 +11,7 @@ import ipaddress
 import json
 import os
 import re
+import secrets
 import socket
 import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -22,6 +23,8 @@ import spider
 HOST = os.environ.get("SPIDER_MONITOR_HOST", "0.0.0.0")
 PORT = int(os.environ.get("SPIDER_MONITOR_PORT", "8765"))
 DATA_DIR = spider.DATA_DIR
+# Viewing is open to the LAN; stop/pause/resume needs this token (printed on the Arch terminal).
+TOKEN = os.environ.get("SPIDER_MONITOR_TOKEN") or secrets.token_urlsafe(9)
 STATIC = Path(__file__).resolve().parent / "static"
 FILES = {"/": ("index.html", "text/html; charset=utf-8"), "/app.js": ("app.js", "text/javascript; charset=utf-8")}
 CSP = ("default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; "
@@ -129,16 +132,25 @@ class Handler(BaseHTTPRequestHandler):
         if not self._allowed():
             return
         m = re.fullmatch(r"/api/crawl/([^/]+)/control", urlsplit(self.path).path)
-        origin = self.headers.get("Origin")
-        # JSON content type forces a CORS preflight we never answer, so other sites cannot post here.
+        origin = urlsplit(self.headers.get("Origin") or "")
+        # Same-origin only, and the JSON content type forces a CORS preflight we never answer.
         if not m or self.headers.get("Content-Type", "").split(";")[0].strip() != "application/json" or \
-                (origin and urlsplit(origin).netloc != self.headers.get("Host")):
+                origin.scheme != "http" or origin.netloc != self.headers.get("Host"):
             return self._json({"error": "bad request"}, 400)
         try:
-            length = min(int(self.headers.get("Content-Length") or 0), 1000)
-            action = json.loads(self.rfile.read(length))["action"]
+            length = int(self.headers.get("Content-Length", ""))
+        except ValueError:
+            return self._json({"error": "length required"}, 411)
+        if not 0 < length <= 1000:
+            self.close_connection = True
+            return self._json({"error": "body too large"}, 413)
+        try:
+            body = json.loads(self.rfile.read(length))
+            action, token = body["action"], str(body.get("token", ""))
         except (ValueError, KeyError, TypeError):
             return self._json({"error": "bad request"}, 400)
+        if not secrets.compare_digest(token, TOKEN):
+            return self._json({"error": "control token required (shown on the Arch terminal)"}, 401)
         if action not in ("stop", "pause", "resume"):
             return self._json({"error": "unknown action"}, 400)
         path = state_path(m.group(1))
@@ -162,7 +174,8 @@ def lan_ip():
 def serve(host=HOST, port=PORT):
     server = ThreadingHTTPServer((host, port), Handler)
     shown = lan_ip() if host == "0.0.0.0" else host
-    print(f"web monitor: http://{shown}:{port}  (bound {host}:{port}; LAN/loopback clients only)", flush=True)
+    print(f"web monitor: http://{shown}:{port}  (bound {host}:{port}; LAN/loopback clients only)\n"
+          f"control token (pause/resume/stop): {TOKEN}", flush=True)
     return server
 
 

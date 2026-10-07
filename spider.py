@@ -18,6 +18,7 @@ import signal
 import socket
 import ssl
 import sys
+import tempfile
 import time
 import zlib
 from collections import deque
@@ -111,9 +112,14 @@ def url_key(url):
 
 
 def atomic_write(path, text):
-    tmp = path.with_name(f".{path.name}.{os.getpid()}.tmp")
-    tmp.write_text(text)
-    os.replace(tmp, path)
+    fd, tmp = tempfile.mkstemp(dir=path.parent, prefix=f".{path.name}.")  # unique, O_EXCL: no symlink games
+    try:
+        with os.fdopen(fd, "w") as f:
+            f.write(text)
+        os.replace(tmp, path)
+    except BaseException:
+        os.unlink(tmp)
+        raise
 
 
 def same_site(a, b):
@@ -366,6 +372,7 @@ class Spider:
                 conn.request("GET", (p.path or "/") + (f"?{p.query}" if p.query else ""), headers={
                     "User-Agent": self.cfg.user_agent, "Accept-Encoding": "identity",
                     "Accept": "text/html,application/xhtml+xml" if not robots else "text/plain"})
+                sock = conn.sock  # http.client drops conn.sock for close-delimited responses
                 resp = conn.getresponse()
                 self.stats["requests"] += 1
                 self.req_times.append(time.monotonic())
@@ -379,14 +386,14 @@ class Spider:
                     continue
                 body = None
                 if resp.status == 200:
-                    body = self._read(resp, url, headers, robots)
+                    body = self._read(resp, url, headers, robots, sock)
                 return {"url": url, "status": resp.status, "headers": headers, "body": body,
                         "redirects": redirects}
             finally:
                 conn.close()
         raise safety.Blocked("too-many-redirects", url)
 
-    def _read(self, resp, url, headers, robots):
+    def _read(self, resp, url, headers, robots, sock):
         ctype = headers.get("content-type", "").split(";")[0].strip().lower()
         if not robots and ctype not in HTML_TYPES:
             raise Skipped(f"content-type:{ctype or 'missing'}")
@@ -398,7 +405,14 @@ class Spider:
             raise Skipped(f"content-encoding:{enc}")
         deadline = time.monotonic() + self.cfg.timeout * 4
         body = bytearray()
-        while chunk := resp.read1(65536):
+        while True:
+            left = deadline - time.monotonic()
+            if left <= 0:
+                raise TimeoutError("response took too long")
+            sock.settimeout(min(self.cfg.timeout, left))  # a slow drip cannot outlive the deadline
+            chunk = resp.read1(65536)
+            if not chunk:
+                break
             body += chunk
             self.stats["bytes"] += len(chunk)
             if len(body) > limit:
@@ -406,8 +420,6 @@ class Spider:
             if self.stats["bytes"] > self.cfg.max_total:
                 self.stop_reason = self.stop_reason or "limit: max total bytes"
                 raise safety.Blocked("total-bytes-limit", url)
-            if time.monotonic() > deadline:
-                raise TimeoutError("response took too long")
         if enc != "identity":  # we asked for identity; decompress defensively with the same cap
             d = zlib.decompressobj(zlib.MAX_WBITS | 32)
             out = d.decompress(bytes(body), limit + 1)

@@ -120,10 +120,14 @@ async function control(action) {
   if (!last) return;
   if (action === "stop" && !confirmStop()) return;
   try {
-    await fetch(`/api/crawl/${encodeURIComponent(last.crawl_id)}/control`, {
-      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action }) });
+    const r = await fetch(`/api/crawl/${encodeURIComponent(last.crawl_id)}/control`, {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ action, token: $("token").value.trim() }) });
+    $("ctlmsg").textContent = r.ok ? "" : (await r.json()).error || "refused";
+    if (r.ok) try { sessionStorage.setItem("spiderToken", $("token").value.trim()); } catch (_) {}
   } catch (_) { /* the next poll shows the real state */ }
 }
+try { $("token").value = sessionStorage.getItem("spiderToken") || ""; } catch (_) {}
 // No native confirm() dialog: a second click within 3s confirms.
 let stopArmed = 0;
 function confirmStop() {

@@ -286,6 +286,35 @@ def test_max_pages(site, tmp_path):
 
 
 # ---------- rate limiting and retries ----------
+def test_slow_drip_response_hits_deadline(site, tmp_path):
+    import itertools
+    site.page("/", "Home", ["/drip"])
+    orig = site.server.RequestHandlerClass.do_GET
+    def do_get(h):
+        if h.path != "/drip":
+            return orig(h)
+        site.hits.append((h.path, time.monotonic()))
+        h.send_response(200); h.send_header("Content-Type", "text/html"); h.end_headers()
+        try:
+            for _ in itertools.count():
+                h.wfile.write(b"x"); h.wfile.flush(); time.sleep(0.2)
+        except OSError:
+            pass
+    site.server.RequestHandlerClass.do_GET = do_get
+    sp = make(site, tmp_path, timeout=0.5, retries=0)  # deadline = 4 x timeout = 2 s
+    t0 = time.monotonic()
+    sp.run()
+    assert sp.pages[site.base + "/drip"]["state"] == "failed" and time.monotonic() - t0 < 6
+
+
+def test_atomic_write_does_not_follow_planted_symlink(tmp_path):
+    target, victim = tmp_path / "state.json", tmp_path / "victim"
+    victim.write_text("keep")
+    (tmp_path / f".state.json.{os.getpid()}.tmp").symlink_to(victim)  # the old predictable name
+    spider.atomic_write(target, "new")
+    assert target.read_text() == "new" and victim.read_text() == "keep"
+
+
 def test_rate_limit_spacing(site, tmp_path):
     site.page("/", "Home", ["/a", "/b"])
     site.page("/a", "A")
@@ -435,11 +464,16 @@ def test_monitor_control_and_liveness(site, tmp_path, mon):
     sp.status = "running"
     sp.save()
     path = f"/api/crawl/{sp.crawl_id}/control"
-    assert req(mon, "POST", path, b'{"action":"stop"}', {"Content-Type": "text/plain"})[0] == 400  # CSRF guard
-    assert req(mon, "POST", path, b'{"action":"stop"}', {"Content-Type": "application/json",
-                                                          "Origin": "http://evil.example"})[0] == 400
-    assert req(mon, "POST", path, b'{"action":"rm -rf"}', {"Content-Type": "application/json"})[0] == 400
-    assert req(mon, "POST", path, b'{"action":"pause"}', {"Content-Type": "application/json"})[0] == 200
+    ok = {"Content-Type": "application/json", "Origin": f"http://127.0.0.1:{mon}"}
+    body = lambda action, token=monitor.TOKEN: json.dumps({"action": action, "token": token}).encode()
+    assert req(mon, "POST", path, body("stop"), {**ok, "Content-Type": "text/plain"})[0] == 400  # CSRF guard
+    assert req(mon, "POST", path, body("stop"), {**ok, "Origin": "http://evil.example"})[0] == 400
+    assert req(mon, "POST", path, body("stop"), {"Content-Type": "application/json"})[0] == 400  # no Origin
+    assert req(mon, "POST", path, body("stop", "wrong"), ok)[0] == 401
+    assert req(mon, "POST", path, body("rm -rf"), ok)[0] == 400
+    assert req(mon, "POST", path, b"x" * 2000, ok)[0] == 413
+    assert not sp.control_path.exists()
+    assert req(mon, "POST", path, body("pause"), ok)[0] == 200
     sp.poll_control()
     assert sp.paused and sp.status == "paused"
     # a crawl whose process died shows as dead, not running

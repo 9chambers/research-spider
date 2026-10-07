@@ -46,7 +46,10 @@
   <section><h2>STATUS</h2>
     <div><span id="status" class="badge">-</span> <span id="reason" class="dim"></span></div>
     <p style="margin:8px 0 0"><button id="pause" disabled>pause</button> <button id="resume" disabled>resume</button>
-      <button id="stop" disabled>stop</button></p>
+      <button id="stop" disabled>stop</button>
+      <input id="token" type="password" placeholder="control token" autocomplete="off" aria-label="control token"
+        style="font:inherit;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:4px;padding:3px 6px;width:150px"></p>
+    <div id="ctlmsg" class="bad"></div>
   </section>
   <section><h2>CURRENT CRAWL</h2><div id="crawl" class="url"></div></section>
   <section class="wide"><h2>LIVE METRICS</h2><div id="metrics" class="tiles"></div></section>
