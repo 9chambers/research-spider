@@ -670,7 +670,7 @@ def test_cli_status_and_help(tmp_path):
     env = {**os.environ, "SPIDER_DATA": str(tmp_path / "spider")}
     r = subprocess.run([sys.executable, str(Path(rules.ROOT) / "cli.py"), "status"], capture_output=True, text=True, env=env,
                        timeout=60)
-    assert r.returncode == 0 and "no crawls yet" in r.stdout
+    assert r.returncode == 0 and "none yet" in r.stdout
     r = subprocess.run([sys.executable, str(Path(rules.ROOT) / "cli.py"), "--help"], capture_output=True, text=True, timeout=60)
     assert "spider URL" in r.stdout and "recrawl" in r.stdout
 
@@ -721,3 +721,23 @@ def test_autopilot_collects_forward_days_and_reports(edgar, tmp_path, monkeypatc
     assert data["findings"]["ACT"] and data["pending_days"] == {"INS": [], "ACT": []}
     text = path.read_text()
     assert "## INS" in text and "SYNTH CORP" in text and "no returns" in text
+
+
+def test_autopilot_todo_uses_eastern_date(monkeypatch):
+    """02:24 UTC on 2026-10-09 is still 2026-10-08 in New York: todo() must not hand check_job a 'future' day."""
+    import datetime as dt
+
+    import autopilot
+    import research
+
+    class Frozen(dt.datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return dt.datetime(2026, 10, 9, 2, 24, tzinfo=dt.timezone.utc).astimezone(tz)
+    monkeypatch.setattr(autopilot, "datetime", Frozen)
+    monkeypatch.setattr(research, "datetime", Frozen)
+    monkeypatch.setattr(autopilot, "days_done", lambda f: set())
+    days = autopilot.todo("INS")
+    assert days and max(days) == dt.date(2026, 10, 8)
+    for d in days[-3:]:
+        research.check_job("INS", "FORWARD", d, d)  # raises Refused on a future day

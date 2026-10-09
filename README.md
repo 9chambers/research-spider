@@ -22,7 +22,8 @@ alerts, metrics, API). Core is stdlib; optional extras switch on when their libr
 | Re-check pages that are due | `spider recrawl quotes.toscrape.com` (`--plan` to see the schedule) |
 | Datasets | `spider datasets` · `spider verify` · `spider trace sec:ACCESSION` · `spider lineage DATASET` |
 | Companies → CIK / ticker | `spider entities refresh` · `spider link DATASET` · `spider entities lookup Apple` |
-| Web monitor | `spider open` (browser) · `spider monitor` · http://192.168.1.157:8765 (`/tools`, `/api/docs`, `/metrics`) |
+| Status (terminal) | `spider status` · `spider status -w` (live, refreshes every 5 s) |
+| Web monitor (optional, off by default) | `spider monitor` / `spider open` · http://192.168.1.157:8765 (`/tools`, `/api/docs`, `/metrics`) |
 | Health / alerts | `spider doctor` · `spider watchdog` (runs every 5 min from systemd) |
 | Retention | `spider clean` (dry run) · `spider clean --yes` (rules in `retention.toml`) |
 | Encrypted backup | `spider backup-key` once, then `spider backup /mnt/drive` · `spider restore-test FILE` |

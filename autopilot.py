@@ -40,7 +40,7 @@ def days_done(family):
 
 
 def todo(family, today=None):
-    today = today or datetime.now(timezone.utc).date()
+    today = today or datetime.now(research.EASTERN).date()  # same clock as check_job: EDGAR days are Eastern
     d, out, done = forward_start(family), [], days_done(family)
     while d <= today:
         if sec.business_day(d) and d.isoformat() not in done:

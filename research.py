@@ -26,7 +26,7 @@ import shutil
 import sys
 import tempfile
 from collections import Counter, deque
-from datetime import date, datetime, timezone
+from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -338,7 +338,7 @@ def build_dataset(acq):
     # EDGAR publishes a day's index late that evening: a recent business day without one is not yet
     # available, so the dataset cannot claim it. Older business days without an index were closures.
     read = {p["meta"]["index_date"] for p in acq.pages.values() if p.get("meta") and p.get("depth") == 1}
-    today = datetime.now(timezone.utc).date()
+    today = datetime.now(EASTERN).date()  # EDGAR days are Eastern dates
     d = acq.window[0]
     while d <= acq.window[1]:
         if (today - d).days <= 2 and acq.adapter.business_day(d) and d.isoformat() not in read:

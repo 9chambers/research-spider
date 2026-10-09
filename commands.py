@@ -115,19 +115,59 @@ def _control(a, prof):
     print(f"{a.cmd} sent to {a.id}")
 
 
+def _next_auto():
+    """Next spider-auto.timer run, as systemd prints it ('' when unknown)."""
+    try:
+        state = subprocess.run(["systemctl", "--user", "show", "spider-auto.service", "-p", "ActiveState", "--value"],
+                               capture_output=True, text=True, timeout=5).stdout.strip()
+        if state in ("active", "activating"):  # oneshot: "activating" while the run is in progress
+            return "running now"
+        return subprocess.run(["systemctl", "--user", "show", "spider-auto.timer", "-p", "NextElapseUSecRealtime",
+                               "--value"], capture_output=True, text=True, timeout=5).stdout.strip()
+    except (OSError, subprocess.TimeoutExpired):
+        return ""
+
+
+def _board(n):
+    """The terminal status board: autopilot (last report, next run, pending days) and recent crawls."""
+    import autopilot
+    import monitor
+    tty = sys.stdout.isatty()
+    lines = [spider.logo(color=tty, width=shutil.get_terminal_size().columns), "", "AUTOPILOT"]
+    reports = sorted(autopilot.REPORTS.glob("auto-*.json"))
+    if reports:
+        r = json.loads(reports[-1].read_text())
+        lines.append(f"  last run   {r['started_at'][:16].replace('T', ' ')} UTC  ({r['minutes']} min)")
+        for fam in r["families"]:
+            got = [c for c in r["collected"] if c["family"] == fam]
+            pend = r.get("pending_days", {}).get(fam, [])
+            lines.append(f"  {fam:<4} {sum(c['events'] for c in got):>6} events  days {', '.join(c['day'] for c in got) or '-'}"
+                         + (f"   pending {', '.join(pend)}" if pend else ""))
+    else:
+        lines.append("  no runs yet — spider auto")
+    lines += [f"  next run   {_next_auto() or 'not scheduled (spider install)'}", "", "CRAWLS"]
+    rows = monitor.list_crawls()
+    lines += [f"  {c['crawl_id']:<48} {c['status']:<14} saved {c['saved']:>6}  visited {c['visited']:>6}  {c['target']}"
+              for c in rows[:n]] or ["  none yet — spider https://quotes.toscrape.com"]
+    return "\n".join(lines)
+
+
 def _status(a, prof):
     import monitor
     if a.id:
         s = monitor.read_state(spider.find_state(a.id))
         print(spider.summary(s))
         return 0
-    rows = monitor.list_crawls()
-    if not rows:
-        print("no crawls yet — try: spider https://quotes.toscrape.com")
-    for c in rows[:a.n]:
-        print(f"{c['crawl_id']:<48} {c['status']:<14} saved {c['saved']:>6}  visited {c['visited']:>6}  {c['target']}")
-    print(f"\nmonitor: {_monitor_url()} ({'up' if _monitor_up() else 'down — spider monitor'})")
-    return 0
+    if not a.watch:
+        print(_board(a.n))
+        return 0
+    try:
+        while True:
+            sys.stdout.write("\x1b[H\x1b[J" + _board(a.n) + f"\n\n  {datetime.now():%H:%M:%S} · Ctrl+C to quit\n")
+            sys.stdout.flush()
+            time.sleep(5)
+    except KeyboardInterrupt:
+        return 0
 
 
 def _export(a, prof):
@@ -258,7 +298,7 @@ def _doctor(a, prof):
     row(bool(os.environ.get("SPIDER_SEC_USER_AGENT") or os.environ.get("QRL_SEC_USER_AGENT")), "SEC user agent",
         "set" if os.environ.get("SPIDER_SEC_USER_AGENT") or os.environ.get("QRL_SEC_USER_AGENT") else
         "missing: export SPIDER_SEC_USER_AGENT='Name email' (needed for spider sec)")
-    row(_monitor_up(), "web monitor", _monitor_url() if _monitor_up() else "down — spider monitor")
+    print(f"- web monitor (optional)       {_monitor_url() if _monitor_up() else 'off — spider monitor to start'}")
     free = shutil.disk_usage(spider.DATA_DIR if spider.DATA_DIR.exists() else ROOT).free / 1e9
     row(free > prof.get("min_free_gb", 5), "disk", f"{free:.1f} GB free")
     bad = {k: v for k, v in research.verify(deep=False).items() if v}
@@ -303,7 +343,7 @@ def _check(a, prof):
 
 
 def _install(a, prof):
-    """~/.local/bin/spider, zsh completion, systemd user units (monitor + watchdog timer)."""
+    """~/.local/bin/spider, zsh completion, systemd user units (watchdog + autopilot timers)."""
     home = Path.home()
     bin_ = home / ".local" / "bin" / "spider"
     bin_.parent.mkdir(parents=True, exist_ok=True)
@@ -319,9 +359,8 @@ def _install(a, prof):
     print(f"installed {bin_}\ninstalled {comp}  (add to ~/.zshrc: fpath=(~/.zsh/completions $fpath); autoload -U compinit; compinit)")
     if shutil.which("systemctl") and not a.no_services:
         subprocess.run(["systemctl", "--user", "daemon-reload"], check=False)
-        subprocess.run(["systemctl", "--user", "enable", "--now", "spider-monitor.service", "spider-watchdog.timer", "spider-auto.timer"],
-                       check=False)
-        print("enabled spider-monitor.service, spider-watchdog.timer and spider-auto.timer (daily 04:30 UTC) (systemctl --user status spider-monitor)")
+        subprocess.run(["systemctl", "--user", "enable", "--now", "spider-watchdog.timer", "spider-auto.timer"], check=False)
+        print("enabled spider-watchdog.timer and spider-auto.timer (daily 04:30 UTC); watch it with: spider status -w")
     return 0
 
 
@@ -456,6 +495,7 @@ def parser():
     st = sub.add_parser("status", help="list crawls, or show one")
     st.add_argument("id", nargs="?")
     st.add_argument("-n", type=int, default=20)
+    st.add_argument("-w", "--watch", action="store_true", help="refresh every 5 s (Ctrl+C to quit)")
     st.set_defaults(fn=_status)
     e = sub.add_parser("export", help="export a crawl or dataset")
     e.add_argument("id", help="crawl id, dataset id, or 'research' (WARC of the raw archive)")
