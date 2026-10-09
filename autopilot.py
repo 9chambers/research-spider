@@ -17,6 +17,7 @@ import json
 import time
 from datetime import date, datetime, timedelta, timezone
 
+import ops
 import research
 import spider
 from adapters import sec
@@ -100,6 +101,10 @@ def run(minutes=60, families=FAMILIES, poll=15, log=print, sleep=time.sleep):
             if row is None:
                 break
             rows.append(row)
+    try:
+        log(f"search index: {ops.rebuild_index()['total']} entries")
+    except Exception as e:  # noqa: BLE001 — the index is derived; never lose the report over it
+        log(f"search index not updated: {e}")
     return report(started, minutes, families, rows)
 
 

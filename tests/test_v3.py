@@ -652,6 +652,16 @@ def test_search_handles_fts_syntax_in_user_queries(tmp_path):
     idx.close()
 
 
+
+def test_event_index_finds_owner_names_and_skips_reacquired_copies(tmp_path):
+    idx = ops.Index(tmp_path / "i.db")
+    ev = {"event_id": "sec:1", "raw_sha256": "abc", "form": "4", "company": "Keenova Therapeutics plc",
+          "entities": [{"name": "Keenova Therapeutics plc", "role": "ISSUER"},
+                       {"name": "GOLDENTREE ASSET MANAGEMENT LP", "role": "REPORTING-OWNER"}]}
+    assert idx.add_event("ds-a", ev) and not idx.add_event("ds-b", ev)  # same filing in a second dataset
+    assert len(idx.search("goldentree")) == 1
+    idx.close()
+
 # ---------- 32 profiles + CLI ----------
 def test_profiles_are_validated(tmp_path, monkeypatch):
     import cli

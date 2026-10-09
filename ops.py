@@ -62,9 +62,11 @@ class Index:
                          ref=doc.get("raw_file"), sha256=doc["sha256"])
 
     def add_event(self, dataset_id, e):
-        body = " ".join(str(e.get(k) or "") for k in ("company", "form", "cik", "event_type", "filing_date",
-                                                     "accepted_at", "issuer_name", "reporting_owner"))
-        return self._add(f"event|{dataset_id}|{e.get('event_id')}", title=f"{e.get('form')} {e.get('company')}",
+        names = [x.get("name") or "" for x in e.get("entities") or [] if isinstance(x, dict)]  # issuer, owners, filers
+        body = " ".join([*(str(e.get(k) or "") for k in ("company", "form", "cik", "event_type", "filing_date",
+                                                          "accepted_at")), *names])
+        # one filing re-acquired into a second dataset (same id, same raw bytes) is indexed once
+        return self._add(f"event|{e.get('event_id')}|{e.get('raw_sha256')}", title=f"{e.get('form')} {e.get('company')}",
                          body=body, url=e.get("source_url"), site=e.get("source") or "sec", source=dataset_id,
                          kind="event", retrieved_at=(e.get("times") or {}).get("retrieval_time"),
                          ref=e.get("event_id"), sha256=e.get("raw_sha256"))
