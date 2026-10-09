@@ -67,6 +67,7 @@ def _crawl(a, prof):
         http2=a.http2 or prof.get("http2", False), types=a.docs.split(",") if a.docs else ["all"],
         prefer=a.prefer or [], include=a.only or [], exclude=a.skip or [], redact_pii=a.redact,
         conditional=not a.full, sitemaps=not a.no_sitemaps, coordinator=a.remote or 0)
+    nanos = _swarm(a.swarm, cfg) if a.swarm else []
     try:
         sp = spider.Spider(cfg, live=False if a.plain else None)
     except safety.Blocked as b:
@@ -75,8 +76,30 @@ def _crawl(a, prof):
         sys.exit(str(e))
     if a.monitor:
         print(f"monitor: {ensure_monitor()} — {_monitor_url()}")
-    spider.run_cli(sp, False)
+    try:
+        spider.run_cli(sp, False)
+    finally:
+        for p in nanos:
+            p.terminate()
     return 0 if sp.status in ("completed", "limit-reached") else 1
+
+
+def _swarm(n, cfg):
+    """Start n nano spiders: local worker processes leasing URLs from this crawl over loopback. The crawl
+    keeps the frontier, robots.txt, scope and per-host politeness, so more nanos add parallelism across
+    hosts, never more load on one host."""
+    import secrets
+    import socket
+    with socket.socket() as s:
+        s.bind(("127.0.0.1", 0))
+        cfg.coordinator = s.getsockname()[1]
+    token = secrets.token_urlsafe(16)
+    os.environ.update(SPIDER_WORKER_TOKEN=token, SPIDER_COORDINATOR_HOST="127.0.0.1", SPIDER_SWARM=str(n))
+    cfg.workers = max(cfg.workers, n)  # hosts the crawl may fetch in parallel, locally or via nanos
+    url = f"http://127.0.0.1:{cfg.coordinator}"
+    return [subprocess.Popen([sys.executable, str(ROOT / "cli.py"), "worker", url, "--name", f"nano-{i + 1}"],
+                             env=os.environ.copy(), stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                             start_new_session=True) for i in range(n)]
 
 
 def _sec(a, prof):
@@ -470,10 +493,11 @@ def parser():
     c.add_argument("--full", action="store_true", help="re-download everything (no If-None-Match)")
     c.add_argument("--no-sitemaps", action="store_true")
     c.add_argument("--remote", type=int, metavar="PORT", help="let remote workers help (spider worker)")
+    c.add_argument("--swarm", type=int, metavar="N", help="N local nano-spider workers help this crawl")
     c.add_argument("--monitor", action="store_true", help="make sure the web monitor is running")
     c.add_argument("--plain", action="store_true", help="log lines instead of the live view")
     c.set_defaults(fn=_crawl)
-    s = sub.add_parser("sec", help="SEC filings (INS, ACT, 13F) into a versioned dataset")
+    s = sub.add_parser("sec", help="SEC filings (INS, ACT, 13F, F144) into a versioned dataset")
     s.add_argument("family", choices=sorted({f for a in ADAPTERS.values() for f in a.FAMILIES}, key=str.upper),
                    type=str.upper)
     s.add_argument("--env", default="FORWARD", type=str.upper, choices=research.ENVIRONMENTS)
@@ -545,7 +569,7 @@ def parser():
     w.set_defaults(fn=_worker)
     au = sub.add_parser("auto", help="run unattended (default 60 min) collecting lab data, then write a report")
     au.add_argument("--minutes", type=float, default=60)
-    au.add_argument("--families", default="INS,ACT,13F")
+    au.add_argument("--families", default="INS,ACT,13F,F144")
     au.add_argument("--poll", type=float, default=15, help="minutes between checks for newly published EDGAR days")
     au.add_argument("--email", action="store_true", help="email the report (SPIDER_ALERT_EMAIL)")
     au.set_defaults(fn=_auto)

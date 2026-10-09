@@ -1,8 +1,8 @@
 """SEC EDGAR adapter: quarterly listing -> daily form index -> filing -> one event per filing.
 
-Families: INS (Form 4, 4/A), ACT (Schedule 13D and amendments), 13F (13F-HR, 13F-HR/A).
-Only www.sec.gov/Archives is fetched (robots.txt allows it). INS fetches the full submission (.txt,
-header + ownership XML); ACT and 13F fetch only the SGML header (.hdr.sgml), which is all they use.
+Families: INS (Form 4, 4/A), ACT (Schedule 13D and amendments), 13F (13F-HR, 13F-HR/A), F144 (Form 144
+notices of proposed sale, 144/A). Only www.sec.gov/Archives is fetched (robots.txt allows it). INS and F144
+fetch the full submission (.txt, header + XML); ACT and 13F fetch only the SGML header (.hdr.sgml).
 
 Facts are copied as filed (strings), never converted or repaired. A filing that does not support a
 field leaves it null. What the lab counts as an insider purchase or an activist is the lab's call.
@@ -26,8 +26,10 @@ SCHEMA_VERSION = "sec-event/2"
 ACCEPT_TYPES = {"application/json", "application/octet-stream", "text/plain", "text/sgml"}
 FAMILIES = {"INS": ("4", "4/A"),
             "ACT": ("SC 13D", "SC 13D/A", "SCHEDULE 13D", "SCHEDULE 13D/A"),
-            "13F": ("13F-HR", "13F-HR/A")}
-PRIMARY_ROLE = {"INS": "ISSUER", "ACT": "SUBJECT-COMPANY", "13F": "FILER"}
+            "13F": ("13F-HR", "13F-HR/A"),
+            "F144": ("144", "144/A")}
+PRIMARY_ROLE = {"INS": "ISSUER", "ACT": "SUBJECT-COMPANY", "13F": "FILER", "F144": "SUBJECT-COMPANY"}
+FULL_SUBMISSION = {"INS", "F144"}  # families whose XML body is parsed
 EASTERN = ZoneInfo("America/New_York")  # EDGAR's ACCEPTANCE-DATETIME is Eastern wall-clock time
 AFTER_HOURS = (17, 30)  # EDGAR: accepted after 17:30 ET (or on a non-business day) -> next business day's filing date
 
@@ -38,7 +40,8 @@ TIME_BASIS = {
     "acceptance_time": "SEC-HEADER ACCEPTANCE-DATETIME, Eastern wall clock converted to UTC",
     "event_time": {"INS": "CONFORMED PERIOD OF REPORT (date of earliest reported transaction; date only)",
                    "13F": "CONFORMED PERIOD OF REPORT (holdings report date; date only)",
-                   "ACT": "unknown: the event date is in the cover-page narrative, which is not parsed"},
+                   "ACT": "unknown: the event date is in the cover-page narrative, which is not parsed",
+                   "F144": "not applicable: approxSaleDate is a stated intention, kept in details as filed"},
     "effective_time": "not applicable / not provided",
 }
 
@@ -145,7 +148,7 @@ def _day(url, day, body, family):
         form, m = min(rows, key=lambda r: int(r[1]["fcik"]))  # any listed CIK serves the same filing; pick deterministically
         meta = {"index_url": url, "index_date": day.isoformat(), "form": form,
                 "index_ciks": sorted({int(r["cik"]) for _, r in rows})}
-        if family == "INS":
+        if family in FULL_SUBMISSION:
             children.append((f"{BASE}/Archives/{m['file']}", meta))
         else:
             children.append((f"{BASE}/Archives/edgar/data/{m['fcik']}/{acc.replace('-', '')}/{acc}.hdr.sgml", meta))
@@ -311,6 +314,52 @@ def parse_ownership_xml(text):
             "derivative": [txn(t) for t in root.findall("derivativeTable/derivativeTransaction")]}
 
 
+# ---------- Form 144 XML ----------
+def _strip_ns(root):
+    for el in root.iter():
+        if isinstance(el.tag, str) and "}" in el.tag:
+            el.tag = el.tag.split("}", 1)[1]
+    return root
+
+
+def parse_form144_xml(text):
+    """Form 144 (EDGAR XML since 2023-04-13) as filed. Filer credentials are never kept."""
+    m = re.search(r"<XML>\s*(.*?)\s*</XML>", text, re.S)
+    if not m:
+        return {"xml_present": False}
+    xml = m.group(1)
+    if re.search(r"<!(DOCTYPE|ENTITY)", xml, re.I):
+        raise ParseError("Form 144 XML declares a DOCTYPE/ENTITY (refused)")
+    root = _strip_ns(ET.fromstring(xml.encode()))
+    if root.tag != "edgarSubmission":
+        raise ParseError(f"unexpected XML root {root.tag}")
+    f = root.find("formData")
+    info = f.find("issuerInfo") if f is not None else None
+    sec_info = [{"class": _v(s, "securitiesClassTitle"), "units_to_sell": _v(s, "noOfUnitsSold"),
+                 "aggregate_market_value": _v(s, "aggregateMarketValue"),
+                 "units_outstanding": _v(s, "noOfUnitsOutstanding"), "approx_sale_date": _v(s, "approxSaleDate"),
+                 "exchange": _v(s, "securitiesExchangeName")}
+                for s in (f.findall("securitiesInformation") if f is not None else [])]
+    acquired = [{"class": _v(s, "securitiesClassTitle"), "acquired_date": _v(s, "acquiredDate"),
+                 "nature": _v(s, "natureOfAcquisitionTransaction"), "amount": _v(s, "amountOfSecuritiesAcquired"),
+                 "is_gift": _v(s, "isGiftTransaction")}
+                for s in (f.findall("securitiesToBeSold") if f is not None else [])]
+    past = [{"seller": _v(s, "sellerDetails/name"), "sale_date": _v(s, "saleDate"),
+             "amount": _v(s, "amountOfSecuritiesSold"), "gross_proceeds": _v(s, "grossProceeds")}
+            for s in (f.findall("securitiesSoldInPast3Months") if f is not None else [])]
+    plans = {el.tag: (el.text or "").strip() for el in root.iter()
+             if isinstance(el.tag, str) and "plan" in el.tag.lower() and (el.text or "").strip()}
+    rel = [(r.text or "").strip() for r in (info.findall("relationshipsToIssuer/relationshipToIssuer")
+                                              if info is not None else [])]
+    return {"xml_present": True, "submission_type": _v(root, "headerData/submissionType"),
+            "issuer_cik": _v(info, "issuerCik"), "issuer_name": _v(info, "issuerName"),
+            "person": _v(info, "nameOfPersonForWhoseAccountTheSecuritiesAreToBeSold"),
+            "relationships": [r for r in rel if r], "securities": sec_info, "acquired": acquired,
+            "sold_past_3_months": past,
+            "nothing_sold_past_3_months": _v(f, "nothingToReportFlagOnSecuritiesSoldInPast3Months"),
+            "notice_date": _v(f, "noticeSignature/noticeDate"), "plan_fields": plans}
+
+
 def _decode(body):
     try:
         return body.decode("utf-8")
@@ -343,7 +392,8 @@ def _filing(path, body, family):
         "times": {"retrieval_time": None, "publication_time": None, "acceptance_time": accepted,
                   "event_time": period if family in ("INS", "13F") else None, "effective_time": None},
         "time_basis": {k: (v[family] if isinstance(v, dict) else v) for k, v in TIME_BASIS.items()},
-        "details": parse_ownership_xml(text) if family == "INS" else {},
+        "details": (parse_ownership_xml(text) if family == "INS"
+                    else parse_form144_xml(text) if family == "F144" else {}),
         "parse_notes": [problem] if problem else [],
     }
     return rec
@@ -375,6 +425,11 @@ def validate(rec):
             why.append("identifier: XML issuerCik differs from header ISSUER CIK")
         if d.get("document_type") != form:
             why.append("identifier: XML documentType differs from header form")
+    if fam == "F144" and d.get("xml_present"):
+        if (d.get("issuer_cik") or "").zfill(10) != rec.get("cik"):
+            why.append("identifier: XML issuerCik differs from header SUBJECT COMPANY CIK")
+        if d.get("submission_type") != form:
+            why.append("identifier: XML submissionType differs from header form")
     acc, fd, idx = rec.get("accepted_at"), rec.get("filing_date"), rec.get("index_date")
     if acc and fd:
         local = datetime.fromisoformat(acc.replace("Z", "+00:00")).astimezone(EASTERN).date()

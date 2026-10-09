@@ -2,9 +2,10 @@
 """spider: one command for everything.
 
   spider URL                          crawl a site (same as: spider crawl URL)
-  spider crawl URL [URL...] [-d 2] [-n 200] [--find TEXT] [--render] [--monitor]
+  spider crawl URL [URL...] [-d 2] [-n 200] [--find TEXT] [--render] [--monitor] [--swarm N]
+  spider swarm N URL [URL...]         crawl with N local nano-spider workers (same as --swarm N)
   spider sec INS [--from DATE] [--to DATE] [--env FORWARD]     SEC filings into a dataset
-  spider auto [--minutes 60]          unattended: collect lab data (INS, ACT, 13F FORWARD), then report
+  spider auto [--minutes 60]          unattended: collect lab data (INS, ACT, 13F, F144 FORWARD), then report
   spider status [ID] [-w]             board (-w: live) / one crawl         spider stop|pause|continue ID
   spider resume ID [-n PAGES] [--minutes M]
   spider export ID [json|jsonl|csv|graph|warc|parquet]            spider export research warc
@@ -77,6 +78,8 @@ def main(argv=None):
     prof = load_profile(profile)
     if argv and argv[0].startswith(("http://", "https://")):
         argv = ["crawl", *argv]
+    if argv[:1] == ["swarm"] and len(argv) > 2:  # spider swarm N URL... = spider crawl URL... --swarm N
+        argv = ["crawl", *argv[2:], "--swarm", argv[1]]
     import commands
     return commands.run(argv, prof, profile)
 

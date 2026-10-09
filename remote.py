@@ -2,6 +2,7 @@
 
     spider crawl https://example.com --remote 8766          # coordinator (prints a worker token)
     spider worker http://192.168.1.157:8766 --token TOKEN   # on any LAN machine with this repo
+    spider swarm 8 https://example.com                      # 8 local "nano spider" workers on loopback
 
 The coordinator keeps the frontier, robots.txt, scope and politeness: a URL is leased together with the
 earliest time it may be requested, and every result is re-checked for scope before it is accepted.
@@ -160,6 +161,7 @@ class Coordinator:
                     f.set_exception(OSError("crawl ended before a worker took this URL"))
             self.pending.clear()
         self.server.shutdown()
+        self.server.server_close()  # stop listening, so workers see the crawl is over at once
 
 
 def work(coordinator, token, name=None, once=False, ip_blocked=None):
@@ -177,9 +179,16 @@ def work(coordinator, token, name=None, once=False, ip_blocked=None):
         with urllib.request.urlopen(req, timeout=60) as r:
             return json.loads(r.read())
 
-    done = 0
+    done, connected, started = 0, False, time.monotonic()
     while True:
-        job = post("/lease", {"token": token, "worker": name})
+        try:
+            job = post("/lease", {"token": token, "worker": name})
+            connected = True
+        except OSError:  # coordinator not up yet (swarm start) or gone (crawl finished)
+            if connected or time.monotonic() - started > 60:
+                return done
+            time.sleep(1)
+            continue
         if not job.get("lease"):
             if once:
                 return done

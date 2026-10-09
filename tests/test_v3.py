@@ -751,3 +751,41 @@ def test_autopilot_todo_uses_eastern_date(monkeypatch):
     assert days and max(days) == dt.date(2026, 10, 8)
     for d in days[-3:]:
         research.check_job("INS", "FORWARD", d, d)  # raises Refused on a future day
+
+
+def test_worker_waits_for_a_late_coordinator_and_stops_when_it_goes():
+    import socket
+
+    import remote
+    with socket.socket() as s:
+        s.bind(("127.0.0.1", 0))
+        port = s.getsockname()[1]
+    out = {}
+    t = threading.Thread(target=lambda: out.update(done=remote.work(f"http://127.0.0.1:{port}", "tok", name="nano-1")),
+                         daemon=True)
+    t.start()
+    time.sleep(1.5)  # the nano starts before its coordinator, as in a swarm
+    assert t.is_alive()
+    coord = remote.Coordinator(port, host="127.0.0.1", token="tok")
+    time.sleep(1.5)
+    assert "nano-1" in coord.last_poll  # it connected once the coordinator came up
+    coord.close()
+    t.join(10)
+    assert not t.is_alive() and out["done"] == 0  # and it exits once the crawl's coordinator is gone
+
+
+def test_swarm_starts_n_loopback_nanos_and_cli_shorthand(monkeypatch):
+    import cli
+    import commands
+    started = []
+    monkeypatch.setattr(commands.subprocess, "Popen", lambda args, **k: started.append((args, k["env"])) or object())
+    cfg = spider.Config(start_url="https://example.com/", workers=2)
+    nanos = commands._swarm(3, cfg)
+    assert len(nanos) == 3 and cfg.workers == 3 and cfg.coordinator > 0
+    assert [a[-1] for a, _ in started] == ["nano-1", "nano-2", "nano-3"]
+    assert all(a[3] == f"http://127.0.0.1:{cfg.coordinator}" for a, _ in started)
+    assert all(e["SPIDER_COORDINATOR_HOST"] == "127.0.0.1" and e["SPIDER_WORKER_TOKEN"] for _, e in started)
+    seen = {}
+    monkeypatch.setattr(commands, "run", lambda argv, prof, profile: seen.update(argv=argv) or 0)
+    cli.main(["swarm", "4", "https://example.com", "-n", "10"])
+    assert seen["argv"] == ["crawl", "https://example.com", "-n", "10", "--swarm", "4"]

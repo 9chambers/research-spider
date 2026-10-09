@@ -1,12 +1,13 @@
 """spider auto: run unattended for a fixed time, collecting what the quant lab can use, then write a report.
 
-    spider auto                     # 60 minutes, families INS, ACT, 13F
+    spider auto                     # 60 minutes, families INS, ACT, 13F, F144
     spider auto --minutes 30 --families INS
 
 What it collects (all inside the research firewall's open FORWARD window, never the sealed holdout):
   INS  Form 4 / 4/A   insider transactions: feeds INS-FWD, and the sale rows feed INS-S (backlog #1)
   ACT  SC 13D / 13D/A activist stakes: feeds ACT-PAPER
   13F  13F-HR         institutional holdings filings (backlog #2)
+  F144 144 / 144/A    notices of proposed insider sales: feeds RET-144 (IDEA; researcher decision R-4)
 
 One acquisition per family per EDGAR business day, oldest first. A day counts as done only when its daily
 index was actually read (EDGAR publishes it late in the evening), so today is retried every --poll minutes
@@ -23,7 +24,7 @@ import spider
 from adapters import sec
 
 REPORTS = spider.DATA_DIR.parent / "reports"
-FAMILIES = ("INS", "ACT", "13F")
+FAMILIES = ("INS", "ACT", "13F", "F144")
 
 
 def forward_start(family):
@@ -131,7 +132,7 @@ def window_datasets(families):
 
 def summarize(rows):
     """Findings from the given datasets (filings as filed; no prices joined, no returns)."""
-    seen, out = set(), {"INS": {"purchases": [], "sales": [], "filings": 0}, "ACT": [], "13F": []}
+    seen, out = set(), {"INS": {"purchases": [], "sales": [], "filings": 0}, "ACT": [], "13F": [], "F144": []}
     for r in rows:
         did = r.get("dataset")
         if not did or did in seen:
@@ -155,6 +156,14 @@ def summarize(rows):
                             "value_as_filed": round(sh * px) if sh and px else None, "date": t.get("transaction_date"),
                             "accepted_at": e["accepted_at"], "event_id": e["event_id"]}
                     out["INS"]["purchases" if t["code"] == "P" else "sales"].append(item)
+            elif r["family"] == "F144":
+                det = e.get("details") or {}
+                s0 = (det.get("securities") or [{}])[0]
+                out["F144"].append({"issuer": det.get("issuer_name") or e.get("company"), "person": det.get("person"),
+                                    "relationship": ", ".join(det.get("relationships") or []),
+                                    "units": s0.get("units_to_sell"), "value": s0.get("aggregate_market_value"),
+                                    "approx_sale_date": s0.get("approx_sale_date"), "accepted_at": e["accepted_at"],
+                                    "event_id": e["event_id"]})
             else:
                 ents = {x.get("role"): x.get("name") for x in e.get("entities") or []}
                 out[r["family"]].append({"form": e.get("form"), "accepted_at": e["accepted_at"],
@@ -214,6 +223,15 @@ def report(started, minutes, families, rows):
         md += ["## 13F: institutional holdings filings", "", f"{len(s['13F'])} filings. Holdings tables are not parsed "
                "(header-only acquisition); filers:", ""]
         md += [f"- {x['filer']} ({x['form']}, {x['accepted_at']})" for x in s["13F"][:40]]
+        md.append("")
+    if "F144" in families:
+        f144 = sorted(s["F144"], key=lambda x: -(_num(x["value"]) or 0))
+        md += ["## F144: notices of proposed sale (Form 144)", "", f"{len(f144)} notices (intentions to sell, as filed; "
+               "whether the sale happened is a later Form 4 question for RET-144). Largest by stated value:", "",
+               "| issuer | person | relationship | units | value as filed | approx. sale date | accepted |",
+               "|---|---|---|---|---|---|---|"]
+        md += [f"| {x['issuer']} | {x['person']} | {x['relationship']} | {x['units']} | {x['value']} | "
+               f"{x['approx_sale_date']} | {x['accepted_at']} |" for x in f144[:25]] or ["| none | | | | | | |"]
         md.append("")
     md += ["## For the lab", "", "- Datasets: `~/research-spider/data/research/datasets/` (immutable, hashed); catalogue "
            "`feeds/catalogue.json`; verify with `spider verify`, trace any event with `spider trace EVENT_ID`.",

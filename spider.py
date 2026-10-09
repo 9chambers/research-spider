@@ -65,18 +65,47 @@ BINARY_EXT = re.compile(
     r"pdf|docx?|xlsx?|pptx?|odt|ods|epub|woff2?|ttf|otf|eot|css|js|json|xml|rss|csv|txt|xbrl)$", re.I)
 TERMINAL_STATUSES = {"completed", "stopped", "limit-reached", "failed"}
 NEW_STATS = ("not_modified", "near_duplicates", "traps", "records", "quarantined", "sitemap_urls")
-_SPIDER_ART = [
-    "             │             ",
-    "             │             ",
-    " ╲       ╲   │   ╱       ╱ ",
-    "  ╲       ╲  │  ╱       ╱  ",
-    "   ╲▁▁▁    ╲▄█▄╱    ▁▁▁╱   ",
-    "       ▔▔▔▔█●█●█▔▔▔▔       ",
-    "   ╱▔▔▔▔▔▔▄█████▄▔▔▔▔▔▔╲   ",
-    "  ╱   ▁▁▁▁███████▁▁▁▁   ╲  ",
-    " ╱   ╱    ▀█████▀    ╲   ╲ ",
-    "    ╱       ▀▀▀       ╲    ",
-]
+_MIRROR = str.maketrans("╱╲╭╮╰╯▌▐", "╲╱╮╭╯╰▐▌")
+
+
+def _sym(rows):
+    """Left halves + centre column -> lines mirrored about the centre (keeps the art symmetric)."""
+    return [left + mid + left[::-1].translate(_MIRROR) for left, mid in rows]
+
+
+_SPIDER_ART = _sym([  # hanging on its thread: head with eyes, round abdomen, eight jointed legs
+    ("                 ", "│"),
+    ("                 ", "│"),
+    ("    ╱╲           ", "│"),
+    ("   ╱  ╲   ╱╲   ▄█", "█"),
+    ("  ╱    ╲ ╱  ╲ █● ", "▀"),
+    (" ╱     ╱╲    ╲▀██", "█"),
+    ("╱     ╱  ╲▁▁▁▁▄██", "█"),
+    ("     ╱   ╱╲ ▄████", "█"),
+    ("    ╱   ╱  ╲█████", "█"),
+    ("       ╱    ▀████", "█"),
+    ("        ╱    ▀▀██", "█"),
+    ("                ▀", "▀"),
+])
+_NANO = _sym([("╱╲▄", "█"), ("╱ ▀", "█")])  # one nano spider, 7 columns
+
+
+def _swarm_art(rows=12, drops=(2, 6, 1, 8, 4), gap=8):
+    """Nano spiders dropping from one strand of web at different heights."""
+    width = gap * (len(drops) - 1) + len(_NANO[0])
+    g = [list("┄" * width)] + [[" "] * width for _ in range(rows - 1)]
+    for k, d in enumerate(drops):
+        c = k * gap
+        g[0][c + 3] = "┬"
+        for r in range(1, d + 1):
+            g[r][c + 3] = "│"
+        for i, line in enumerate(_NANO):
+            for j, ch in enumerate(line):
+                if ch != " ":
+                    g[d + 1 + i][c + j] = ch
+    return ["".join(r) for r in g]
+
+
 _WORD = [
     "███████╗██████╗ ██╗██████╗ ███████╗██████╗ ",
     "██╔════╝██╔══██╗██║██╔══██╗██╔════╝██╔══██╗",
@@ -85,18 +114,33 @@ _WORD = [
     "███████║██║     ██║██████╔╝███████╗██║  ██║",
     "╚══════╝╚═╝     ╚═╝╚═════╝ ╚══════╝╚═╝  ╚═╝",
 ]
-_SIDE = ["", "         R  E  S  E  A  R  C  H", *_WORD, f"  polite · concurrent · evidence-first   v{VERSION}", ""]
-LOGO = "\n".join(f"{a}   {b}".rstrip() for a, b in zip(_SPIDER_ART, _SIDE))
+
+
+def _banner(swarm=0):
+    title = "         S  W  A  R  M" if swarm else "         R  E  S  E  A  R  C  H"
+    tag = (f"  {swarm} nano spiders · one frontier · polite per host   v{VERSION}" if swarm
+           else f"  polite · concurrent · evidence-first   v{VERSION}")
+    art = _swarm_art() if swarm else _SPIDER_ART
+    side = ["", "", "", title, *_WORD, tag, ""]
+    pad = max(len(a) for a in art)
+    return "\n".join(f"{a.ljust(pad)}   {b}".rstrip() for a, b in zip(art, side))
+
+
+LOGO = _banner()
 _GRADIENT = (51, 45, 39, 33, 63, 99, 135, 171, 207, 213)  # 256-colour cyan -> blue -> violet -> pink
 
 
-def logo(color=False, width=None):
-    """The banner, cut to `width` columns; with color=True, a left-to-right 256-colour gradient (terminals only)."""
-    plain = [line[:width] if width else line for line in LOGO.splitlines()]
+def logo(color=False, width=None, swarm=None):
+    """The banner (the swarm banner while nano spiders help: SPIDER_SWARM=N), cut to `width` columns; with
+    color=True, a left-to-right 256-colour gradient (terminals only)."""
+    if swarm is None:
+        swarm = int(os.environ.get("SPIDER_SWARM") or 0)
+    text = _banner(swarm) if swarm else LOGO
+    plain = [line[:width] if width else line for line in text.splitlines()]
     if not color:
         return "\n".join(plain)
     out = []
-    span = max(len(line) for line in LOGO.splitlines())  # one gradient across the whole banner, by column
+    span = max(len(line) for line in text.splitlines())  # one gradient across the whole banner, by column
     for line in plain:
         out.append("".join(c if c == " " else f"\x1b[38;5;{_GRADIENT[min(len(_GRADIENT) - 1, i * len(_GRADIENT) // span)]}m{c}"
                            for i, c in enumerate(line)) + "\x1b[0m")
@@ -1261,7 +1305,9 @@ class Spider:
                                         f"workers={self.cfg.workers}")
         if self.cfg.coordinator and self.remote is None:
             import remote
-            self.remote = remote.Coordinator(self.cfg.coordinator)
+            self.remote = remote.Coordinator(self.cfg.coordinator,  # swarm: loopback and a preset token
+                                             host=os.environ.get("SPIDER_COORDINATOR_HOST", "0.0.0.0"),
+                                             token=os.environ.get("SPIDER_WORKER_TOKEN") or None)
             self.event("REMOTE", "", f"coordinator on :{self.cfg.coordinator}; token {self.remote.token}")
         pool = ThreadPoolExecutor(max_workers=max(1, self.cfg.workers), thread_name_prefix="fetch")
         inflight, abort = self.inflight, False
