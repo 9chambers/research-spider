@@ -90,9 +90,12 @@ _SPIDER_ART = _sym([  # hanging on its thread: head with eyes, round abdomen, ei
 _NANO = _sym([("╱╲▄", "█"), ("╱ ▀", "█")])  # one nano spider, 7 columns
 
 
-def _swarm_art(rows=12, drops=(2, 6, 1, 8, 4), gap=8, frame=0):
-    """Nano spiders dropping from one strand of web at different heights (each bobs one row, out of phase)."""
-    drops = [d + (frame // 2 + k) % 2 for k, d in enumerate(drops)]
+_DROPS = (2, 6, 1, 8, 4, 7, 3, 5)  # ponytail: draws at most 8 spiders (banner width); more workers show as 8
+
+
+def _swarm_art(n=5, rows=12, gap=8, frame=0):
+    """n nano spiders dropping from one strand of web at different heights (each bobs one row, out of phase)."""
+    drops = [d + (frame // 2 + k) % 2 for k, d in enumerate(_DROPS[:n])]
     width = gap * (len(drops) - 1) + len(_NANO[0])
     g = [list("┄" * width)] + [[" "] * width for _ in range(rows - 1)]
     for k, d in enumerate(drops):
@@ -125,7 +128,7 @@ def _banner(swarm=0, frame=0):
     tag = (f"  {swarm} nano spiders · one frontier · polite per host   v{VERSION}" if swarm
            else f"  polite · concurrent · evidence-first   v{VERSION}")
     if swarm:
-        art = _swarm_art(frame=frame)
+        art = _swarm_art(swarm, frame=frame)
     else:  # constant height, so the board below never jumps
         k, top, blank = _BOB[frame % len(_BOB)], _SPIDER_ART[:2], " " * len(_SPIDER_ART[0])
         art = top + top[:1] * k + _SPIDER_ART[2:] + [blank] * (max(_BOB) - k)
