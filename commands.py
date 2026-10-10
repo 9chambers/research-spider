@@ -151,12 +151,16 @@ def _next_auto():
         return ""
 
 
+def _banner():
+    return spider.logo(color=sys.stdout.isatty(), width=shutil.get_terminal_size().columns)
+
+
 def _board(n):
-    """The terminal status board: autopilot (last report, next run, pending days) and recent crawls."""
+    """The terminal status board below the banner: autopilot (last report, next run, pending days) and recent
+    crawls."""
     import autopilot
     import monitor
-    tty = sys.stdout.isatty()
-    lines = [spider.logo(color=tty, width=shutil.get_terminal_size().columns), "", "AUTOPILOT"]
+    lines = ["", "AUTOPILOT"]
     reports = sorted(autopilot.REPORTS.glob("auto-*.json"))
     if reports:
         r = json.loads(reports[-1].read_text())
@@ -182,13 +186,21 @@ def _status(a, prof):
         print(spider.summary(s))
         return 0
     if not a.watch:
-        print(_board(a.n))
+        print(_banner() + "\n" + _board(a.n))
         return 0
+    body, read_at = "", 0.0
     try:
-        while True:
-            sys.stdout.write("\x1b[H\x1b[J" + _board(a.n) + f"\n\n  {datetime.now():%H:%M:%S} · Ctrl+C to quit\n")
+        while True:  # the banner animates every 0.25 s; the board's files are re-read every 5 s
+            if time.monotonic() - read_at > 5:
+                body, read_at = _board(a.n), time.monotonic()
+            cols, rows = shutil.get_terminal_size()
+            banner = _banner()
+            room = max(0, rows - banner.count("\n") - 4)  # keep the banner on screen: cut the board, not it
+            frame = "\n".join([banner, *(line[:cols] for line in body.split("\n")[:room]), "",
+                               f"  {datetime.now():%H:%M:%S} · Ctrl+C to quit"])
+            sys.stdout.write("\x1b[H" + frame.replace("\n", "\x1b[K\n") + "\x1b[K\x1b[J")
             sys.stdout.flush()
-            time.sleep(5)
+            time.sleep(0.25)
     except KeyboardInterrupt:
         return 0
 

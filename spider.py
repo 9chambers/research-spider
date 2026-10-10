@@ -90,8 +90,9 @@ _SPIDER_ART = _sym([  # hanging on its thread: head with eyes, round abdomen, ei
 _NANO = _sym([("╱╲▄", "█"), ("╱ ▀", "█")])  # one nano spider, 7 columns
 
 
-def _swarm_art(rows=12, drops=(2, 6, 1, 8, 4), gap=8):
-    """Nano spiders dropping from one strand of web at different heights."""
+def _swarm_art(rows=12, drops=(2, 6, 1, 8, 4), gap=8, frame=0):
+    """Nano spiders dropping from one strand of web at different heights (each bobs one row, out of phase)."""
+    drops = [d + (frame // 2 + k) % 2 for k, d in enumerate(drops)]
     width = gap * (len(drops) - 1) + len(_NANO[0])
     g = [list("┄" * width)] + [[" "] * width for _ in range(rows - 1)]
     for k, d in enumerate(drops):
@@ -116,35 +117,46 @@ _WORD = [
 ]
 
 
-def _banner(swarm=0):
+_BOB = (0, 1, 2, 2, 1, 0)  # rows the big spider drops down its thread, frame by frame
+
+
+def _banner(swarm=0, frame=0):
     title = "         S  W  A  R  M" if swarm else "         R  E  S  E  A  R  C  H"
     tag = (f"  {swarm} nano spiders · one frontier · polite per host   v{VERSION}" if swarm
            else f"  polite · concurrent · evidence-first   v{VERSION}")
-    art = _swarm_art() if swarm else _SPIDER_ART
+    if swarm:
+        art = _swarm_art(frame=frame)
+    else:  # constant height, so the board below never jumps
+        k, top, blank = _BOB[frame % len(_BOB)], _SPIDER_ART[:2], " " * len(_SPIDER_ART[0])
+        art = top + top[:1] * k + _SPIDER_ART[2:] + [blank] * (max(_BOB) - k)
     side = ["", "", "", title, *_WORD, tag, ""]
+    side += [""] * (len(art) - len(side))
     pad = max(len(a) for a in art)
     return "\n".join(f"{a.ljust(pad)}   {b}".rstrip() for a, b in zip(art, side))
 
 
 LOGO = _banner()
-_GRADIENT = (51, 45, 39, 33, 63, 99, 135, 171, 207, 213)  # 256-colour cyan -> blue -> violet -> pink
 
 
 def logo(color=False, width=None, swarm=None):
-    """The banner (the swarm banner while nano spiders help: SPIDER_SWARM=N), cut to `width` columns; with
-    color=True, a left-to-right 256-colour gradient (terminals only)."""
+    """The banner (the swarm banner while nano spiders help: SPIDER_SWARM=N), cut to `width` columns.
+    color=True (terminals only): black and white, animated by the clock, so every redraw is the next
+    frame: the spider bobs on its thread and a white shimmer sweeps across a grey ramp."""
     if swarm is None:
         swarm = int(os.environ.get("SPIDER_SWARM") or 0)
-    text = _banner(swarm) if swarm else LOGO
+    frame = int(time.time() * 4) if color else 0
+    text = _banner(swarm, frame)
     plain = [line[:width] if width else line for line in text.splitlines()]
     if not color:
         return "\n".join(plain)
-    out = []
-    span = max(len(line) for line in text.splitlines())  # one gradient across the whole banner, by column
-    for line in plain:
-        out.append("".join(c if c == " " else f"\x1b[38;5;{_GRADIENT[min(len(_GRADIENT) - 1, i * len(_GRADIENT) // span)]}m{c}"
-                           for i, c in enumerate(line)) + "\x1b[0m")
-    return "\n".join(out)
+    span = max(len(line) for line in text.splitlines())
+    shine = frame * 3 % (span + 24) - 12  # column of the shimmer's centre
+
+    def grey(i):  # 256-colour greys 244..252 left to right; 255 (white) inside the shimmer
+        return 255 if abs(i - shine) < 4 else 244 + 8 * i // span
+
+    return "\n".join("".join(c if c == " " else f"\x1b[38;5;{grey(i)}m{c}" for i, c in enumerate(line)) + "\x1b[0m"
+                     for line in plain)
 
 
 def contact():
