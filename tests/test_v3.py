@@ -789,3 +789,16 @@ def test_swarm_starts_n_loopback_nanos_and_cli_shorthand(monkeypatch):
     monkeypatch.setattr(commands, "run", lambda argv, prof, profile: seen.update(argv=argv) or 0)
     cli.main(["swarm", "4", "https://example.com", "-n", "10"])
     assert seen["argv"] == ["crawl", "https://example.com", "-n", "10", "--swarm", "4"]
+
+
+def test_resume_minutes_means_more_minutes(tmp_path, monkeypatch):
+    import argparse
+    import commands
+    st = tmp_path / "s.json"
+    st.write_text(json.dumps({"status": "limit-reached", "elapsed": 2704.0}))
+    got = {}
+    monkeypatch.setattr(spider, "find_state", lambda cid: st)
+    monkeypatch.setattr(spider, "resume_spider", lambda cid, **kw: (got.update(kw) or object(), {}))
+    monkeypatch.setattr(spider, "run_cli", lambda *a, **k: None)
+    a = argparse.Namespace(id="x", pages=None, minutes=45, plain=True, swarm=None)
+    assert commands._resume(a, {}) == 0 and got["max_runtime"] == 2704.0 + 45 * 60

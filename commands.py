@@ -123,9 +123,16 @@ def _resume(a, prof):
         argv = ["resume", a.id] + (["--max-pages", str(a.pages)] if a.pages else []) + \
                (["--max-runtime", str(a.minutes * 60)] if a.minutes else []) + (["--plain"] if a.plain else [])
         return research.main(argv)
-    sp, _ = spider.resume_spider(a.id, max_pages=a.pages, max_runtime=a.minutes * 60 if a.minutes else None,
+    # --minutes M = M more minutes: max_runtime is checked against the crawl's cumulative elapsed time
+    sp, _ = spider.resume_spider(a.id, max_pages=a.pages,
+                                 max_runtime=state.get("elapsed", 0) + a.minutes * 60 if a.minutes else None,
                                  live=False if a.plain else None)
-    spider.run_cli(sp, False, resumed=True)
+    nanos = _swarm(a.swarm, sp.cfg) if a.swarm else []
+    try:
+        spider.run_cli(sp, False, resumed=True)
+    finally:
+        for p in nanos:
+            p.terminate()
     return 0
 
 
@@ -521,7 +528,8 @@ def parser():
     r = sub.add_parser("resume", help="continue a stopped crawl or SEC job")
     r.add_argument("id")
     r.add_argument("-n", "--pages", type=int)
-    r.add_argument("--minutes", type=float)
+    r.add_argument("--minutes", type=float, help="run M more minutes")
+    r.add_argument("--swarm", type=int, metavar="N", help="N local nano-spider workers help this crawl")
     r.add_argument("--plain", action="store_true")
     r.set_defaults(fn=_resume)
     for name in ("stop", "pause", "continue"):
