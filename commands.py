@@ -67,6 +67,8 @@ def _crawl(a, prof):
         http2=a.http2 or prof.get("http2", False), types=a.docs.split(",") if a.docs else ["all"],
         prefer=a.prefer or [], include=a.only or [], exclude=a.skip or [], redact_pii=a.redact,
         conditional=not a.full, sitemaps=not a.no_sitemaps, coordinator=a.remote or 0)
+    if a.mb:
+        cfg.max_total = int(a.mb * 1e6)
     nanos = _swarm(a.swarm, cfg) if a.swarm else []
     try:
         sp = spider.Spider(cfg, live=False if a.plain else None)
@@ -126,6 +128,7 @@ def _resume(a, prof):
     # --minutes M = M more minutes: max_runtime is checked against the crawl's cumulative elapsed time
     sp, _ = spider.resume_spider(a.id, max_pages=a.pages,
                                  max_runtime=state.get("elapsed", 0) + a.minutes * 60 if a.minutes else None,
+                                 max_total=int((state.get("stats") or {}).get("bytes", 0) + a.mb * 1e6) if a.mb else None,
                                  live=False if a.plain else None)
     nanos = _swarm(a.swarm, sp.cfg) if a.swarm else []
     try:
@@ -499,6 +502,7 @@ def parser():
     c.add_argument("-d", "--depth", type=int)
     c.add_argument("-n", "--pages", type=int, help="max pages (default 200)")
     c.add_argument("--minutes", type=float, help="max runtime (default 30)")
+    c.add_argument("--mb", type=float, help="max megabytes downloaded (default 200)")
     c.add_argument("--find", help="report pages containing this text")
     c.add_argument("--delay", type=float, help="seconds between requests to one host (min 0.2)")
     c.add_argument("--workers", type=int, help="parallel fetches across hosts (default 4)")
@@ -529,6 +533,7 @@ def parser():
     r.add_argument("id")
     r.add_argument("-n", "--pages", type=int)
     r.add_argument("--minutes", type=float, help="run M more minutes")
+    r.add_argument("--mb", type=float, help="download up to MB more megabytes")
     r.add_argument("--swarm", type=int, metavar="N", help="N local nano-spider workers help this crawl")
     r.add_argument("--plain", action="store_true")
     r.set_defaults(fn=_resume)

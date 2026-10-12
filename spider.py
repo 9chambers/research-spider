@@ -1506,7 +1506,7 @@ def summary(s):
         out.append(f"  {'MATCH':5} {'COUNT':>5}  URL  TITLE")
         out += [f"  MATCH {m['count']:>5}  {m['url']}  {m['title']}" for m in s["matches"]]
     if s["status"] != "completed":
-        more = "  --pages N / --minutes M" if s["status"] == "limit-reached" else ""
+        more = "  --pages N / --minutes M / --mb MB" if s["status"] == "limit-reached" else ""
         out.append(f"\nresume with: spider resume {s['crawl_id']}{more}")
     return "\n".join(out)
 
@@ -1637,7 +1637,8 @@ def main(argv=None):
     return 0
 
 
-def resume_spider(crawl_id, depth=None, max_pages=None, max_runtime=None, live=None, data_dir=DATA_DIR):
+def resume_spider(crawl_id, depth=None, max_pages=None, max_runtime=None, live=None, data_dir=DATA_DIR,
+                  max_total=None):
     state = json.loads(find_state(crawl_id, data_dir).read_text())
     if "research" in state:
         raise SystemExit(f"{crawl_id} is a research acquisition; use: spider resume {crawl_id}")
@@ -1646,7 +1647,8 @@ def resume_spider(crawl_id, depth=None, max_pages=None, max_runtime=None, live=N
     if state["status"] in ("running", "paused") and state.get("pid") != os.getpid() and pid_alive(state["pid"]):
         raise SystemExit(f"{crawl_id} is still running (pid {state['pid']})")
     cfg = Config(**{f.name: state["config"][f.name] for f in fields(Config) if f.name in state["config"]})
-    for name, v in (("depth", depth), ("max_pages", max_pages), ("max_runtime", max_runtime)):
+    for name, v in (("depth", depth), ("max_pages", max_pages), ("max_runtime", max_runtime),
+                    ("max_total", max_total)):
         if v is not None:  # raising a limit is how a limit-reached crawl continues
             setattr(cfg, name, v)
     return Spider(cfg, data_dir=data_dir, resume_state=state, live=live), state

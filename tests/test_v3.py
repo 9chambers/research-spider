@@ -800,5 +800,18 @@ def test_resume_minutes_means_more_minutes(tmp_path, monkeypatch):
     monkeypatch.setattr(spider, "find_state", lambda cid: st)
     monkeypatch.setattr(spider, "resume_spider", lambda cid, **kw: (got.update(kw) or object(), {}))
     monkeypatch.setattr(spider, "run_cli", lambda *a, **k: None)
-    a = argparse.Namespace(id="x", pages=None, minutes=45, plain=True, swarm=None)
+    a = argparse.Namespace(id="x", pages=None, minutes=45, mb=None, plain=True, swarm=None)
     assert commands._resume(a, {}) == 0 and got["max_runtime"] == 2704.0 + 45 * 60
+
+
+def test_resume_mb_means_more_megabytes(tmp_path, monkeypatch):
+    import argparse
+    import commands
+    st = tmp_path / "s.json"
+    st.write_text(json.dumps({"status": "limit-reached", "elapsed": 10.0, "stats": {"bytes": 200_000_000}}))
+    got = {}
+    monkeypatch.setattr(spider, "find_state", lambda cid: st)
+    monkeypatch.setattr(spider, "resume_spider", lambda cid, **kw: (got.update(kw) or object(), {}))
+    monkeypatch.setattr(spider, "run_cli", lambda *a, **k: None)
+    a = argparse.Namespace(id="x", pages=None, minutes=None, mb=300, plain=True, swarm=None)
+    assert commands._resume(a, {}) == 0 and got["max_total"] == 500_000_000 and got["max_runtime"] is None
