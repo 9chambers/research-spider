@@ -1,0 +1,161 @@
+<SEC-DOCUMENT>0001276144-26-000009.txt : 20261104
+<SEC-HEADER>0001276144-26-000009.hdr.sgml : 20261104
+<ACCEPTANCE-DATETIME>20261104115320
+ACCESSION NUMBER:		0001276144-26-000009
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261103
+FILED AS OF DATE:		20261104
+DATE AS OF CHANGE:		20261104
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Kowaleski John E.
+		CENTRAL INDEX KEY:			0002162901
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	811-21583
+		FILM NUMBER:		261520888
+
+	MAIL ADDRESS:	
+		STREET 1:		53 STATE STREET, 27TH FLOOR
+		CITY:			BOSTON
+		STATE:			MA
+		ZIP:			02109
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Clough Global Dividend & Income Fund
+		CENTRAL INDEX KEY:			0001288795
+		ORGANIZATION NAME:           	
+		EIN:				201048784
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1031
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1700 BROADWAY
+		STREET 2:		SUITE 2100
+		CITY:			DENVER
+		STATE:			CO
+		BUSINESS PHONE:		855-425-6844
+
+	MAIL ADDRESS:	
+		STREET 1:		1700 BROADWAY
+		STREET 2:		SUITE 2100
+		CITY:			DENVER
+		STATE:			CO
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Clough Dividend & Income Fund
+		DATE OF NAME CHANGE:	20160805
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Clough Global Allocation Fund
+		DATE OF NAME CHANGE:	20040624
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Clough Global Opportunities Fund
+		DATE OF NAME CHANGE:	20040428
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>primary_doc.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-03</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001288795</issuerCik>
+        <issuerName>Clough Global Dividend &amp; Income Fund</issuerName>
+        <issuerTradingSymbol>GLV</issuerTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002162901</rptOwnerCik>
+            <rptOwnerName>Kowaleski John E.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>53 STATE STREET, 27TH FLOOR</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>BOSTON</rptOwnerCity>
+            <rptOwnerState>MA</rptOwnerState>
+            <rptOwnerZipCode>02109</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common shares of beneficial interest</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-03</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness>
+                <value></value>
+            </transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>700</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>5.785</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>700</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <ownerSignature>
+        <signatureName>/S/ John E. Kowaleski</signatureName>
+        <signatureDate>2026-11-04</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

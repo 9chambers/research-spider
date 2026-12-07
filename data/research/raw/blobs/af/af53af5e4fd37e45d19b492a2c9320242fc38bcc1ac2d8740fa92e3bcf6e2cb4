@@ -1,0 +1,180 @@
+<SEC-DOCUMENT>0001213900-26-112129.txt : 20261023
+<SEC-HEADER>0001213900-26-112129.hdr.sgml : 20261023
+<ACCEPTANCE-DATETIME>20261023161826
+ACCESSION NUMBER:		0001213900-26-112129
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261016
+FILED AS OF DATE:		20261023
+DATE AS OF CHANGE:		20261023
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Helena Global Investment Opportunities 1 Ltd.
+		CENTRAL INDEX KEY:			0002120967
+		ORGANIZATION NAME:           	
+		STATE OF INCORPORATION:			E9
+		FISCAL YEAR END:			0630
+		LEGAL ENTITY IDENTIFIER:    	2549008NKBUCMJZ3MF51
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-40977
+		FILM NUMBER:		261482448
+
+	BUSINESS ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		71 FORT STREET, 3RD FLOOR
+		CITY:			GEORGETOWN
+		NON US STATE TERRITORY:  	GRAND CAYMAN
+		PROVINCE COUNTRY:   	E9
+		ZIP:			KY1-1111
+		BUSINESS PHONE:		6462855700
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		71 FORT STREET, 3RD FLOOR
+		CITY:			GEORGETOWN
+		NON US STATE TERRITORY:  	GRAND CAYMAN
+		PROVINCE COUNTRY:   	E9
+		ZIP:			KY1-1111
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			DevvStream Legacy Corp.
+		CENTRAL INDEX KEY:			0001854480
+		STANDARD INDUSTRIAL CLASSIFICATION:	INVESTORS, NEC [6799]
+		ORGANIZATION NAME:           	05 Real Estate & Construction
+		EIN:				000000000
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0731
+
+	BUSINESS ADDRESS:	
+		STREET 1:		2108 N ST., SUITE 4254
+		STREET 2:		SUITE 2800
+		CITY:			SACRAMENTO
+		STATE:			CA
+		ZIP:			95816
+		BUSINESS PHONE:		647-689-6041
+
+	MAIL ADDRESS:	
+		STREET 1:		2108 N ST., SUITE 4254
+		STREET 2:		SUITE 2800
+		CITY:			SACRAMENTO
+		STATE:			CA
+		ZIP:			95816
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	DevvStream Corp.
+		DATE OF NAME CHANGE:	20241107
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Focus Impact Acquisition Corp.
+		DATE OF NAME CHANGE:	20210331
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-16</periodOfReport>
+
+    <notSubjectToSection16>1</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001854480</issuerCik>
+        <issuerName>DevvStream Legacy Corp.</issuerName>
+        <issuerTradingSymbol>DEVSF</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002120967</rptOwnerCik>
+            <rptOwnerName>Helena Global Investment Opportunities 1 Ltd.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>71 FORT STREET, 3RD FLOOR</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>GEORGE TOWN</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory>GRAND CAYMAN</rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>E9</rptOwnerCountry>
+            <rptOwnerZipCode>KY1-1111</rptOwnerZipCode>
+            <rptOwnerStateDescription>CAYMAN ISLANDS</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>1</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Shares</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-16</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>D</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>7345809</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>0</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Disposed of pursuant to the merger of DevvStream Corp. with XCF Global, Inc., consummated October 16, 2026, in which each DevvStream common share was converted into the right to receive 1.1919 shares of XCF Global Class A common stock. The reporting person received 8,755,469 XCF Global shares.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Jeremy Weech, Director, on behalf of Helena Global Investment Opportunities 1 Ltd.</signatureName>
+        <signatureDate>2026-10-23</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

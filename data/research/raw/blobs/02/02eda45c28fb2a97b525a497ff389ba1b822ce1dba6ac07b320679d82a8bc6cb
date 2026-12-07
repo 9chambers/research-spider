@@ -1,0 +1,154 @@
+<SEC-DOCUMENT>0001193125-26-426889.txt : 20261020
+<SEC-HEADER>0001193125-26-426889.hdr.sgml : 20261020
+<ACCEPTANCE-DATETIME>20261020174648
+ACCESSION NUMBER:		0001193125-26-426889
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261020
+FILED AS OF DATE:		20261020
+DATE AS OF CHANGE:		20261020
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Dakos Andrew
+		CENTRAL INDEX KEY:			0001341021
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-07183
+		FILM NUMBER:		261473806
+
+	MAIL ADDRESS:	
+		STREET 1:		250 PEHLE AVE.
+		STREET 2:		SUITE 708
+		CITY:			SADDLE BROOK
+		STATE:			NJ
+		ZIP:			07663
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			TEJON RANCH CO
+		CENTRAL INDEX KEY:			0000096869
+		STANDARD INDUSTRIAL CLASSIFICATION:	REAL ESTATE [6500]
+		ORGANIZATION NAME:           	05 Real Estate & Construction
+		EIN:				770196136
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		4436 LEBEC ROAD
+		STREET 2:		PO BOX 1000
+		CITY:			LEBEC
+		STATE:			CA
+		ZIP:			93243
+		BUSINESS PHONE:		6612483000
+
+	MAIL ADDRESS:	
+		STREET 1:		4436 LEBEC RD
+		STREET 2:		PO BOX 1000
+		CITY:			LEBEC
+		STATE:			CA
+		ZIP:			93243
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-20</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000096869</issuerCik>
+        <issuerName>TEJON RANCH CO</issuerName>
+        <issuerTradingSymbol>TRC</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001341021</rptOwnerCik>
+            <rptOwnerName>Dakos Andrew</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>250 PEHLE AVE, SUITE 708</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>SADDLE BROOK</rptOwnerCity>
+            <rptOwnerState>NJ</rptOwnerState>
+            <rptOwnerZipCode>07663</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>true</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Tejon Ranch Co. Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-20</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>1021</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>16.22</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>37388</value>
+                    <footnoteId id="F1"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Mr. Dakos disclaims beneficial ownership of 25,000 Common TRC shares, except to the extent of any pecuniary interest - Beneficial Ownership through a Limited Partnership.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Andrew Dakos</signatureName>
+        <signatureDate>2026-10-20</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

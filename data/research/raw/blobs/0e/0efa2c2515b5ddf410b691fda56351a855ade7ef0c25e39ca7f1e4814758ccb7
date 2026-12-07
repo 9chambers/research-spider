@@ -1,0 +1,176 @@
+<SEC-DOCUMENT>0001213900-26-111339.txt : 20261021
+<SEC-HEADER>0001213900-26-111339.hdr.sgml : 20261021
+<ACCEPTANCE-DATETIME>20261021160138
+ACCESSION NUMBER:		0001213900-26-111339
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261019
+FILED AS OF DATE:		20261021
+DATE AS OF CHANGE:		20261021
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			GLOBAL X MANAGEMENT COMPANY, INC.
+		CENTRAL INDEX KEY:			0001579960
+		ORGANIZATION NAME:           	
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	811-23982
+		FILM NUMBER:		261475683
+
+	BUSINESS ADDRESS:	
+		STREET 1:		605 THIRD AVENUE
+		STREET 2:		43RD FLOOR
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10158
+		BUSINESS PHONE:		(212) 205-8300
+
+	MAIL ADDRESS:	
+		STREET 1:		605 THIRD AVENUE
+		STREET 2:		43RD FLOOR
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10158
+
+	FORMER NAME:	
+		FORMER CONFORMED NAME:	Horizons ETFs Management (USA) LLC
+		DATE OF NAME CHANGE:	20130624
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Global X Venture & Innovation Fund
+		CENTRAL INDEX KEY:			0001997641
+		ORGANIZATION NAME:           	
+		EIN:				000000000
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0331
+
+	BUSINESS ADDRESS:	
+		STREET 1:		605 3RD AVENUE
+		STREET 2:		43RD FLOOR
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10158
+		BUSINESS PHONE:		212-644-6440
+
+	MAIL ADDRESS:	
+		STREET 1:		605 3RD AVENUE
+		STREET 2:		43RD FLOOR
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10158
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Global X Venture Fund
+		DATE OF NAME CHANGE:	20231016
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-19</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001997641</issuerCik>
+        <issuerName>Global X Venture &amp; Innovation Fund</issuerName>
+        <issuerTradingSymbol>GXVIX</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001579960</rptOwnerCik>
+            <rptOwnerName>GLOBAL X MANAGEMENT COMPANY, INC.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>605 THIRD AVENUE, 43RD FLOOR</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>NEW YORK</rptOwnerCity>
+            <rptOwnerState>NY</rptOwnerState>
+            <rptOwnerZipCode>10158</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>1</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Class I Shares of Beneficial Interest</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-19</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>1945525.292</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>12.85</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>4445525.292</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                    <footnoteId id="F1"/>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Global X Management Company, Inc. is wholly owned by Mirae Asset Global ETFs Holdings Ltd.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Ryan O'Connor, Chief Executive Officer</signatureName>
+        <signatureDate>2026-10-21</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

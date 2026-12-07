@@ -1,0 +1,172 @@
+<SEC-DOCUMENT>0001193125-26-479286.txt : 20261127
+<SEC-HEADER>0001193125-26-479286.hdr.sgml : 20261127
+<ACCEPTANCE-DATETIME>20261127085919
+ACCESSION NUMBER:		0001193125-26-479286
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261127
+FILED AS OF DATE:		20261127
+DATE AS OF CHANGE:		20261127
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			ADAMS TODD A.
+		CENTRAL INDEX KEY:			0001525211
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-06706
+		FILM NUMBER:		261603559
+
+	MAIL ADDRESS:	
+		STREET 1:		511 W. FRESHWATER WAY
+		CITY:			MILWAUKEE
+		STATE:			WI
+		ZIP:			53204
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			BADGER METER INC
+		CENTRAL INDEX KEY:			0000009092
+		STANDARD INDUSTRIAL CLASSIFICATION:	TOTALIZING FLUID METERS & COUNTING DEVICES [3824]
+		ORGANIZATION NAME:           	08 Industrial Applications and Services
+		EIN:				390143280
+		STATE OF INCORPORATION:			WI
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		4545 WEST BROWN DEER ROAD
+		CITY:			MILWAUKEE
+		STATE:			WI
+		ZIP:			53223
+		BUSINESS PHONE:		4143715702
+
+	MAIL ADDRESS:	
+		STREET 1:		4545 W BROWN DEER RD
+		CITY:			MILWAUKEE
+		STATE:			WI
+		ZIP:			53223
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	BADGER METER MANUFACTURING CO
+		DATE OF NAME CHANGE:	19710729
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-27</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000009092</issuerCik>
+        <issuerName>BADGER METER INC</issuerName>
+        <issuerTradingSymbol>BMI</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001525211</rptOwnerCik>
+            <rptOwnerName>ADAMS TODD A.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>4545 W. BROWN DEER ROAD</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>MILWAUKEE</rptOwnerCity>
+            <rptOwnerState>WI</rptOwnerState>
+            <rptOwnerZipCode>53223</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Phantom Stock Units</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-19</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>J</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>188.632</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <footnoteId id="F2"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F1"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>BMI Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>188.632</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>17542.965</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Each share of phantom stock is the economic equivalent of one share of common stock. The shares of phantom stock become payable in cash upon the reporting person's termination of service as a director.</footnote>
+        <footnote id="F2">Includes phantom stock units acquired through routine dividend equivalent payments on previously granted phantom stock units, which acquisitions are exempt under Rule 16a-11.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ William R.A. Bergum, Attorney-in-Fact for Todd A. Adams</signatureName>
+        <signatureDate>2026-11-27</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

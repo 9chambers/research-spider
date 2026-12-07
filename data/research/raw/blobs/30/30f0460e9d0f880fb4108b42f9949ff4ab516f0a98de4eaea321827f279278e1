@@ -1,0 +1,198 @@
+<SEC-DOCUMENT>0001463928-26-000002.txt : 20261103
+<SEC-HEADER>0001463928-26-000002.hdr.sgml : 20261103
+<ACCEPTANCE-DATETIME>20261103085039
+ACCESSION NUMBER:		0001463928-26-000002
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261031
+FILED AS OF DATE:		20261103
+DATE AS OF CHANGE:		20261103
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			YA II PN, Ltd.
+		CENTRAL INDEX KEY:			0001463928
+		ORGANIZATION NAME:           	
+		STATE OF INCORPORATION:			E9
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	811-24113
+		FILM NUMBER:		261514550
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1012 SPRINGFIELD AVENUE
+		CITY:			MOUNTAINSIDE
+		STATE:			NJ
+		ZIP:			07092
+		BUSINESS PHONE:		201 985 8300
+
+	MAIL ADDRESS:	
+		STREET 1:		1012 SPRINGFIELD AVENUE
+		CITY:			MOUNTAINSIDE
+		STATE:			NJ
+		ZIP:			07092
+
+	FORMER NAME:	
+		FORMER CONFORMED NAME:	YA GLOBAL MASTER SPV, LTD.
+		DATE OF NAME CHANGE:	20130604
+
+	FORMER NAME:	
+		FORMER CONFORMED NAME:	YA GLOBAL MASTER SPV LLC
+		DATE OF NAME CHANGE:	20090512
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Ives Ultra AI Opportunities Inc.
+		CENTRAL INDEX KEY:			0002077345
+		ORGANIZATION NAME:           	
+		EIN:				000000000
+		STATE OF INCORPORATION:			MD
+		FISCAL YEAR END:			0331
+
+	BUSINESS ADDRESS:	
+		STREET 1:		600 CALIFORNIA STREET
+		STREET 2:		11TH FLOOR
+		CITY:			SAN FRANCISCO
+		STATE:			CA
+		ZIP:			94108
+		BUSINESS PHONE:		(415) 349-3488
+
+	MAIL ADDRESS:	
+		STREET 1:		600 CALIFORNIA STREET
+		STREET 2:		11TH FLOOR
+		CITY:			SAN FRANCISCO
+		STATE:			CA
+		ZIP:			94108
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Ultra AI Opportunities Inc.
+		DATE OF NAME CHANGE:	20250715
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>primary_doc.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-31</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0002077345</issuerCik>
+        <issuerName>Ives Ultra AI Opportunities Inc.</issuerName>
+        <issuerTradingSymbol>IVAI</issuerTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001463928</rptOwnerCik>
+            <rptOwnerName>YA II PN, Ltd.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>1012 SPRINGFIELD AVENUE</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>MOUNTAINSIDE</rptOwnerCity>
+            <rptOwnerState>NJ</rptOwnerState>
+            <rptOwnerZipCode>07092</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>1</isOther>
+            <otherText>investment adviser owner - 10%</otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Investment Option (right to Buy)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>0.04</value>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-09-02</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>J</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness>
+                <value></value>
+            </transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>2500000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>100000</value>
+                    <footnoteId id="F3"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <value>2026-12-30</value>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F2"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>2500000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>2500000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The reporting person holds an option to purchase a membership interest in Al Ultra Holdings LLC (&quot;Holdings&quot;) for an aggregate exercise price of $100,000. Upon exercise and admission as a member, the reporting person may demand distribution of its pro rata Share of common stock of the Issuer held by Holdings, or 2,500,000 Shares. The exercise price shown is the aggregate exercise price divided by the number of underlying Shares of common stock of the Issuer. The option is first exercisable on December 30, 2026.</footnote>
+        <footnote id="F2">The option has no stated expiration date.</footnote>
+        <footnote id="F3">See footnote #1.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/Troy Rillo, Manager</signatureName>
+        <signatureDate>2026-11-03</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

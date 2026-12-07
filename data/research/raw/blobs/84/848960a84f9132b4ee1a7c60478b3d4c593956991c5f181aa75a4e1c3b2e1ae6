@@ -1,0 +1,161 @@
+<SEC-DOCUMENT>0001193125-26-424056.txt : 20261016
+<SEC-HEADER>0001193125-26-424056.hdr.sgml : 20261016
+<ACCEPTANCE-DATETIME>20261016160401
+ACCESSION NUMBER:		0001193125-26-424056
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261015
+FILED AS OF DATE:		20261016
+DATE AS OF CHANGE:		20261016
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Stark Wendy E
+		CENTRAL INDEX KEY:			0001856194
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-11459
+		FILM NUMBER:		261466088
+
+	MAIL ADDRESS:	
+		STREET 1:		TWO NORTH NINTH STREET
+		CITY:			ALLENTOWN
+		STATE:			PA
+		ZIP:			18101
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			PPL Corp
+		CENTRAL INDEX KEY:			0000922224
+		STANDARD INDUSTRIAL CLASSIFICATION:	ELECTRIC SERVICES [4911]
+		ORGANIZATION NAME:           	01 Energy & Transportation
+		EIN:				232758192
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		TWO N NINTH ST
+		CITY:			ALLENTOWN
+		STATE:			PA
+		ZIP:			18101-1179
+		BUSINESS PHONE:		610-774-5151
+
+	MAIL ADDRESS:	
+		STREET 1:		TWO N NINTH ST
+		CITY:			ALLENTOWN
+		STATE:			PA
+		ZIP:			18101-1179
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	PPL CORP
+		DATE OF NAME CHANGE:	20000214
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	PP&L RESOURCES INC
+		DATE OF NAME CHANGE:	19941123
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-15</periodOfReport>
+
+    <notSubjectToSection16>false</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0000922224</issuerCik>
+        <issuerName>PPL Corp</issuerName>
+        <issuerTradingSymbol>PPL</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001856194</rptOwnerCik>
+            <rptOwnerName>Stark Wendy E</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>645 HAMILTON STREET</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>ALLENTOWN</rptOwnerCity>
+            <rptOwnerState>PA</rptOwnerState>
+            <rptOwnerZipCode>18101</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>EVP &amp; CLO</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>true</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-15</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>5406.000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>35.110</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>99220.314</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents the sale of 5,406 shares of common stock pursuant to a 10b5-1 plan, dated June 15, 2026.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ W. Eric Marr, as Attorney-In-Fact for Wendy E. Stark</signatureName>
+        <signatureDate>2026-10-16</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

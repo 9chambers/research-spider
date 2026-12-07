@@ -1,0 +1,259 @@
+<SEC-DOCUMENT>0001171520-26-000338.txt : 20261119
+<SEC-HEADER>0001171520-26-000338.hdr.sgml : 20261119
+<ACCEPTANCE-DATETIME>20261119182737
+ACCESSION NUMBER:		0001171520-26-000338
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261117
+FILED AS OF DATE:		20261119
+DATE AS OF CHANGE:		20261119
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Zeff Capital, LP
+		CENTRAL INDEX KEY:			0001559603
+		ORGANIZATION NAME:           	
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1109
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-01678
+		FILM NUMBER:		261576330
+
+	BUSINESS ADDRESS:	
+		STREET 1:		400 S. MCCADDEN PL.
+		CITY:			LOS ANGELES
+		STATE:			CA
+		ZIP:			90020
+		BUSINESS PHONE:		415-847-6808
+
+	MAIL ADDRESS:	
+		STREET 1:		400 S. MCCADDEN PL.
+		CITY:			LOS ANGELES
+		STATE:			CA
+		ZIP:			90020
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			BUTLER NATIONAL CORP
+		CENTRAL INDEX KEY:			0000015847
+		STANDARD INDUSTRIAL CLASSIFICATION:	SERVICES-MISCELLANEOUS AMUSEMENT & RECREATION [7990]
+		ORGANIZATION NAME:           	07 Trade & Services
+		EIN:				410834293
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0430
+
+	BUSINESS ADDRESS:	
+		STREET 1:		ONE AERO PLAZA
+		CITY:			NEW CENTURY
+		STATE:			KS
+		ZIP:			66031
+		BUSINESS PHONE:		9137809595
+
+	MAIL ADDRESS:	
+		STREET 1:		ONE AERO PLAZA
+		CITY:			NEW CENTURY
+		STATE:			KS
+		ZIP:			66031
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	NATIONAL CONNECTOR CORP
+		DATE OF NAME CHANGE:	19701009
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-17</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0000015847</issuerCik>
+        <issuerName>BUTLER NATIONAL CORP</issuerName>
+        <issuerTradingSymbol>BUKS</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001559603</rptOwnerCik>
+            <rptOwnerName>Zeff Capital, LP</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O ZEFF HOLDING COMPANY, LLC</rptOwnerStreet1>
+            <rptOwnerStreet2>405 LEXINGTON AVE, 9TH FL</rptOwnerStreet2>
+            <rptOwnerCity>NEW YORK</rptOwnerCity>
+            <rptOwnerState>NY</rptOwnerState>
+            <rptOwnerZipCode>10174</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>1</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-17</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>110</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>5.25</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>7285624</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                    <footnoteId id="F1"/>
+                    <footnoteId id="F2"/>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-18</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>5700</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>5.10</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>7279924</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                    <footnoteId id="F1"/>
+                    <footnoteId id="F2"/>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-19</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>7166</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>5.01</value>
+                    <footnoteId id="F3"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>7272758</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                    <footnoteId id="F1"/>
+                    <footnoteId id="F2"/>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">In addition to Zeff Capital LP, a Delaware limited partnership (&quot;Zeff Capital&quot;), this Form 4 is being filed jointly by Zeff Holding Company, LLC, a Delaware limited liability company (&quot;Zeff Holding&quot;), and Daniel Zeff, a citizen of the United States of America, each of whom has the same business address as Zeff Capital.</footnote>
+        <footnote id="F2">(Continued from footnote 1) Zeff Holding, as the general partner of Zeff Capital, may be deemed to have the power to direct the voting and disposition of the shares of Common Stock beneficially owned by Zeff Capital, and may be deemed to be the indirect beneficial owner of such shares. Zeff Holding disclaims beneficial ownership of such shares for all other purposes, except to the extent of its pecuniary interest therein. Mr. Zeff, as the manager of Zeff Holding, may be deemed to have the power to direct the voting and disposition of the shares of Common Stock beneficially owned by Zeff Capital, and may be deemed to be the indirect beneficial owner of such shares. Mr. Zeff disclaims beneficial ownership of such shares for all other purposes, except to the extent of his pecuniary interest therein.</footnote>
+        <footnote id="F3">This transaction was executed in multiple trades at prices ranging from $5.00 to $5.09 per share. The price reported above reflects the weighted average sale price. The Reporting Person undertakes to provide upon request by the staff of the Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, full information regarding the number of shares sold at each separate sale price.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>Zeff Capital LP, By: /s/ Daniel Zeff, Manager</signatureName>
+        <signatureDate>2026-11-19</signatureDate>
+    </ownerSignature>
+
+    <ownerSignature>
+        <signatureName>Zeff Holding Company LLC, By: /s/ Daniel Zeff, Manager</signatureName>
+        <signatureDate>2026-11-19</signatureDate>
+    </ownerSignature>
+
+    <ownerSignature>
+        <signatureName>/s/ Daniel Zeff</signatureName>
+        <signatureDate>2026-11-19</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

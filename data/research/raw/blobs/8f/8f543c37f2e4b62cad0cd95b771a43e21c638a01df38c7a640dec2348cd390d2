@@ -1,0 +1,188 @@
+<SEC-DOCUMENT>0001279296-26-000004.txt : 20261110
+<SEC-HEADER>0001279296-26-000004.hdr.sgml : 20261110
+<ACCEPTANCE-DATETIME>20261110164552
+ACCESSION NUMBER:		0001279296-26-000004
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261106
+FILED AS OF DATE:		20261110
+DATE AS OF CHANGE:		20261110
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			KEVIL PHILLIP R
+		CENTRAL INDEX KEY:			0001279296
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-41605
+		FILM NUMBER:		261541200
+
+	BUSINESS ADDRESS:	
+		STREET 1:		C/O MORNINGSTAR PARTNERS, L.P.
+		STREET 2:		400 WEST 7TH STREET
+		CITY:			FORT WORTH
+		STATE:			TX
+		ZIP:			76102
+		BUSINESS PHONE:		(817) 334-780
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O MORNINGSTAR PARTNERS, L.P.
+		STREET 2:		400 WEST 7TH STREET
+		CITY:			FORT WORTH
+		STATE:			TX
+		ZIP:			76102
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			TXO Partners, L.P.
+		CENTRAL INDEX KEY:			0001559432
+		STANDARD INDUSTRIAL CLASSIFICATION:	CRUDE PETROLEUM & NATURAL GAS [1311]
+		ORGANIZATION NAME:           	01 Energy & Transportation
+		EIN:				320368858
+		STATE OF INCORPORATION:			X1
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		400 WEST 7TH STREET
+		CITY:			FORT WORTH
+		STATE:			TX
+		ZIP:			76102
+		BUSINESS PHONE:		817-334-7800
+
+	MAIL ADDRESS:	
+		STREET 1:		400 WEST 7TH STREET
+		CITY:			FORT WORTH
+		STATE:			TX
+		ZIP:			76102
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	TXO Energy Partners, L.P.
+		DATE OF NAME CHANGE:	20230131
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	MorningStar Partners, L.P.
+		DATE OF NAME CHANGE:	20121002
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-06</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001559432</issuerCik>
+        <issuerName>TXO Partners, L.P.</issuerName>
+        <issuerTradingSymbol>TXO</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001279296</rptOwnerCik>
+            <rptOwnerName>KEVIL PHILLIP R</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>400 W. 7TH STREET</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>FORT WORTH</rptOwnerCity>
+            <rptOwnerState>TX</rptOwnerState>
+            <rptOwnerZipCode>76102</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Units</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-06</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>2000</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>12.85</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>42051</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Units</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>1360</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Spouse</value>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">This transaction was executed in multiple trades at a price of $12.85.  The reporting person hereby undertakes to provide upon request to the SEC staff, the issuer or a secruity holder of the issuer full information regarding the number of shares and prices at which the transaction was effected.</footnote>
+    </footnotes>
+
+    <remarks>The Reporting Person is a director of TXO GP, LLC, the general partner of the Issuer (the &quot;General Partner&quot;).  The Issuer is managed by the directors and executive officers of the General Partner.</remarks>
+
+    <ownerSignature>
+        <signatureName>/s/ Brent W. Clum, Attorney-in-fact</signatureName>
+        <signatureDate>2026-11-10</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,171 @@
+<SEC-DOCUMENT>0001193125-26-435749.txt : 20261028
+<SEC-HEADER>0001193125-26-435749.hdr.sgml : 20261028
+<ACCEPTANCE-DATETIME>20261028131235
+ACCESSION NUMBER:		0001193125-26-435749
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261026
+FILED AS OF DATE:		20261028
+DATE AS OF CHANGE:		20261028
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			LIBERTY MUTUAL HOLDING Co INC.
+		CENTRAL INDEX KEY:			0001142872
+		ORGANIZATION NAME:           	
+		STATE OF INCORPORATION:			MA
+		FISCAL YEAR END:			1231
+		LEGAL ENTITY IDENTIFIER:    	549300GM9K6LH4B5UB57
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	814-01797
+		FILM NUMBER:		261494561
+
+	BUSINESS ADDRESS:	
+		STREET 1:		175 BERKELEY STREET
+		CITY:			BOSTON
+		STATE:			MA
+		ZIP:			02116
+		BUSINESS PHONE:		6173579500
+
+	MAIL ADDRESS:	
+		STREET 1:		175 BERKELEY STREET
+		CITY:			BOSTON
+		STATE:			MA
+		ZIP:			02116
+
+	FORMER NAME:	
+		FORMER CONFORMED NAME:	LIBERTY MUTUAL HOLDING CO
+		DATE OF NAME CHANGE:	20010619
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Willow Tree Capital Corp
+		CENTRAL INDEX KEY:			0001944831
+		ORGANIZATION NAME:           	
+		EIN:				000000000
+		STATE OF INCORPORATION:			MD
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		450 PARK AVENUE
+		STREET 2:		29TH FLOOR
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10022
+		BUSINESS PHONE:		(212) 218-1099
+
+	MAIL ADDRESS:	
+		STREET 1:		450 PARK AVENUE
+		STREET 2:		29TH FLOOR
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10022
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-26</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001944831</issuerCik>
+        <issuerName>Willow Tree Capital Corp</issuerName>
+        <issuerTradingSymbol>NONE</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001142872</rptOwnerCik>
+            <rptOwnerName>LIBERTY MUTUAL HOLDING Co INC.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O LIBERTY MUTUAL INSURANCE COMPANY</rptOwnerStreet1>
+            <rptOwnerStreet2>175 BERKELEY STREET</rptOwnerStreet2>
+            <rptOwnerCity>BOSTON</rptOwnerCity>
+            <rptOwnerState>MA</rptOwnerState>
+            <rptOwnerZipCode>02116</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>true</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock, par value $0.01 per share</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-26</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>33187</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>15.95</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>4200074</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By subsidiaries</value>
+                    <footnoteId id="F1"/>
+                    <footnoteId id="F2"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The securities reported herein are held directly by Willow Tree Capital Rated Notes Feeder LLC (&quot;Willow Tree Feeder&quot;) and represent the pro rata portion of the shares of the issuer held by Willow Tree Feeder that Liberty Mutual Holding Company Inc. (the &quot;Reporting Person&quot;) may be deemed to beneficially own pursuant to the Note Purchase Agreement, dated April 11, 2024, entered into by Liberty Mutual Insurance Company, Peerless Insurance Company, Safeco Insurance Company of America and The Ohio Casualty Insurance Company (collectively, the &quot;Subsidiaries&quot;) and Willow Tree Feeder, granting the Subsidiaries certain pro rata rights with respect to the securities of the issuer held by Willow Tree Feeder.</footnote>
+        <footnote id="F2">(Continued from footnote 1) The Subsidiaries are indirect wholly-owned subsidiaries of the Reporting Person. Accordingly, the Reporting Person may be deemed to have beneficial ownership over the pro rata portion of the shares of the issuer held by Willow Tree Feeder. The Reporting Person disclaims beneficial ownership in the securities reported herein except to the extent of its pecuniary interest therein.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>LIBERTY MUTUAL HOLDING COMPANY, By: /s/Patrizio Urciuoli, Executive Vice President</signatureName>
+        <signatureDate>2026-10-28</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

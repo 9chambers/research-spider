@@ -1,0 +1,182 @@
+<SEC-DOCUMENT>0001683168-26-008055.txt : 20261023
+<SEC-HEADER>0001683168-26-008055.hdr.sgml : 20261023
+<ACCEPTANCE-DATETIME>20261023170927
+ACCESSION NUMBER:		0001683168-26-008055
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20260929
+FILED AS OF DATE:		20261023
+DATE AS OF CHANGE:		20261023
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Kushner Koby Solomon
+		CENTRAL INDEX KEY:			0002040866
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-51808
+		FILM NUMBER:		261482986
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		107 WHITMORE AVE
+		CITY:			TORONTO
+		PROVINCE COUNTRY:   	A6
+
+	FORMER NAME:	
+		FORMER CONFORMED NAME:	Kushner Koby Soloman
+		DATE OF NAME CHANGE:	20241009
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			ATHENA GOLD CORP
+		CENTRAL INDEX KEY:			0001304409
+		STANDARD INDUSTRIAL CLASSIFICATION:	GOLD & SILVER ORES [1040]
+		ORGANIZATION NAME:           	01 Energy & Transportation
+		EIN:				900775276
+		STATE OF INCORPORATION:			A1
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		SUITE 301, 15 TORONTO ST.
+		CITY:			TORONTO
+		NON US STATE TERRITORY:  	ONTARIO
+		PROVINCE COUNTRY:   	A6
+		ZIP:			M5C 2E3
+		BUSINESS PHONE:		707-291-6198
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		SUITE 301, 15 TORONTO ST.
+		CITY:			TORONTO
+		NON US STATE TERRITORY:  	ONTARIO
+		PROVINCE COUNTRY:   	A6
+		ZIP:			M5C 2E3
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	ATHENA SILVER CORP
+		DATE OF NAME CHANGE:	20100315
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	ATHENA SILVER Corp
+		DATE OF NAME CHANGE:	20100308
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Athena Silver Corp
+		DATE OF NAME CHANGE:	20100204
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-09-29</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001304409</issuerCik>
+        <issuerName>ATHENA GOLD CORP</issuerName>
+        <issuerTradingSymbol>AHNRF</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002040866</rptOwnerCik>
+            <rptOwnerName>Kushner Koby Solomon</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O ATHENA GOLD CORPORATION</rptOwnerStreet1>
+            <rptOwnerStreet2>SUITE 301, 15 TORONTO ST.</rptOwnerStreet2>
+            <rptOwnerCity>TORONTO</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory></rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>A6</rptOwnerCountry>
+            <rptOwnerZipCode>M5C 2E3</rptOwnerZipCode>
+            <rptOwnerStateDescription>ONTARIO, CANADA</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>CEO</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>COMMON STOCK</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-09-29</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>17000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.2079</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>191772</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>Shares are held by Brie Inc., of which Reporting Person is a control person.</value>
+                    <footnoteId id="F2"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Purchase price of CDN $0.2950 per share equals $0.2079, based on Bank of Canada exchange rate of $1 CDN = $0.7048 US on September 29, 2026.</footnote>
+        <footnote id="F2">Reporting Person disclaims any pecuniary interest or beneficial ownership for purposes of Section 16 under the Exchange Act.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Koby Kushner</signatureName>
+        <signatureDate>2026-10-23</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

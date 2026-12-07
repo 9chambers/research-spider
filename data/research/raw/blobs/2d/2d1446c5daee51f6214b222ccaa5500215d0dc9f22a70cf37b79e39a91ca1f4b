@@ -1,0 +1,180 @@
+<SEC-DOCUMENT>0000939057-26-000271.txt : 20261007
+<SEC-HEADER>0000939057-26-000271.hdr.sgml : 20261007
+<ACCEPTANCE-DATETIME>20261007130259
+ACCESSION NUMBER:		0000939057-26-000271
+CONFORMED SUBMISSION TYPE:	4/A
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20260523
+FILED AS OF DATE:		20261007
+DATE AS OF CHANGE:		20261007
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Sunarto Haryanto Lee
+		CENTRAL INDEX KEY:			0002055628
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4/A
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-28304
+		FILM NUMBER:		261446349
+
+	MAIL ADDRESS:	
+		STREET 1:		3756 CENTRAL AVENUE
+		CITY:			RIVERSIDE
+		STATE:			CA
+		ZIP:			92506
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			PROVIDENT FINANCIAL HOLDINGS INC
+		CENTRAL INDEX KEY:			0001010470
+		STANDARD INDUSTRIAL CLASSIFICATION:	SAVINGS INSTITUTION, FEDERALLY CHARTERED [6035]
+		ORGANIZATION NAME:           	02 Finance
+		EIN:				330704889
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0630
+
+	BUSINESS ADDRESS:	
+		STREET 1:		3756 CENTRAL AVE
+		CITY:			RIVERSIDE
+		STATE:			CA
+		ZIP:			92506
+		BUSINESS PHONE:		9096866060
+
+	MAIL ADDRESS:	
+		STREET 1:		3756 CENTRAL AVENUE
+		CITY:			RIVERSIDE
+		STATE:			CA
+		ZIP:			92506
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4/A
+<SEQUENCE>1
+<FILENAME>primary_doc.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4/A</documentType>
+
+    <periodOfReport>2026-05-23</periodOfReport>
+
+    <dateOfOriginalSubmission>2026-10-07</dateOfOriginalSubmission>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001010470</issuerCik>
+        <issuerName>PROVIDENT FINANCIAL HOLDINGS INC</issuerName>
+        <issuerTradingSymbol>PROV</issuerTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002055628</rptOwnerCik>
+            <rptOwnerName>Sunarto Haryanto Lee</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>3756 CENTRAL AVENUE</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>RIVERSIDE</rptOwnerCity>
+            <rptOwnerState>CA</rptOwnerState>
+            <rptOwnerZipCode>92506</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>Vice President</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock PAR Value $0.01</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-05-23</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>F</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness>
+                <value></value>
+            </transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>1081</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>17.23</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>5044</value>
+                    <footnoteId id="F2"/>
+                    <footnoteId id="F3"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock PAR Value $0.01</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>10258</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By ESOP</value>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents shares withheld by the issuer to satisfy tax withholding obligations in connection with the vesting of restricted stock.</footnote>
+        <footnote id="F2">The ownership of 5,044 shares include 875 shares of restricted stock under the Provident 2013 Equity Incentive Plan, which vests on August 12, 2026, and 2,625 shares of restricted stock under the Provident 2022 Equity Incentive Plan, which vests on May 23, 2028.</footnote>
+        <footnote id="F3">This Amendment to Form 4 is being filed solely to amend footnote (2) of the original Form 4 filed on October 7, 2026, to accurately reflect the correct ownership for the Reporting Person.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/Haryanto Lee Sunarto</signatureName>
+        <signatureDate>2026-10-07</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

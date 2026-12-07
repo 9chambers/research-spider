@@ -1,0 +1,160 @@
+<SEC-DOCUMENT>0001193125-26-424412.txt : 20261016
+<SEC-HEADER>0001193125-26-424412.hdr.sgml : 20261016
+<ACCEPTANCE-DATETIME>20261016200004
+ACCESSION NUMBER:		0001193125-26-424412
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261015
+FILED AS OF DATE:		20261016
+DATE AS OF CHANGE:		20261016
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Brandt Christopher W
+		CENTRAL INDEX KEY:			0001675463
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-21423
+		FILM NUMBER:		261467296
+
+	MAIL ADDRESS:	
+		STREET 1:		610 NEWPORT CENTER DRIVE
+		STREET 2:		SUITE 1100
+		CITY:			NEWPORT BEACH
+		STATE:			CA
+		ZIP:			92660
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			BJs RESTAURANTS INC
+		CENTRAL INDEX KEY:			0001013488
+		STANDARD INDUSTRIAL CLASSIFICATION:	RETAIL-EATING PLACES [5812]
+		ORGANIZATION NAME:           	07 Trade & Services
+		EIN:				330485615
+		STATE OF INCORPORATION:			CA
+		FISCAL YEAR END:			0103
+
+	BUSINESS ADDRESS:	
+		STREET 1:		7755 CENTER AVENUE
+		STREET 2:		SUITE 300
+		CITY:			HUNTINGTON BEACH
+		STATE:			CA
+		ZIP:			92647
+		BUSINESS PHONE:		(714) 500-2440
+
+	MAIL ADDRESS:	
+		STREET 1:		7755 CENTER AVENUE
+		STREET 2:		SUITE 300
+		CITY:			HUNTINGTON BEACH
+		STATE:			CA
+		ZIP:			92647
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	CHICAGO PIZZA & BREWERY INC
+		DATE OF NAME CHANGE:	19960614
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-15</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001013488</issuerCik>
+        <issuerName>BJs RESTAURANTS INC</issuerName>
+        <issuerTradingSymbol>BJRI</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001675463</rptOwnerCik>
+            <rptOwnerName>Brandt Christopher W</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>7755 CENTER AVENUE</rptOwnerStreet1>
+            <rptOwnerStreet2>SUITE 300</rptOwnerStreet2>
+            <rptOwnerCity>HUNTINGTON BEACH</rptOwnerCity>
+            <rptOwnerState>CA</rptOwnerState>
+            <rptOwnerZipCode>92647</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-15</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>2326</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>2326</value>
+                    <footnoteId id="F2"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">These shares represent a Restricted Stock Unit award vesting in one equal installment on October 15, 2027. Each Restricted Stock Unit represents a contingent right to receive one share of the Issuer's common stock.</footnote>
+        <footnote id="F2">Amount includes 2,326 of unvested Restricted Stock Units.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Rana Schirmer, Attorney-in-Fact</signatureName>
+        <signatureDate>2026-10-16</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

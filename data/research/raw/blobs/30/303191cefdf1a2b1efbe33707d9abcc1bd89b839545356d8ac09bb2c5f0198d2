@@ -1,0 +1,182 @@
+<SEC-DOCUMENT>0000929638-26-004186.txt : 20261102
+<SEC-HEADER>0000929638-26-004186.hdr.sgml : 20261102
+<ACCEPTANCE-DATETIME>20261102164324
+ACCESSION NUMBER:		0000929638-26-004186
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261030
+FILED AS OF DATE:		20261102
+DATE AS OF CHANGE:		20261102
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			EINHORN DAVID
+		CENTRAL INDEX KEY:			0001240451
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-33493
+		FILM NUMBER:		261513099
+
+	MAIL ADDRESS:	
+		STREET 1:		140 EAST 45TH STREET
+		STREET 2:		24TH FLOOR
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10017
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			GREENLIGHT CAPITAL RE, LTD.
+		CENTRAL INDEX KEY:			0001385613
+		STANDARD INDUSTRIAL CLASSIFICATION:	FIRE, MARINE & CASUALTY INSURANCE [6331]
+		ORGANIZATION NAME:           	02 Finance
+		EIN:				000000000
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		65 MARKET STREET, SUITE 1207,
+		STREET 2:		CAMANA BAY, P.O. BOX 31110
+		CITY:			GRAND CAYMAN
+		PROVINCE COUNTRY:   	E9
+		ZIP:			KY1-1205
+		BUSINESS PHONE:		345 943 4573
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		65 MARKET STREET, SUITE 1207,
+		STREET 2:		CAMANA BAY, P.O. BOX 31110
+		CITY:			GRAND CAYMAN
+		PROVINCE COUNTRY:   	E9
+		ZIP:			KY1-1205
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Greenlight Capital Re, Ltd.
+		DATE OF NAME CHANGE:	20070109
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>form4.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-30</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001385613</issuerCik>
+        <issuerName>GREENLIGHT CAPITAL RE, LTD.</issuerName>
+        <issuerTradingSymbol>GLRE</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001240451</rptOwnerCik>
+            <rptOwnerName>EINHORN DAVID</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>140 EAST 45TH STREET</rptOwnerStreet1>
+            <rptOwnerStreet2>24TH FLOOR</rptOwnerStreet2>
+            <rptOwnerCity>NEW YORK</rptOwnerCity>
+            <rptOwnerState>NY</rptOwnerState>
+            <rptOwnerZipCode>10017</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isTenPercentOwner>true</isTenPercentOwner>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Ordinary Shares</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-30</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>D</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>120335</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>15.0628</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>1164093</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Trust</value>
+                    <footnoteId id="F1"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Ordinary Shares</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>4864227</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By LLC</value>
+                    <footnoteId id="F2"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">These shares are held by the David M. Einhorn 2021-07 Family Trust, a family trust, the beneficiaries of which are the Reporting Person's children. On October 30, 2026, pursuant to the Ordinary Share Repurchase Agreement between Greenlight Capital Re, Ltd. and the David M. Einhorn 2021-07 Family Trust, the Issuer purchased 120,335 ordinary shares from the David M. Einhorn 2021-07 Family Trust.</footnote>
+        <footnote id="F2">These shares are held by DME 2022 Holdings LLC (the &quot;LLC&quot;). The Reporting Person is the sole Manager of the LLC, and interests in the LLC are held by a family trust the beneficiaries of which are the Reporting Person's children.</footnote>
+    </footnotes>
+
+    <remarks>* The Power of Attorney executed by David Einhorn, authorizing the signatory to sign and file this report on David Einhorn's behalf, filed as Exhibit 99.1 to the Schedule 13D filed with the Securities and Exchange Commission on August 29, 2019 by David Einhorn and other reporting persons with respect to the common units of CONSOL Coal Resources LP, is hereby incorporated by reference. David Einhorn is a Director of Greenlight Capital Re, Ltd. For purposes of Section 16 of the Securities Exchange Act of 1934, as amended, the beneficial owners of the shares reported herein are deemed directors by deputization by virtue of their representation on the Board of Directors of Greenlight Capital Re, Ltd. David Einhorn disclaims beneficial ownership of the ordinary shares reported herein except to the extent of his pecuniary interests therein.</remarks>
+
+    <ownerSignature>
+        <signatureName>/s/ Daniel Roitman, attorney-in-fact for David Einhorn*</signatureName>
+        <signatureDate>2026-11-02</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

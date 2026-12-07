@@ -1,0 +1,158 @@
+<SEC-DOCUMENT>0001193125-26-472902.txt : 20261123
+<SEC-HEADER>0001193125-26-472902.hdr.sgml : 20261123
+<ACCEPTANCE-DATETIME>20261123210005
+ACCESSION NUMBER:		0001193125-26-472902
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261119
+FILED AS OF DATE:		20261123
+DATE AS OF CHANGE:		20261123
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Kelly Liam
+		CENTRAL INDEX KEY:			0001552476
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-34045
+		FILM NUMBER:		261586052
+
+	MAIL ADDRESS:	
+		STREET 1:		IDA BUSINESS AND TECHNOLOGY PARK
+		STREET 2:		DUBLIN ROAD
+		CITY:			ATHLONE
+		STATE:			L2
+		ZIP:			00000
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Enovis CORP
+		CENTRAL INDEX KEY:			0001420800
+		STANDARD INDUSTRIAL CLASSIFICATION:	ORTHOPEDIC, PROSTHETIC & SURGICAL APPLIANCES & SUPPLIES [3842]
+		ORGANIZATION NAME:           	08 Industrial Applications and Services
+		EIN:				541887631
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		2900 LAKE VISTA DRIVE
+		STREET 2:		SUITE 200
+		CITY:			LEWISVILLE
+		STATE:			TX
+		ZIP:			75067
+		BUSINESS PHONE:		(302) 252-9160
+
+	MAIL ADDRESS:	
+		STREET 1:		2900 LAKE VISTA DRIVE
+		STREET 2:		SUITE 200
+		CITY:			LEWISVILLE
+		STATE:			TX
+		ZIP:			75067
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Colfax CORP
+		DATE OF NAME CHANGE:	20071210
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-19</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001420800</issuerCik>
+        <issuerName>Enovis CORP</issuerName>
+        <issuerTradingSymbol>ENOV</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001552476</rptOwnerCik>
+            <rptOwnerName>Kelly Liam</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O ENOVIS CORPORATION</rptOwnerStreet1>
+            <rptOwnerStreet2>2900 LAKE VISTA DRIVE, SUITE 200</rptOwnerStreet2>
+            <rptOwnerCity>LEWISVILLE</rptOwnerCity>
+            <rptOwnerState>TX</rptOwnerState>
+            <rptOwnerZipCode>75067</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common stock, par value $0.001</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-19</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>3690</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>26.75</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>32640</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The price reported in this row of Column 4 is a weighted average price. These shares were purchased in multiple transactions at prices ranging from $26.69 to $26.89, inclusive. The reporting person undertakes to provide to Enovis Corporation, any security holder of Enovis Corporation, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares purchased at each separate price within the range set forth in this footnote.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Brian P. Hanigan, attorney-in-fact</signatureName>
+        <signatureDate>2026-11-23</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

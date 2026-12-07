@@ -1,0 +1,181 @@
+<SEC-DOCUMENT>0000043920-26-000142.txt : 20261104
+<SEC-HEADER>0000043920-26-000142.hdr.sgml : 20261104
+<ACCEPTANCE-DATETIME>20261104162519
+ACCESSION NUMBER:		0000043920-26-000142
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261102
+FILED AS OF DATE:		20261104
+DATE AS OF CHANGE:		20261104
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			ROSE B ANDREW
+		CENTRAL INDEX KEY:			0001451048
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-00566
+		FILM NUMBER:		261522738
+
+	MAIL ADDRESS:	
+		STREET 1:		425 WINTER ROAD
+		CITY:			DELAWARE
+		STATE:			OH
+		ZIP:			43015
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			GREIF, INC
+		CENTRAL INDEX KEY:			0000043920
+		STANDARD INDUSTRIAL CLASSIFICATION:	METAL SHIPPING BARRELS, DRUMS, KEGS & PAILS [3412]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				314388903
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0930
+
+	BUSINESS ADDRESS:	
+		STREET 1:		425 WINTER ROAD
+		CITY:			DELAWARE
+		STATE:			OH
+		ZIP:			43015
+		BUSINESS PHONE:		7405496000
+
+	MAIL ADDRESS:	
+		STREET 1:		425 WINTER ROAD
+		CITY:			DELAWARE
+		STATE:			OH
+		ZIP:			43015
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	GREIF INC
+		DATE OF NAME CHANGE:	20030610
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	GREIF BROTHERS CORP
+		DATE OF NAME CHANGE:	19920703
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	GREIF BROTHERS COOPERAGE CORP
+		DATE OF NAME CHANGE:	19690820
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>form4.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-02</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000043920</issuerCik>
+        <issuerName>GREIF, INC</issuerName>
+        <issuerTradingSymbol>GEF, GEF-B</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001451048</rptOwnerCik>
+            <rptOwnerName>ROSE B ANDREW</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>425 WINTER RD.</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>DELAWARE</rptOwnerCity>
+            <rptOwnerState>OH</rptOwnerState>
+            <rptOwnerZipCode>43015</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Phantom  Stock Units (Cash Only Rights)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>0</value>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-02</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>320.16</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>81.99</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F2"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>320.16</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>3992.8</value>
+                    <footnoteId id="F3"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Each phantom stock unit is the economic equivalent of one share of Class A Common Stock of Greif, Inc.</footnote>
+        <footnote id="F2">The phantom stock units are to be settled in cash upon the earlier of (i) a future fixed date designated by the Reporting Person made at the time of the deferral election, or (ii) the Reporting Person's termination from the Board due to his retirement, death, disability or other reason.</footnote>
+        <footnote id="F3">Includes 28.39 units received on October 1, 2026 in lieu of payment of dividends on outstanding phantom units.  Dividends paid on one phantom unit are equivalent in value to dividends paid on one share of Class A Common Stock.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>B. Andrew Rose by L. Dennis Hoffman, Jr. pursuant to a POA filed with the Commission.</signatureName>
+        <signatureDate>2026-11-04</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

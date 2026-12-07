@@ -1,0 +1,185 @@
+<SEC-DOCUMENT>0001363683-26-000009.txt : 20261104
+<SEC-HEADER>0001363683-26-000009.hdr.sgml : 20261104
+<ACCEPTANCE-DATETIME>20261104160845
+ACCESSION NUMBER:		0001363683-26-000009
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261102
+FILED AS OF DATE:		20261104
+DATE AS OF CHANGE:		20261104
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Greenleaf Peter
+		CENTRAL INDEX KEY:			0001363683
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-32587
+		FILM NUMBER:		261522226
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		C/O AURINIA PHARMACEUTICALS INC.
+		STREET 2:		#140, 14315-118 AVENUE
+		CITY:			EDMONTON
+		PROVINCE COUNTRY:   	A0
+		ZIP:			T5L 4S6
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Altimmune, Inc.
+		CENTRAL INDEX KEY:			0001326190
+		STANDARD INDUSTRIAL CLASSIFICATION:	PHARMACEUTICAL PREPARATIONS [2834]
+		ORGANIZATION NAME:           	03 Life Sciences
+		EIN:				202726770
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		350 MOUNT KEMBLE AVENUE
+		STREET 2:		SUITE 1001
+		CITY:			MORRISTOWN
+		STATE:			NJ
+		ZIP:			07960
+		BUSINESS PHONE:		862-457-1450
+
+	MAIL ADDRESS:	
+		STREET 1:		350 MOUNT KEMBLE AVENUE
+		STREET 2:		SUITE 1001
+		CITY:			MORRISTOWN
+		STATE:			NJ
+		ZIP:			07960
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	PHARMATHENE, INC
+		DATE OF NAME CHANGE:	20071016
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	HEALTHCARE ACQUISITION CORP
+		DATE OF NAME CHANGE:	20050505
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>form4-11042026_091140.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-02</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001326190</issuerCik>
+        <issuerName>Altimmune, Inc.</issuerName>
+        <issuerTradingSymbol>ALT</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001363683</rptOwnerCik>
+            <rptOwnerName>Greenleaf Peter</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>350 MOUNT KEMBLE AVENUE</rptOwnerStreet1>
+            <rptOwnerStreet2>SUITE 1001</rptOwnerStreet2>
+            <rptOwnerCity>MORRISTOWN</rptOwnerCity>
+            <rptOwnerState>NJ</rptOwnerState>
+            <rptOwnerZipCode>07960</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable></nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Stock Options (option to buy)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>2.02</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-02</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>160000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2036-11-02</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock, par value $0.0001</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>160000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>160000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value></value>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The shares underlying the option become vested and exercisable in substantially equal monthly installments over the 36 months following November 2, 2026, subject to the reporting person's continued service through the applicable vesting date.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Gregory Weaver, as Attorney-in-Fact</signatureName>
+        <signatureDate>2026-11-04</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

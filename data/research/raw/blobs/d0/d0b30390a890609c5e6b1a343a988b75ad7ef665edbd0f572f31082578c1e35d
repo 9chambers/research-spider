@@ -1,0 +1,163 @@
+<SEC-DOCUMENT>0001193125-26-475725.txt : 20261124
+<SEC-HEADER>0001193125-26-475725.hdr.sgml : 20261124
+<ACCEPTANCE-DATETIME>20261124161507
+ACCESSION NUMBER:		0001193125-26-475725
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261123
+FILED AS OF DATE:		20261124
+DATE AS OF CHANGE:		20261124
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Packer Craig
+		CENTRAL INDEX KEY:			0001676100
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	814-01284
+		FILM NUMBER:		261591967
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O BLUE OWL CAPITAL INC.
+		STREET 2:		399 PARK AVENUE, 37TH FLOOR
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10022
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Blue Owl Technology Finance Corp.
+		CENTRAL INDEX KEY:			0001747777
+		ORGANIZATION NAME:           	
+		EIN:				000000000
+		STATE OF INCORPORATION:			MD
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		399 PARK AVENUE
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10022
+		BUSINESS PHONE:		(212) 419-3000
+
+	MAIL ADDRESS:	
+		STREET 1:		399 PARK AVENUE
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10022
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Owl Rock Technology Finance Corp.
+		DATE OF NAME CHANGE:	20180723
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-23</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001747777</issuerCik>
+        <issuerName>Blue Owl Technology Finance Corp.</issuerName>
+        <issuerTradingSymbol>OTF</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001676100</rptOwnerCik>
+            <rptOwnerName>Packer Craig</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O BLUE OWL TECHNOLOGY FINANCE CORP.</rptOwnerStreet1>
+            <rptOwnerStreet2>399 PARK AVENUE</rptOwnerStreet2>
+            <rptOwnerCity>NEW YORK</rptOwnerCity>
+            <rptOwnerState>NY</rptOwnerState>
+            <rptOwnerZipCode>10022</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>Chief Executive Officer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-23</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>54711</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>9.1609</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>54711</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Trust</value>
+                    <footnoteId id="F2"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The price reported in Column 4 is a weighted average price. These shares were bought in multiple transactions at prices ranging from $9.14 to $9.17. The reporting person undertakes to provide the Company, any security holder of the Company, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares purchased as each separate price within the ranges set forth in this footnote.</footnote>
+        <footnote id="F2">Reflects the shares held by Packer Family Trust 2017.</footnote>
+    </footnotes>
+
+    <remarks>(1) Karen Hager is signing on behalf of Mr. Packer pursuant to a power of attorney dated August 2, 2022, which was previously filed with the Securities and Exchange Commission as an exhibit to the Form 4 Mr. Packer filed on May 22, 2023.</remarks>
+
+    <ownerSignature>
+        <signatureName>/s/ Karen Hager on behalf of Craig Packer(1)</signatureName>
+        <signatureDate>2026-11-24</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

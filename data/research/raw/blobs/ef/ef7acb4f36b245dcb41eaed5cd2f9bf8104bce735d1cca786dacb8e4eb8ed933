@@ -1,0 +1,310 @@
+<SEC-DOCUMENT>0001140361-26-042004.txt : 20261104
+<SEC-HEADER>0001140361-26-042004.hdr.sgml : 20261104
+<ACCEPTANCE-DATETIME>20261104204628
+ACCESSION NUMBER:		0001140361-26-042004
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261102
+FILED AS OF DATE:		20261104
+DATE AS OF CHANGE:		20261104
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Garcia Moreno Elizondo Carlos Jose
+		CENTRAL INDEX KEY:			0002122008
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-16269
+		FILM NUMBER:		261524319
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		LAGO ZURICH 245, PLAZA CARSO,
+		STREET 2:		COLONIA AMPLIACION GRANADA
+		CITY:			MEXICO CITY
+		NON US STATE TERRITORY:  	ALCALDIA MIGUEL HIDALGO
+		PROVINCE COUNTRY:   	O5
+		ZIP:			11529
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			AMERICA MOVIL SAB DE CV/
+		CENTRAL INDEX KEY:			0001129137
+		STANDARD INDUSTRIAL CLASSIFICATION:	TELEPHONE COMMUNICATIONS (NO RADIO TELEPHONE) [4813]
+		ORGANIZATION NAME:           	06 Technology
+		EIN:				000000000
+		STATE OF INCORPORATION:			O5
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		LAGO ZURICH 245
+		STREET 2:		COLONIA GRANADA AMPLIACION
+		CITY:			MEXICO CITY
+		PROVINCE COUNTRY:   	O5
+		BUSINESS PHONE:		5255-2581-4449
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		LAGO ZURICH 245
+		STREET 2:		COLONIA GRANADA AMPLIACION
+		CITY:			MEXICO CITY
+		PROVINCE COUNTRY:   	O5
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	AMERICA MOVIL SA DE CV/
+		DATE OF NAME CHANGE:	20010119
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	AMERICA  MOBILE
+		DATE OF NAME CHANGE:	20001221
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	AMERICAN MOBILE
+		DATE OF NAME CHANGE:	20001215
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>form4.xml
+<DESCRIPTION>FORM 4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-02</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001129137</issuerCik>
+        <issuerName>AMERICA MOVIL SAB DE CV/</issuerName>
+        <issuerTradingSymbol>AMX</issuerTradingSymbol>
+        <issuerForeignTradingSymbol>BMV: AMXB</issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002122008</rptOwnerCik>
+            <rptOwnerName>Garcia Moreno Elizondo Carlos Jose</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>LAGO ZURICH 245, PLAZA CARSO,</rptOwnerStreet1>
+            <rptOwnerStreet2>COLONIA AMPLIACION GRANADA</rptOwnerStreet2>
+            <rptOwnerCity>MEXICO CITY</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory></rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>O5</rptOwnerCountry>
+            <rptOwnerZipCode>11529</rptOwnerZipCode>
+            <rptOwnerStateDescription>MEXICO</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>Chief Financial Officer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Put (obligation to buy)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>1.15</value>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-02</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>500</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>1.97</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <value>2028-05-19</value>
+            </exerciseDate>
+            <expirationDate>
+                <value>2028-05-19</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Series B Shares</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>1000000</value>
+                    <footnoteId id="F2"/>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>500</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Inmobiliaria Evian-Chamonix S.A. de C.V.</value>
+                    <footnoteId id="F5"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Call Option (right to buy)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>1.40</value>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-02</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>260</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>2.27</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <value>2028-05-19</value>
+            </exerciseDate>
+            <expirationDate>
+                <value>2028-05-19</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Series B Shares</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>520000</value>
+                    <footnoteId id="F3"/>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>260</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Inmobiliaria Evian-Chamonix S.A. de C.V.</value>
+                    <footnoteId id="F5"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Call Option (right to buy)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>1.35</value>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-02</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>212</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>1.87</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <value>2027-11-19</value>
+            </exerciseDate>
+            <expirationDate>
+                <value>2027-11-19</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Series B Shares</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>424000</value>
+                    <footnoteId id="F4"/>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>212</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Inmobiliaria Evian-Chamonix S.A. de C.V.</value>
+                    <footnoteId id="F5"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The price reported herein represents the exercise price per Series B Share.</footnote>
+        <footnote id="F2">The securities reported herein are held in the form of 50,000 American Depository Receipts (&quot;ADRs&quot;). Each ADR represents 20 Series B Shares.</footnote>
+        <footnote id="F3">The securities reported herein are held in the form of 26,000 ADRs. Each ADR represents 20 Series B Shares.</footnote>
+        <footnote id="F4">The securities reported herein are held in the form of 21,200 ADRs. Each ADR represents 20 Series B Shares.</footnote>
+        <footnote id="F5">These securities are held by Inmobiliaria Evian-Chamonix S.A. de C.V, a sociedad anonima de capital variable organized under the laws of Mexico (&quot;Inmobiliaria Evian-Chamonix&quot;). The reporting person is the majority shareholder of Inmobiliaria Evian-Chamonix.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Ernesto Carlos Leyva Pedrosa, Attorney-in-fact</signatureName>
+        <signatureDate>2026-11-04</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

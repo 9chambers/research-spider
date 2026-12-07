@@ -1,0 +1,187 @@
+<SEC-DOCUMENT>0001493152-26-052649.txt : 20261116
+<SEC-HEADER>0001493152-26-052649.hdr.sgml : 20261116
+<ACCEPTANCE-DATETIME>20261116181410
+ACCESSION NUMBER:		0001493152-26-052649
+CONFORMED SUBMISSION TYPE:	4/A
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20251205
+FILED AS OF DATE:		20261116
+DATE AS OF CHANGE:		20261116
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Pompliano Anthony John III
+		CENTRAL INDEX KEY:			0002067990
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4/A
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-42995
+		FILM NUMBER:		261563322
+
+	MAIL ADDRESS:	
+		STREET 1:		600 LEXINGTON AVE., SECOND FLOOR
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10022
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Silvia, Inc.
+		CENTRAL INDEX KEY:			0002076163
+		STANDARD INDUSTRIAL CLASSIFICATION:	FINANCE SERVICES [6199]
+		ORGANIZATION NAME:           	09 Crypto Assets
+		EIN:				392767031
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		600 LEXINGTON AVE., FLOOR 2
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10022
+		BUSINESS PHONE:		305-938-0912
+
+	MAIL ADDRESS:	
+		STREET 1:		600 LEXINGTON AVE., FLOOR 2
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10022
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	ProCap Financial, Inc.
+		DATE OF NAME CHANGE:	20250707
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4/A
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4/A
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4/A</documentType>
+
+    <periodOfReport>2025-12-05</periodOfReport>
+
+    <dateOfOriginalSubmission>2025-12-09</dateOfOriginalSubmission>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0002076163</issuerCik>
+        <issuerName>Silvia, Inc.</issuerName>
+        <issuerTradingSymbol>SVIA</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002067990</rptOwnerCik>
+            <rptOwnerName>Pompliano Anthony John III</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>600 LEXINGTON AVENUE, FLOOR 2</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>NEW YORK</rptOwnerCity>
+            <rptOwnerState>NY</rptOwnerState>
+            <rptOwnerZipCode>10022</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>1</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>Chief Executive Officer</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Restricted Stock Units</value>
+                <footnoteId id="F1"/>
+                <footnoteId id="F4"/>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2025-12-05</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>8000000</value>
+                    <footnoteId id="F2"/>
+                    <footnoteId id="F4"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F3"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock, par value $0.001 per share</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>8000000</value>
+                    <footnoteId id="F1"/>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>8000000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Each restricted stock unit (&quot;RSU&quot;) relates to one share of common stock, par value $0.001 per share (&quot;Common Stock&quot;), of Silvia, Inc. (formerly known as ProCap Financial, Inc.) (the &quot;Issuer&quot;). Vested RSUs will be settled in accordance with the ProCap Financial, Inc. 2025 Equity Incentive Plan (the &quot;Plan&quot;) and the applicable award agreement.</footnote>
+        <footnote id="F2">The RSUs vest in tranches if the closing price of the Common Stock meets or exceeds the applicable stock price target for five continuous business days, subject to the Reporting Person's continued employment through the date the applicable target is achieved, as follows: 250,000 RSUs at each of $15.00, $17.50, $20.00, $22.50 and $25.00; 500,000 RSUs at each of $27.50, $30.00, $32.50, $35.00 and $37.50; 750,000 RSUs at each of $40.00, $42.50 and $45.00; and 1,000,000 RSUs at each of $47.50 and $50.00.</footnote>
+        <footnote id="F3">RSUs that have not vested will be forfeited without consideration upon the earlier of (a) the seventh anniversary of December 5, 2025 and (b) the termination of the Reporting Person's employment for any reason. The number of RSUs and the stock price targets are subject to equitable adjustment by the Issuer's Board of Directors in connection with the capital changes specified in the Reporting Person's employment agreement and as provided in the Plan.</footnote>
+        <footnote id="F4">Through administrative oversight, the RSUs, were not reported on the Reporting Person's original Form 4 filed on December 9, 2025.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Anthony Pompliano</signatureName>
+        <signatureDate>2026-11-16</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

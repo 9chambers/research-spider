@@ -1,0 +1,192 @@
+<SEC-DOCUMENT>0001193125-26-423597.txt : 20261016
+<SEC-HEADER>0001193125-26-423597.hdr.sgml : 20261016
+<ACCEPTANCE-DATETIME>20261016112108
+ACCESSION NUMBER:		0001193125-26-423597
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261014
+FILED AS OF DATE:		20261016
+DATE AS OF CHANGE:		20261016
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			JPMorgan Chase Bank, N.A.
+		CENTRAL INDEX KEY:			0000835271
+		STANDARD INDUSTRIAL CLASSIFICATION:	ASSET-BACKED SECURITIES [6189]
+		ORGANIZATION NAME:           	Office of Structured Finance
+		STATE OF INCORPORATION:			X1
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	811-05655
+		FILM NUMBER:		261464909
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1111 POLARIS PARKWAY
+		CITY:			COLUMBUS
+		STATE:			OH
+		ZIP:			43240
+		BUSINESS PHONE:		212-648-0466
+
+	MAIL ADDRESS:	
+		STREET 1:		1111 POLARIS PARKWAY
+		CITY:			COLUMBUS
+		STATE:			OH
+		ZIP:			43240
+
+	FORMER NAME:	
+		FORMER CONFORMED NAME:	JPMorgan Chase Bank, National Association
+		DATE OF NAME CHANGE:	20050114
+
+	FORMER NAME:	
+		FORMER CONFORMED NAME:	CHASE MANHATTAN BANK /NY/
+		DATE OF NAME CHANGE:	19960911
+
+	FORMER NAME:	
+		FORMER CONFORMED NAME:	CHEMICAL BANK
+		DATE OF NAME CHANGE:	19930521
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			DWS MUNICIPAL INCOME TRUST
+		CENTRAL INDEX KEY:			0000839533
+		STANDARD INDUSTRIAL CLASSIFICATION:	UNKNOWN SIC - 0000 [0000]
+		ORGANIZATION NAME:           	
+		EIN:				363605060
+		STATE OF INCORPORATION:			MA
+		FISCAL YEAR END:			1130
+
+	BUSINESS ADDRESS:	
+		STREET 1:		875 THIRD AVENUE
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10022-6225
+		BUSINESS PHONE:		212-454-4500
+
+	MAIL ADDRESS:	
+		STREET 1:		875 THIRD AVENUE
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10022-6225
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	DEUTSCHE MUNICIPAL INCOME TRUST
+		DATE OF NAME CHANGE:	20140811
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	DWS MUNICIPAL INCOME TRUST
+		DATE OF NAME CHANGE:	20060206
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	SCUDDER MUNICIPAL INCOME TRUST
+		DATE OF NAME CHANGE:	20010123
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-14</periodOfReport>
+
+    <notSubjectToSection16>true</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0000839533</issuerCik>
+        <issuerName>DWS MUNICIPAL INCOME TRUST</issuerName>
+        <issuerTradingSymbol>KTF</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0000835271</rptOwnerCik>
+            <rptOwnerName>JPMorgan Chase Bank, N.A.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>1111 POLARIS PARKWAY</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>COLUMBUS</rptOwnerCity>
+            <rptOwnerState>OH</rptOwnerState>
+            <rptOwnerZipCode>43240</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>true</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Variable Rate MuniFund Term Preferred Shares, Series 2020-1</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-14</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>J</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>3800</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                    <footnoteId id="F1"/>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>0</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Trust</value>
+                    <footnoteId id="F1"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The 3,800 variable rate munifund term preferred shares reported as disposed of in Table I represent variable rate munifund term preferred shares, Series 2020-1 (the &quot;VMTP Shares&quot;) indirectly beneficially owned by JPMorgan Chase Bank, National Association (&quot;JPMCB&quot;) through the J.P. Morgan PUTTERs/DRIVERs, Series 5055 Trust. The VMTP Shares were disposed of as a result of a redemption by the Issuer for a redemption price of $50,089.37790 per share (which includes a liquidation preference of $50,000.00 per share and accrued dividends of $89.37790 per share).</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>JPMORGAN CHASE BANK, NATIONAL ASSOCIATION, by: /s/ Adrian Budischak, Authorized Signatory</signatureName>
+        <signatureDate>2026-10-16</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

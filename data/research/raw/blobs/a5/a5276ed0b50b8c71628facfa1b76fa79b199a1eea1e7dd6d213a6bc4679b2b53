@@ -1,0 +1,222 @@
+<SEC-DOCUMENT>0000950142-26-002859.txt : 20261026
+<SEC-HEADER>0000950142-26-002859.hdr.sgml : 20261026
+<ACCEPTANCE-DATETIME>20261026213251
+ACCESSION NUMBER:		0000950142-26-002859
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261022
+FILED AS OF DATE:		20261026
+DATE AS OF CHANGE:		20261026
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Smith Jimmy D.
+		CENTRAL INDEX KEY:			0002141358
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-43517
+		FILM NUMBER:		261487147
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O FORGE NANO, INC.
+		STREET 2:		12300 GRANT ST. #100
+		CITY:			THORNTON
+		STATE:			CO
+		ZIP:			80241
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Forge Nano Holdings, Inc.
+		CENTRAL INDEX KEY:			0002101833
+		STANDARD INDUSTRIAL CLASSIFICATION:	SPECIAL INDUSTRY MACHINERY, NEC [3559]
+		ORGANIZATION NAME:           	06 Technology
+		EIN:				412980280
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		12300 GRANT STREET, SUITE 100
+		CITY:			THORNTON
+		STATE:			CO
+		ZIP:			80241
+		BUSINESS PHONE:		720-259-8579
+
+	MAIL ADDRESS:	
+		STREET 1:		12300 GRANT STREET, SUITE 100
+		CITY:			THORNTON
+		STATE:			CO
+		ZIP:			80241
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	ATII Holdings Inc.
+		DATE OF NAME CHANGE:	20260501
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	ATll Holdings Inc.
+		DATE OF NAME CHANGE:	20251217
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>es260847769_4-smithj.xml
+<DESCRIPTION>OWNERSHIP DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-22</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0002101833</issuerCik>
+        <issuerName>Forge Nano Holdings, Inc.</issuerName>
+        <issuerTradingSymbol>NANO</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002141358</rptOwnerCik>
+            <rptOwnerName>Smith Jimmy D.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O FORGE NANO HOLDINGS, INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>12300 GRANT STREET, SUITE 110</rptOwnerStreet2>
+            <rptOwnerCity>THORNTON</rptOwnerCity>
+            <rptOwnerState>CO</rptOwnerState>
+            <rptOwnerZipCode>80241</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock, par value $0.0001 per share</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-22</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>130282</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>130282</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Earnout-shares</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F2"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-22</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>97713</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <footnoteId id="F2"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2031-10-22</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>97713</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>97713</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Received as consideration for shares of common stock of Forge Nano, Inc. (&quot;Forge Nano&quot;) in connection with the Issuer's business combination (the &quot;Business Combination&quot;) pursuant to the Agreement and Plan of Merger dated April 20, 2026, by and among Archimedes Tech SPAC Partners II Co., the Issuer (f/k/a ATII Holdings Inc.), ATII Merger Sub Inc., ATII Merger Sub II, LLC and Forge Nano (the &quot;Merger Agreement&quot;).</footnote>
+        <footnote id="F2">Represents earn-out shares granted in connection with the Business Combination. The earn-out shares will vest as follows: (i) one third will vest if the VWAP of the Common Stock equals or exceeds $15.00 per share over any 30 trading day period or the revenue of the Issuer for the preceding twelve months equals or exceeds $400,000,000, (ii) one third of the earn-out shares will vest if the VWAP of the Common Stock equals or exceeds $20.00 per share over any 30 trading day period or the revenue of the Issuer for the preceding twelve months equals or exceeds $600,000,000 and (iii) one third of the earn-out shares will vest if the VWAP of the Common Stock equals or exceeds $25.00 per share over any 30 trading day period or the revenue of the Issuer for the preceding twelve months equals or exceeds $800,000,000.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Michael Kleinberg, as Attorney-in-fact for Jimmy Smith</signatureName>
+        <signatureDate>2026-10-26</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

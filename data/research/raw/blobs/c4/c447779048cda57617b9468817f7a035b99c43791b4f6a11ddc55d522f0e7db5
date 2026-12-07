@@ -1,0 +1,170 @@
+<SEC-DOCUMENT>0001225208-26-008353.txt : 20261009
+<SEC-HEADER>0001225208-26-008353.hdr.sgml : 20261009
+<ACCEPTANCE-DATETIME>20261009144650
+ACCESSION NUMBER:		0001225208-26-008353
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261007
+FILED AS OF DATE:		20261009
+DATE AS OF CHANGE:		20261009
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Haley Mark
+		CENTRAL INDEX KEY:			0001533646
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-32545
+		FILM NUMBER:		261452466
+
+	MAIL ADDRESS:	
+		STREET 1:		810 DSW DRIVE
+		CITY:			COLUMBUS
+		STATE:			OH
+		ZIP:			43219
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Designer Brands Inc.
+		CENTRAL INDEX KEY:			0001319947
+		STANDARD INDUSTRIAL CLASSIFICATION:	RETAIL-SHOE STORES [5661]
+		ORGANIZATION NAME:           	07 Trade & Services
+		EIN:				310746639
+		STATE OF INCORPORATION:			OH
+		FISCAL YEAR END:			0130
+
+	BUSINESS ADDRESS:	
+		STREET 1:		810 DSW DRIVE
+		CITY:			COLUMBUS
+		STATE:			OH
+		ZIP:			43219
+		BUSINESS PHONE:		(614) 237-7100
+
+	MAIL ADDRESS:	
+		STREET 1:		810 DSW DRIVE
+		CITY:			COLUMBUS
+		STATE:			OH
+		ZIP:			43219
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	DSW Inc.
+		DATE OF NAME CHANGE:	20050307
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>doc4.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-07</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001319947</issuerCik>
+        <issuerName>Designer Brands Inc.</issuerName>
+        <issuerTradingSymbol>DBI</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001533646</rptOwnerCik>
+            <rptOwnerName>Haley Mark</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>810 DSW DRIVE</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>COLUMBUS</rptOwnerCity>
+            <rptOwnerState>OH</rptOwnerState>
+            <rptOwnerZipCode>43219</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isOfficer>1</isOfficer>
+            <officerTitle>SVP, Controller &amp; PAO</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable></nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Dividend Equivalent Rights</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-07</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>1414.0000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.0000</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F1"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Common Shares</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>1414.0000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>9565.0000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The dividend equivalent rights accrued on previously awarded restricted stock units (RSUs) and become exercisable proportionately with the RSUs to which they relate.  Each dividend equivalent right is the economic equivalent of one share of Issuer's Class A common stock.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>Lisa Yerrace, Attorney-in-Fact</signatureName>
+        <signatureDate>2026-10-09</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

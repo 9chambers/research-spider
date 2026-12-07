@@ -1,0 +1,275 @@
+<SEC-DOCUMENT>0001698265-26-000002.txt : 20261123
+<SEC-HEADER>0001698265-26-000002.hdr.sgml : 20261123
+<ACCEPTANCE-DATETIME>20261123165247
+ACCESSION NUMBER:		0001698265-26-000002
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		2
+CONFORMED PERIOD OF REPORT:	20261120
+FILED AS OF DATE:		20261123
+DATE AS OF CHANGE:		20261123
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Hampton Malcolm Garret
+		CENTRAL INDEX KEY:			0001698265
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-38319
+		FILM NUMBER:		261585113
+
+	MAIL ADDRESS:	
+		STREET 1:		5200 ILLUMINA WAY
+		CITY:			SAN DIEGO
+		STATE:			CA
+		ZIP:			92122
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Quanterix Corp
+		CENTRAL INDEX KEY:			0001503274
+		STANDARD INDUSTRIAL CLASSIFICATION:	LABORATORY ANALYTICAL INSTRUMENTS [3826]
+		ORGANIZATION NAME:           	08 Industrial Applications and Services
+		EIN:				208957988
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		900 MIDDLESEX TURNPIKE
+		CITY:			BILLERICA
+		STATE:			MA
+		ZIP:			01821
+		BUSINESS PHONE:		617-301-9400
+
+	MAIL ADDRESS:	
+		STREET 1:		900 MIDDLESEX TURNPIKE
+		CITY:			BILLERICA
+		STATE:			MA
+		ZIP:			01821
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>primarydocument.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-20</periodOfReport>
+
+    <notSubjectToSection16>false</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001503274</issuerCik>
+        <issuerName>Quanterix Corp</issuerName>
+        <issuerTradingSymbol>QTRX</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001698265</rptOwnerCik>
+            <rptOwnerName>Hampton Malcolm Garret</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O QUANTERIX CORPORATION</rptOwnerStreet1>
+            <rptOwnerStreet2>900 MIDDLESEX TURNPIKE</rptOwnerStreet2>
+            <rptOwnerCity>BILLERICA</rptOwnerCity>
+            <rptOwnerState>MA</rptOwnerState>
+            <rptOwnerZipCode>01821</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-20</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>M</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>15576.00</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>15576.00</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Restricted Stock Unit</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>0.00</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-20</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>M</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>15576.00</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.00</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F2"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>15576.00</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>31151.00</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Restricted stock units convert into common stock on a one-for-one basis.</footnote>
+        <footnote id="F2">On November 20, 2025, the reporting person was granted 46,727 restricted stock units, vesting 34%, 33%, and 33% on the first, second, and third anniversaries of the grant date, respectively.</footnote>
+    </footnotes>
+
+    <remarks></remarks>
+
+    <ownerSignature>
+        <signatureName>/s/ Meghan Shevlin, Attorney-in-Fact</signatureName>
+        <signatureDate>2026-11-23</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>EX-24
+<SEQUENCE>2
+<FILENAME>poahampton.txt
+<DESCRIPTION>POA
+<TEXT>
+POWER OF ATTORNEY
+
+Know all by these presents that the undersigned hereby constitutes and
+appoints each of Daniel Char, Michael Lanieri and Meghan Shevlin as the
+undersigned's true and lawful attorney-in-fact to:
+
+(1) execute for and on behalf of the undersigned, in the undersigned's capacity
+as a beneficial owner of Quanterix Corporation (the "Company"), Forms 3, 4,
+and 5 in accordance with Section 16(a) of the Securities Exchange Act of 1934
+and the rules thereunder and Schedules 13D and 13G in accordance with Section
+13 of the Securities Exchange Act of 1934 and the rules thereunder;
+
+(2) do and perform any and all acts for and on behalf of the undersigned which
+may be necessary or desirable to complete and execute any such Form 3, 4, or 5
+or Schedules 13D or 13G, complete and execute any amendment or amendments
+thereto, and timely file such form with the U.S. Securities and Exchange
+Commission (the "SEC") and any securities exchange or similar authority; and
+
+(3) take any other action of any type whatsoever in connection with the
+foregoing which, in the opinion of such attorney-in-fact, may be of benefit to,
+in the best interest of, or legally required by, the undersigned, it being
+understood that the documents executed by such attorney-in-fact on behalf of
+the undersigned pursuant to this Power of Attorney shall be in such form and
+shall contain such terms and conditions as such attorney-in-fact may approve
+in such attorney-in-fact's discretion.
+
+The undersigned hereby grants to each attorney-in-fact full power and
+authority to do and perform any and every act and thing whatsoever requisite,
+necessary, or proper to be done in the exercise of any of the rights and
+powers herein granted, as fully to all intents and purposes as the undersigned
+might or could do if personally present, with full power of substitution or
+revocation, hereby ratifying and confirming all that such attorney-in-fact, or
+such attorney-in-fact's substitute or substitutes, shall lawfully do or cause
+to be done by virtue of this power of attorney and the rights and powers
+herein granted. The undersigned also ratifies hereby any action previously
+taken by each attorney-in-fact that would have been authorized by this power
+of attorney if it had been in effect at the time such action was taken. The
+undersigned acknowledges that each foregoing attorney-in-fact, in serving in
+such capacity at the request of the undersigned, is not assuming, nor is the
+Company assuming, any of the undersigned's responsibilities to comply with
+Sections 13 and 16 of the Securities Exchange Act of 1934.
+
+This Power of Attorney supersedes all previously granted powers of attorney
+relating to the execution of the forms and schedules described in paragraph (1)
+above. This Power of Attorney shall remain in full force and effect until the
+undersigned is no longer required to file Forms 3, 4, and 5 and Schedules 13D
+and 13G with respect to the undersigned's holdings of and transactions in
+securities issued by the Company, unless earlier revoked by the undersigned
+in a signed writing delivered to each foregoing attorney-in-fact.
+
+IN WITNESS WHEREOF, the undersigned has caused this Power of Attorney to be
+executed as of this 8th day of June 2026.
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

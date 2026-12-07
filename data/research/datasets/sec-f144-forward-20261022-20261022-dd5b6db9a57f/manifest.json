@@ -1,0 +1,131 @@
+{
+ "code": {
+  "commit": "986698714aed6268b1307fd07f673241802cbecc",
+  "dirty": false,
+  "spider_version": "3.0"
+ },
+ "created_at": "2026-10-24T03:04:23+00:00",
+ "dataset_id": "sec-f144-forward-20261022-20261022-dd5b6db9a57f",
+ "documents": 51,
+ "duplicates_identical": 0,
+ "environment": "FORWARD",
+ "event_types": [
+  "F144"
+ ],
+ "family": "F144",
+ "files": {
+  "events.jsonl": {
+   "bytes": 139375,
+   "records": 49,
+   "sha256": "de5d97a44c56fa89f05cc9521c4a4b747d0210b64154d02237f866cef26b9e25"
+  },
+  "quarantine.jsonl": {
+   "bytes": 0,
+   "records": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ },
+ "firewall": {
+  "calendar": [
+   "2026-10-06",
+   null
+  ],
+  "environment": "FORWARD",
+  "sealed": {
+   "HOLDOUT": [
+    "2021-01-01",
+    "2025-12-31"
+   ]
+  },
+  "sources": [
+   "INS docs/research_families/INS/preregistration_draft.md D29 (frozen): discovery 2006-2015, validation 2016-2020, holdout 2021-2025",
+   "ACT-13D docs/research_families/ACT-13D/preregistration_draft.md AD32 (frozen): same periods",
+   "FOMC-A proposal: nothing after 2020-12-31 while the INS holdout is sealed (cross-sectional equity firewall)",
+   "INS-FWD docs/research_families/INS-FWD/preregistration.md (frozen 2026-10-06): forward collection from 2026-10-06",
+   "13F has no lab family yet; the shared equity calendar applies because the INS holdout seal covers it",
+   "F144 (Form 144, RET-144 IDEA): researcher decision R-4 2026-10-09; forward collection only; 2023-2025 (first electronic Form 144s) lies in the sealed HOLDOUT"
+  ]
+ },
+ "index_dates": [
+  "2026-10-22"
+ ],
+ "job_id": "20261024T030413Z-www.sec.gov",
+ "manifest_version": 1,
+ "missing": [],
+ "parsed": {
+  "path": "jobs/20261024T030413Z-www.sec.gov/parsed.jsonl",
+  "sha256": "039070936c496f60b19b703b4524aa35a0da5ef32342ec72b13f7d59deca5b51"
+ },
+ "parser_version": "sec-parser/2",
+ "quarantine_count": 0,
+ "quarantine_reasons": {},
+ "raw_hashes": [
+  "061adce90246281ee3d63f4729a7e1a16f2ad562f0f99ac449a5e2376c8f8eeb",
+  "0da912c87bd96fcb8340ae12dca6ebc8b0bd8a62f642a428972d1b74d1e730fe",
+  "11c94d0427242bf6883379eb9f4540ba797885dcd0575341b90391404a9b4802",
+  "15bba969b9704030e18e4f7e08805be1fa6b66b09826fce6f7e33b444305bcef",
+  "1e5e1d088e227bfcb997f50fb793b152976e833fd29e7f646aaf230204a58bbf",
+  "22d3dacae401c619994d8365ccd6d6f48cbae54835c060c44bde5c3102d0e5bb",
+  "24a49d967ed872b29dc00c2ef3ad26cb76b472f380feb16989215fb14d991516",
+  "26ccea695d4a6351ef4d7bf1a9f835dd78921da46a9fc3629d99ca63268f6f84",
+  "2d7e505131bc00919f1a00ca1d30a43c7c3de4617c1449af48cc8901326fce6b",
+  "2e9162ebb87bf075e927689730c2dc3eb990d36bb084cac9845501a467b18ac5",
+  "33516e6d2c2f2b48d5d7d9dddcdda554b8e5a118a7304fc2662620b990c93091",
+  "3869b94da867a2ff0e2befa37d943329cf75cffc98e7da1210df599579dfbbcb",
+  "3f6c08fc0ad323955e06ddb0385196301c627984b12253028eff864fc88de2b3",
+  "42eb8c7aaaea032af7456ed7c21904962af9f5681be9146d85ff4899e5d1fd8a",
+  "44a9886a7d1d1befac4578575e835ed3101b10a4b222d0a36751923198c790e4",
+  "44ffe8ac08ae6ffc780f306867c7622fb8ae949e4cea274a8deb57aa6b0cf699",
+  "452b4946b2f56eeb439d02df737cddbbda1a006b14da9a1aace24791377f6b03",
+  "483df85a913b9a3dc621ab953b062f496484b378838f28eee8f90cb4a68f88eb",
+  "4c2c07687d8755447523c2981bce30bdb56f18741e13e5ddb5e013916e270b47",
+  "4c89c0ca559a520835f7e7aef22a8695e4d59041d0c1797bf565a621a8f95743",
+  "589e9b55a62a719e46be0fad540c25eb25fed6c304cc4c771f68b44c1ed7021d",
+  "5fc4e508f7af6e28ddca37da341e8c6f57495d1cee169c388e7cf75f192b6af2",
+  "6231827fb3a72d6418d06222c8cd0d4eee03d7453e34922feefd35cd197c4e38",
+  "6eb0e1c617a599230ba90d2d4ab845a6094d3498b61573e95c142f458c0d0792",
+  "78c1bd775c2b5410e36f0b1bccc96deb0b8b36bdac743d0290362bcd58404297",
+  "80ccff5a7129702fb40c633d5c3e1d2c1ac63996dfdb4588a7a621e79dbae854",
+  "896078836e391e2396ac2aee5d2dca19e04864543d3e3ef595a4bb032c32dca0",
+  "8cacde30b64246be77d7ecc8a94ffd9a2a85590b5dfe49bea29dd02d4cc412f0",
+  "8fba2e4d98c5cff68e2c911758b8e4f46ce1afe98e737e756cc53eefe22a66d9",
+  "90d0731b0a86b3d2f8bcd2bb66530d4acda802cfd76a530275636f5d086d919a",
+  "9372e8ec43f6c33292743003ce7652b7397fdb7e20ae0c255e3825f36cdf7e54",
+  "9533d0593bfc2120b85c5abf8b35bde845d965c7fb33da515afaef16dec4060b",
+  "a9e5f3f6af6af62f235868a029872b1dc0eebf60ef26403d1ff695b2dc02e5f3",
+  "aef4348ec775eff2bbd97d5cd91a0dafe587db49d1ef3438bd88fd4cb57b4fc0",
+  "b5f1859fcd51a64aca4a53b090d2540aa82a93acfd2e1d556e21e4112b3d2172",
+  "b895c6cc0457f67e882067182df6e1128383167d3e48d1f3e2b812dfc8321c36",
+  "be3ed0f639f13b26ddd725467b95e68cebfd8caa6d7f054b53442bbf8be95e45",
+  "bfcc6339bc4da4bec975d5e2c27e26049bc8139a22417f9709bdc5a4e2669a47",
+  "c608cefdb88f755272bd6807b20660440bc372bdb834e996a776775d82966da8",
+  "c6bfb5c92c0c94cb5b6f449946e7a995d138856e7d9d1593b26e60d02d6e1b02",
+  "c88f873c0940d9ef58e805a66af0eeb509985fc88378232405cba49f2ae726a4",
+  "d04f439a5ec70eafc6694578c807567e33289591963b3a3771876c18ca1b4a09",
+  "d7eb1b8e8936b2ee92437f840361f62608f14e0d98a026028e6dfda2ce9c2eec",
+  "db52246570a8391991cc1397c93065f3f2b73898cfbc4912505e949fbc47b254",
+  "e3951640ecab2141fa22b55b5cc1e37600d5f3c999260cfcffbe36b25cc35734",
+  "e96c17df240a19a5d738335c10039314d69c09c2c4e4919d6d242d7ef105f278",
+  "ea92a26b3a12158ae7e564291950f2399cc1db70535151784603954e896b2885",
+  "f333931d4ffebabb2c9283ae5af4ebdcc1d1dccb38b8ceabda55e7cb1d9061d3",
+  "f3729e0821f360600917ce768318643c0f0798a848c26f5bba5170d66fe955c8",
+  "f4ea3f71c0e5e58f75702d70dd897520ed2573cdce1200f05450dbbb718245b2",
+  "f8569aa77d6381039cbb80d2d6914ffa0e0d5c85c840853d2f980fe1592bab02"
+ ],
+ "record_count": 49,
+ "retrieval_window": {
+  "first": "2026-10-24T03:04:13+00:00",
+  "last": "2026-10-24T03:04:23+00:00"
+ },
+ "schema_version": "sec-event/2",
+ "source": "sec",
+ "status": "COMPLETE",
+ "time_basis": "see each event's time_basis; null timestamps are unknown, never estimated",
+ "torn_parsed_lines": 0,
+ "window": {
+  "basis": "EDGAR filing date (daily form index date), inclusive",
+  "end": "2026-10-22",
+  "start": "2026-10-22"
+ },
+ "withheld_documents": 0
+}

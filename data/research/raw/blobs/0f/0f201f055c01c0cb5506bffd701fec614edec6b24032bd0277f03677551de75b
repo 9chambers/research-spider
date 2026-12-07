@@ -1,0 +1,205 @@
+<SEC-DOCUMENT>0001213900-26-107228.txt : 20261006
+<SEC-HEADER>0001213900-26-107228.hdr.sgml : 20261006
+<ACCEPTANCE-DATETIME>20261006162210
+ACCESSION NUMBER:		0001213900-26-107228
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20260918
+FILED AS OF DATE:		20261006
+DATE AS OF CHANGE:		20261006
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			MCCAHON STEPHEN WILLIAM
+		CENTRAL INDEX KEY:			0001284227
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-14015
+		FILM NUMBER:		261444328
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O APPLIED ENERGETICS, INC.
+		STREET 2:		3716 E. COLUMBIA ST., STE 120
+		CITY:			TUCSON
+		STATE:			AZ
+		ZIP:			85714
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			APPLIED ENERGETICS, INC.
+		CENTRAL INDEX KEY:			0000879911
+		STANDARD INDUSTRIAL CLASSIFICATION:	SEARCH, DETECTION, NAVIGATION, GUIDANCE, AERONAUTICAL SYS [3812]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				770262908
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		9070 S. RITA ROAD
+		STREET 2:		SUITE 1500
+		CITY:			TUCSON
+		STATE:			AZ
+		ZIP:			85747
+		BUSINESS PHONE:		520-628-7415
+
+	MAIL ADDRESS:	
+		STREET 1:		9070 S. RITA ROAD
+		STREET 2:		SUITE 1500
+		CITY:			TUCSON
+		STATE:			AZ
+		ZIP:			85747
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	IONATRON, INC.
+		DATE OF NAME CHANGE:	20040429
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	US HOME & GARDEN INC
+		DATE OF NAME CHANGE:	19950714
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	NATURAL EARTH TECHNOLOGIES INC
+		DATE OF NAME CHANGE:	19930328
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-09-18</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0000879911</issuerCik>
+        <issuerName>APPLIED ENERGETICS, INC.</issuerName>
+        <issuerTradingSymbol>AERG</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001284227</rptOwnerCik>
+            <rptOwnerName>MCCAHON STEPHEN WILLIAM</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O APPLIED ENERGETICS, INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>9070 S. RITA ROAD, SUITE 1500</rptOwnerStreet2>
+            <rptOwnerCity>TUCSON</rptOwnerCity>
+            <rptOwnerState>AZ</rptOwnerState>
+            <rptOwnerZipCode>85747</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>Chief Science Officer</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock, par value $0.001 per share</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>12772861</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Common Stock Purchase Warrants</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>0.06</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-09-18</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>G</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>100000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <value>2019-05-24</value>
+            </exerciseDate>
+            <expirationDate>
+                <value>2029-05-24</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock, par value $.001 per share</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>1435000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>1335000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Warrants were issued as consideration for the acquisition of assets of Applied Optical Sciences in which Dr. McCahon holds an interest.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Stephen W. McCahon</signatureName>
+        <signatureDate>2026-10-06</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

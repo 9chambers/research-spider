@@ -1,0 +1,218 @@
+<SEC-DOCUMENT>0001193125-26-429600.txt : 20261023
+<SEC-HEADER>0001193125-26-429600.hdr.sgml : 20261023
+<ACCEPTANCE-DATETIME>20261023095052
+ACCESSION NUMBER:		0001193125-26-429600
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261022
+FILED AS OF DATE:		20261023
+DATE AS OF CHANGE:		20261023
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			JPMorgan Chase Bank, N.A.
+		CENTRAL INDEX KEY:			0000835271
+		STANDARD INDUSTRIAL CLASSIFICATION:	ASSET-BACKED SECURITIES [6189]
+		ORGANIZATION NAME:           	Office of Structured Finance
+		STATE OF INCORPORATION:			X1
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	811-23440
+		FILM NUMBER:		261480275
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1111 POLARIS PARKWAY
+		CITY:			COLUMBUS
+		STATE:			OH
+		ZIP:			43240
+		BUSINESS PHONE:		212-648-0466
+
+	MAIL ADDRESS:	
+		STREET 1:		1111 POLARIS PARKWAY
+		CITY:			COLUMBUS
+		STATE:			OH
+		ZIP:			43240
+
+	FORMER NAME:	
+		FORMER CONFORMED NAME:	JPMorgan Chase Bank, National Association
+		DATE OF NAME CHANGE:	20050114
+
+	FORMER NAME:	
+		FORMER CONFORMED NAME:	CHASE MANHATTAN BANK /NY/
+		DATE OF NAME CHANGE:	19960911
+
+	FORMER NAME:	
+		FORMER CONFORMED NAME:	CHEMICAL BANK
+		DATE OF NAME CHANGE:	19930521
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Nuveen Municipal Credit Opportunities Fund
+		CENTRAL INDEX KEY:			0001774342
+		ORGANIZATION NAME:           	
+		EIN:				000000000
+		STATE OF INCORPORATION:			MA
+
+	BUSINESS ADDRESS:	
+		STREET 1:		333 WEST WACKER DR.
+		CITY:			CHICAGO
+		STATE:			IL
+		ZIP:			60606
+		BUSINESS PHONE:		312-917-8146
+
+	MAIL ADDRESS:	
+		STREET 1:		333 WEST WACKER DR.
+		CITY:			CHICAGO
+		STATE:			IL
+		ZIP:			60606
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-22</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001774342</issuerCik>
+        <issuerName>Nuveen Municipal Credit Opportunities Fund</issuerName>
+        <issuerTradingSymbol>NMCO</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0000835271</rptOwnerCik>
+            <rptOwnerName>JPMorgan Chase Bank, N.A.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>1111 POLARIS PARKWAY</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>COLUMBUS</rptOwnerCity>
+            <rptOwnerState>OH</rptOwnerState>
+            <rptOwnerZipCode>43240</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>true</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Series C MuniFund Preferred Shares</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-22</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>J</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>990</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                    <footnoteId id="F1"/>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>0</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Trust</value>
+                    <footnoteId id="F1"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Series C MuniFund Preferred Shares</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-22</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>J</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>990</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                    <footnoteId id="F1"/>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>990</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Trust</value>
+                    <footnoteId id="F1"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The 990 Series C MuniFund Preferred Shares (the &quot;MFP Shares&quot;) shown as disposed of in Table I represent MFP Shares of the Issuer that, immediately prior to the transaction date specified above, were indirectly beneficially owned by JPMorgan Chase Bank, National Association (&quot;JPMCB&quot;) by way of JPMCB's ownership of that certain National Finance Authority Certificates Series 2026-PS2 Class A Certificate (the &quot;NFA Class A Certificate&quot;), which represents an indirect beneficial ownership interest in the MFP Shares.  On the transaction date specified above, JPMCB deposited the NFA Class A Certificate into a trust designated as the JPM PD Series 5125 (the &quot;Trust&quot;). JPMCB, as a beneficiary of the Trust and through its contractual rights, retains an indirect beneficial ownership interest in the NFA Class A Certificate.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>JPMORGAN CHASE BANK, NATIONAL ASSOCIATION, by: /s/ Adrian Budischak, Authorized Signatory</signatureName>
+        <signatureDate>2026-10-23</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

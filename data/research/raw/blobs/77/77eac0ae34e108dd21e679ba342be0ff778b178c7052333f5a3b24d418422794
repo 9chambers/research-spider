@@ -1,0 +1,216 @@
+<SEC-DOCUMENT>0001193125-26-479865.txt : 20261127
+<SEC-HEADER>0001193125-26-479865.hdr.sgml : 20261127
+<ACCEPTANCE-DATETIME>20261127133007
+ACCESSION NUMBER:		0001193125-26-479865
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261125
+FILED AS OF DATE:		20261127
+DATE AS OF CHANGE:		20261127
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			WALLACE MICHAEL W
+		CENTRAL INDEX KEY:			0001070123
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-32358
+		FILM NUMBER:		261605992
+
+	MAIL ADDRESS:	
+		STREET 1:		SAWGRASS CORPORATE INDUSTRIAL PARK
+		STREET 2:		14000 NW 4TH ST
+		CITY:			SUNRISE
+		STATE:			FL
+		ZIP:			33325
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Spok Holdings, Inc
+		CENTRAL INDEX KEY:			0001289945
+		STANDARD INDUSTRIAL CLASSIFICATION:	RADIO TELEPHONE COMMUNICATIONS [4812]
+		ORGANIZATION NAME:           	06 Technology
+		EIN:				161694797
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		3000 TECHNOLOGY DRIVE
+		STREET 2:		SUITE 400
+		CITY:			PLANO
+		STATE:			TX
+		ZIP:			75074
+		BUSINESS PHONE:		800-611-8488
+
+	MAIL ADDRESS:	
+		STREET 1:		3000 TECHNOLOGY DRIVE
+		STREET 2:		SUITE 400
+		CITY:			PLANO
+		STATE:			TX
+		ZIP:			75074
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	USA Mobility, Inc
+		DATE OF NAME CHANGE:	20040719
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Wizards-Patriots Holdings, Inc.
+		DATE OF NAME CHANGE:	20040512
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-25</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001289945</issuerCik>
+        <issuerName>Spok Holdings, Inc</issuerName>
+        <issuerTradingSymbol>SPOK</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001070123</rptOwnerCik>
+            <rptOwnerName>WALLACE MICHAEL W</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O SPOK HOLDINGS, INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>3000 TECHNOLOGY DRIVE, STE 400</rptOwnerStreet2>
+            <rptOwnerCity>PLANO</rptOwnerCity>
+            <rptOwnerState>TX</rptOwnerState>
+            <rptOwnerZipCode>75074</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>Chief Operating Officer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-25</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>19800</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>10.7002</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>54234</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Restricted Stock Unit</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-25</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>0</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.00</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F1"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>0</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>152748</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Each Restricted Stock Units (&quot;RSUs&quot;) represents a contingent right to receive one share of the issuer's Common Stock.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/Michael Wallace/</signatureName>
+        <signatureDate>2026-11-27</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

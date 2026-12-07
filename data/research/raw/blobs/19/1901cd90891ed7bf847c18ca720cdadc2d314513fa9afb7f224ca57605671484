@@ -1,0 +1,297 @@
+<SEC-DOCUMENT>0001338943-26-000006.txt : 20261006
+<SEC-HEADER>0001338943-26-000006.hdr.sgml : 20261006
+<ACCEPTANCE-DATETIME>20261006155059
+ACCESSION NUMBER:		0001338943-26-000006
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		2
+CONFORMED PERIOD OF REPORT:	20261001
+FILED AS OF DATE:		20261006
+DATE AS OF CHANGE:		20261006
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Perry Joseph
+		CENTRAL INDEX KEY:			0001338943
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-34096
+		FILM NUMBER:		261443851
+
+	MAIL ADDRESS:	
+		STREET 1:		209 HAVEMEYER STREET
+		CITY:			BROOKLYN
+		STATE:			NY
+		ZIP:			11211
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Dime Commercial Bancshares, Inc. /NY/
+		CENTRAL INDEX KEY:			0000846617
+		STANDARD INDUSTRIAL CLASSIFICATION:	NATIONAL COMMERCIAL BANKS [6021]
+		ORGANIZATION NAME:           	02 Finance
+		EIN:				112934195
+		STATE OF INCORPORATION:			NY
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		898 VETERANS MEMORIAL HIGHWAY
+		STREET 2:		SUITE 560
+		CITY:			HAUPPAUGE
+		STATE:			NY
+		ZIP:			11788
+		BUSINESS PHONE:		6315371000
+
+	MAIL ADDRESS:	
+		STREET 1:		898 VETERANS MEMORIAL HIGHWAY
+		STREET 2:		SUITE 560
+		CITY:			HAUPPAUGE
+		STATE:			NY
+		ZIP:			11788
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Dime Community Bancshares, Inc. /NY/
+		DATE OF NAME CHANGE:	20210201
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	BRIDGE BANCORP, INC.
+		DATE OF NAME CHANGE:	20190819
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	BRIDGE BANCORP INC
+		DATE OF NAME CHANGE:	19940715
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>primarydocument.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-01</periodOfReport>
+
+    <notSubjectToSection16>false</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0000846617</issuerCik>
+        <issuerName>Dime Commercial Bancshares, Inc. /NY/</issuerName>
+        <issuerTradingSymbol>DCOM</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001338943</rptOwnerCik>
+            <rptOwnerName>Perry Joseph</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>898 VETERANS MEMORIAL HIGHWAY</rptOwnerStreet1>
+            <rptOwnerStreet2>SUITE 560</rptOwnerStreet2>
+            <rptOwnerCity>HAUPPAUGE</rptOwnerCity>
+            <rptOwnerState>NY</rptOwnerState>
+            <rptOwnerZipCode>11788</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-01</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>87.00</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>39.42</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>59038.00</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>194.00</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>Daughter</value>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Preferred Stock, Series A</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>3000.00</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <derivativeTable></derivativeTable>
+
+    <footnotes></footnotes>
+
+    <remarks></remarks>
+
+    <ownerSignature>
+        <signatureName>Megan Hickey, as attorney in fact</signatureName>
+        <signatureDate>2026-10-05</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>EX-24
+<SEQUENCE>2
+<FILENAME>poa_perry.txt
+<DESCRIPTION>POA
+<TEXT>
+DIME COMMUNITY BANCSHARES, INC. LIMITED POWER OF ATTORNEY  FOR SECTION  16
+REPORTING  OBLIGATIONS
+
+Know all by these presents, that the undersigned hereby makes, constitutes
+and appoints each of Megan Hickey, Marc Levy, Jeffrey Cass and Edward A. Quint,
+ each acting individually, as the
+undersigned's true and lawful attorney-in-fact, with full power and authority
+ as hereinafter described on behalf
+of and in the name, place and stead of the undersigned to:
+
+(!)	prepare, execute, acknowledge,  deliver and file Forms ID, 3, 4,
+ and 5 (including any amendments thereto)
+ with respect to the securities of Dime Community Bancshares, Inc., a
+New York corporation (the "Company"), with the
+United States Securities and Exchange Commission, any national securities
+ exchanges and the    Company, as considered
+necessary or advisable under Section 16(a) of the Securities Exchange
+Act of 1934 and the rules and regulations promulgated
+thereunder, as amended from  time to time (the "Exchange  Act");
+
+(2)	seek or obtain, as the undersigned's representative and on the
+ undersigned's behalf, information on transactions
+in the Company's securities from any third party, including brokers,
+employee benefit plan administrators and trustees,
+and the undersigned hereby authorizes any such person to release any
+such information to each of the undersigned's
+attorneys-in-fact appointed by this Power of Attorney and approves and
+ratifies any such release of information; and
+
+(3)	perform any and all other acts which in the discretion of such
+attorney-in- fact are necessary or desirable for
+ and on behalf of the undersigned in connection with the foregoing.
+
+The undersigned acknowledges that:
+
+(1)	this Power of Attorney authorizes, but does not require, each
+such attorney-in-fact to act in their discretion
+on inforn1ation provided to such attorney-in-fact without independent
+ verification of such information;
+
+(2)	any documents prepared and/or executed by either such attorney-
+in-fact on behalf of the undersigned pursuant to
+ this Power of Attorney will be in such form and will contain such
+information and disclosure as such attorney-in-fact,
+ in his or her discretion, deems necessary or desirable;
+
+(3)	neither the Company nor either of such attorneys-in-fact assumes
+ (i) any liability for the undersigned's
+responsibility to comply with the requirement of the Exchange Act, (ii)
+any liability of the undersigned for any
+failure to comply with such requirements, or (iii) any obligation or
+liability of the undersigned for profit
+disgorgement under Section 16(b) of the Exchange Act; and
+
+(4)	this Power of Attorney does not relieve the undersigned from
+responsibility for compliance with the
+undersigned's obligations under the Exchange Act, including without
+limitation the reporting requirements under
+Section 16 of the Exchange Act.
+
+The undersigned hereby gives and grants each of the foregoing
+ attorneys-in-fact full power and authority to do
+ and perform all and every act and thing whatsoever requisite,
+necessary or appropriate to be done in and about
+the foregoing matters as fully to all intents and purposes as the
+undersigned might or could do if present, hereby
+ratifying all that each such attorney-in-fact of, for and on behalf
+of the undersigned, shall lawfully do or cause to
+ be done by virtue of this Limited Power of Attorney.
+
+This Power of Attorney shall remain in full force and effect until
+the undersigned is no longer required to file Forms
+3, 4, and 5 with respect to the undersigned's holdings of and
+transactions in securities issued by the Company, unless
+earlier revoked by the undersigned in a signed writing delivered
+to the foregoing attorneys-in-fact.
+
+IN WITNESS WHEREOF, the undersigned has caused this Power of Attorney
+to be executed as of this 15th day of December, 2022.
+/s/ Joseph J. Perry
+(Signature)
+Joseph J. Perry
+(Print Name)
+
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

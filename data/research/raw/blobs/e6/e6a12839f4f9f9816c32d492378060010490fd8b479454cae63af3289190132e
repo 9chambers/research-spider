@@ -1,0 +1,175 @@
+<SEC-DOCUMENT>0001193125-26-449976.txt : 20261105
+<SEC-HEADER>0001193125-26-449976.hdr.sgml : 20261105
+<ACCEPTANCE-DATETIME>20261105163006
+ACCESSION NUMBER:		0001193125-26-449976
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261103
+FILED AS OF DATE:		20261105
+DATE AS OF CHANGE:		20261105
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Chartier Kirk
+		CENTRAL INDEX KEY:			0001483333
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-35503
+		FILM NUMBER:		261527873
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O OPTIONSXPRESS HOLDINGS, INC.
+		STREET 2:		311 WEST MONROE; SUITE 1000
+		CITY:			CHICAGO
+		STATE:			IL
+		ZIP:			60606
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Enova International, Inc.
+		CENTRAL INDEX KEY:			0001529864
+		STANDARD INDUSTRIAL CLASSIFICATION:	PERSONAL CREDIT INSTITUTIONS [6141]
+		ORGANIZATION NAME:           	02 Finance
+		EIN:				453190813
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		175 WEST JACKSON BLVD.
+		STREET 2:		SUITE 600
+		CITY:			CHICAGO
+		STATE:			IL
+		ZIP:			60604
+		BUSINESS PHONE:		312-568-4200
+
+	MAIL ADDRESS:	
+		STREET 1:		175 WEST JACKSON BLVD.
+		STREET 2:		SUITE 600
+		CITY:			CHICAGO
+		STATE:			IL
+		ZIP:			60604
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-03</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001529864</issuerCik>
+        <issuerName>Enova International, Inc.</issuerName>
+        <issuerTradingSymbol>ENVA</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001483333</rptOwnerCik>
+            <rptOwnerName>Chartier Kirk</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O ENOVA INTERNATIONAL, INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>175 W. JACKSON BOULEVARD, SUITE 600</rptOwnerStreet2>
+            <rptOwnerCity>CHICAGO</rptOwnerCity>
+            <rptOwnerState>IL</rptOwnerState>
+            <rptOwnerZipCode>60604</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>Chief Strategy Officer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Non-Qualified Stock Option (right to buy) with limited SAR</value>
+                <footnoteId id="F1"/>
+                <footnoteId id="F2"/>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>186.21</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-03</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>2366</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F3"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2033-11-03</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common stock; par value $0.00001 per share</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>2366</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>2366</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The limited stock appreciation right (&quot;SAR&quot;) and employee stock option were granted in tandem. Accordingly, the exercise of one results in the expiration of the other. The SAR may be exercised only during the period beginning on the first day following the date that a &quot;Change in Control&quot; of Issuer occurs (as defined in the related grant agreement) and ending on the thirtieth day following such date. Upon exercise, the grantee shall be able to receive an amount equal to the product computed by multiplying (i) the excess of the &quot;Offer Value Per Share&quot; over the exercise price of the underlying option by (ii) the number of shares with respect to which the SAR is being exercised; provided, that such amount shall only be payable in the event an &quot;Offer&quot; is made.</footnote>
+        <footnote id="F2">The &quot;Offer Value Per Share&quot; means the average selling price of Issuer's common stock during the period of 30 days ending on the date on which the SAR is exercised. &quot;Offer&quot; means any tender offer or exchange offer for outstanding shares of Issuer representing at least 30% of the total voting power of the stock of Issuer, or an offer to purchase assets from Issuer that have a total gross fair market value equal to or more than 40% of the total gross fair market value of all of the assets of Issuer, other than an offer made by Issuer.</footnote>
+        <footnote id="F3">The options shall vest in substantially equal one-third increments on each of the following dates as long as grantee serves as an employee of Issuer or an affiliate thereof through the applicable vesting date: November 3, 2027, November 3, 2028 and November 3, 2029.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Sean Rahilly, as attorney in fact</signatureName>
+        <signatureDate>2026-11-05</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

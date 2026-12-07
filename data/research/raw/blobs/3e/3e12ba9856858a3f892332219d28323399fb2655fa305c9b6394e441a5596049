@@ -1,0 +1,320 @@
+<SEC-DOCUMENT>0001195697-26-000008.txt : 20261119
+<SEC-HEADER>0001195697-26-000008.hdr.sgml : 20261119
+<ACCEPTANCE-DATETIME>20261119172737
+ACCESSION NUMBER:		0001195697-26-000008
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261117
+FILED AS OF DATE:		20261119
+DATE AS OF CHANGE:		20261119
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			TOOMEY THOMAS W
+		CENTRAL INDEX KEY:			0001195697
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-10524
+		FILM NUMBER:		261576140
+
+	MAIL ADDRESS:	
+		STREET 1:		1745 SHEA CENTER DRIVE
+		STREET 2:		SUITE 200
+		CITY:			HIGHLANDS RANCH
+		STATE:			CO
+		ZIP:			80129
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			UDR, Inc.
+		CENTRAL INDEX KEY:			0000074208
+		STANDARD INDUSTRIAL CLASSIFICATION:	REAL ESTATE INVESTMENT TRUSTS [6798]
+		ORGANIZATION NAME:           	05 Real Estate & Construction
+		EIN:				540857512
+		STATE OF INCORPORATION:			MD
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1745 SHEA CENTER DRIVE
+		STREET 2:		SUITE 200
+		CITY:			HIGHLANDS RANCH
+		STATE:			CO
+		ZIP:			80129
+		BUSINESS PHONE:		720-283-6120
+
+	MAIL ADDRESS:	
+		STREET 1:		1745 SHEA CENTER DRIVE
+		STREET 2:		SUITE 200
+		CITY:			HIGHLANDS RANCH
+		STATE:			CO
+		ZIP:			80129
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	UNITED DOMINION REALTY TRUST INC
+		DATE OF NAME CHANGE:	19920703
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	OLD DOMINION REAL ESTATE INVESTMENT TRUST
+		DATE OF NAME CHANGE:	19850110
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	OLD DOMINION REIT ONE
+		DATE OF NAME CHANGE:	19770921
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>f4_a1eus00000acbf7mab-live.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-17</periodOfReport>
+
+    <notSubjectToSection16>false</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0000074208</issuerCik>
+        <issuerName>UDR, Inc.</issuerName>
+        <issuerTradingSymbol>UDR</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001195697</rptOwnerCik>
+            <rptOwnerName>TOOMEY THOMAS W</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>1745 SHEA CENTER DRIVE</rptOwnerStreet1>
+            <rptOwnerStreet2>SUITE 200</rptOwnerStreet2>
+            <rptOwnerCity>HIGHLANDS RANCH</rptOwnerCity>
+            <rptOwnerState>CO</rptOwnerState>
+            <rptOwnerZipCode>80129</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>Chairman, President and CEO</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Class 2 LTIP Units</value>
+                <footnoteId id="F1"/>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F2"/>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-17</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>M</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>100000.0000</value>
+                    <footnoteId id="F5"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>36.0800</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F4"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                    <footnoteId id="F2"/>
+                    <footnoteId id="F3"/>
+                    <footnoteId id="F4"/>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>100000.0000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>1162703.0000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Partnership Common Units</value>
+                <footnoteId id="F2"/>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F2"/>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-17</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>M</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>100000.0000</value>
+                    <footnoteId id="F6"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>36.0800</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F4"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                    <footnoteId id="F2"/>
+                    <footnoteId id="F3"/>
+                    <footnoteId id="F4"/>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>100000.0000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>100000.0000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Partnership Common Units</value>
+                <footnoteId id="F2"/>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F2"/>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-17</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>D</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>100000.0000</value>
+                    <footnoteId id="F7"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>36.0800</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F4"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                    <footnoteId id="F2"/>
+                    <footnoteId id="F3"/>
+                    <footnoteId id="F4"/>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>100000.0000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>0.0000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents Class 2 LTIP Units (the &quot;Class 2 LTIP Units&quot;) in United Dominion Realty, L.P., a Delaware limited partnership (the &quot;UDR Partnership&quot;). UDR, Inc. (the &quot;Company&quot;) is the parent company and sole general partner of the UDR Partnership.</footnote>
+        <footnote id="F2">Subject to the conditions set forth in the Amended and Restated Agreement of Limited Partnership of the UDR Partnership, as amended (the &quot;Partnership Agreement&quot;) and subject to the vesting conditions specified with respect to each Class 2 LTIP Unit, each Class 2 LTIP Unit may be converted, at the election of the holder, into a unit of limited partnership of the UDR Partnership (a &quot;Partnership Common Unit&quot;), provided that such Class 2 LTIP Unit has been outstanding for at least two years from the date of grant.</footnote>
+        <footnote id="F3">A holder of Partnership Common Units has the right to require the UDR Partnership to redeem all or a portion of the Partnership Common Units held by the holder in exchange for a cash payment based on the market value of the Company's Common Stock at the time of redemption, as defined in the Partnership Agreement (the &quot;Cash Amount&quot;). However, the UDR Partnership's obligation to pay the Cash Amount is subject to the prior right of the Company to acquire such Partnership Common Units in exchange for either the Cash Amount or shares of the Company's Common Stock.</footnote>
+        <footnote id="F4">The Company, as the general partner of the UDR Partnership, may, in its sole discretion, purchase the Partnership Common Units by paying the limited partner either the Cash Amount or the REIT Share Amount (generally one share of the Company's Common Stock for each Partnership Common Unit), as such terms are defined in the Partnership Agreement. The right to convert the Class 2 LTIP Units into Partnership Common Units and the right to receive the Cash Amount or the REIT Share Amount (in the Company's sole discretion) in exchange for Partnership Common Units do not have expiration dates.</footnote>
+        <footnote id="F5">Amount represents the number of vested Class 2 LTIP Units that were converted into Partnership Common Units.</footnote>
+        <footnote id="F6">Amount represents the number of Partnership Common Units acquired upon conversion of the Class 2 LTIP Units.</footnote>
+        <footnote id="F7">Amount represents the number of Partnership Common Units acquired by the Company.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>Thomas W. Toomey</signatureName>
+        <signatureDate>2026-11-19</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

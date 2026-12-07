@@ -1,0 +1,178 @@
+<SEC-DOCUMENT>0001193125-26-430393.txt : 20261023
+<SEC-HEADER>0001193125-26-430393.hdr.sgml : 20261023
+<ACCEPTANCE-DATETIME>20261023160006
+ACCESSION NUMBER:		0001193125-26-430393
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261022
+FILED AS OF DATE:		20261023
+DATE AS OF CHANGE:		20261023
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Myers Christopher D
+		CENTRAL INDEX KEY:			0001371381
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-43222
+		FILM NUMBER:		261482119
+
+	MAIL ADDRESS:	
+		STREET 1:		701 N. HAVEN AVENUE #350
+		CITY:			ONTARIO
+		STATE:			CA
+		ZIP:			91764
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			CoinShares PLC
+		CENTRAL INDEX KEY:			0002087587
+		STANDARD INDUSTRIAL CLASSIFICATION:	SECURITY BROKERS, DEALERS & FLOTATION COMPANIES [6211]
+		ORGANIZATION NAME:           	09 Crypto Assets
+		EIN:				000000000
+		STATE OF INCORPORATION:			Y9
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		2 HILL STREET
+		CITY:			ST. HELIER
+		PROVINCE COUNTRY:   	Y9
+		ZIP:			JE2-4UA
+		BUSINESS PHONE:		44 1534 513168
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		2 HILL STREET
+		STREET 2:		2ND FLOOR
+		CITY:			ST. HELIER
+		PROVINCE COUNTRY:   	Y9
+		ZIP:			JE2-4UA
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Odysseus Holdings Ltd
+		DATE OF NAME CHANGE:	20250922
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-22</periodOfReport>
+
+    <issuer>
+        <issuerCik>0002087587</issuerCik>
+        <issuerName>CoinShares PLC</issuerName>
+        <issuerTradingSymbol>CSHR</issuerTradingSymbol>
+        <issuerForeignTradingSymbol>CSHR</issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001371381</rptOwnerCik>
+            <rptOwnerName>Myers Christopher D</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O COINSHARES PLC</rptOwnerStreet1>
+            <rptOwnerStreet2>2 HILL STREET</rptOwnerStreet2>
+            <rptOwnerCity>ST HELIER</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory></rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>Y9</rptOwnerCountry>
+            <rptOwnerZipCode>JE2 4UA</rptOwnerZipCode>
+            <rptOwnerStateDescription>JERSEY</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Restricted Stock Units</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>0</value>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-22</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>44335</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F3"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Ordinary Shares</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>44335</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>44335</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Each restricted stock unit represents a contingent right to receive one Ordinary Share of the Issuer, for no cash consideration.</footnote>
+        <footnote id="F2">The restricted stock units were granted under the CoinShares PLC 2026 Equity Incentive Plan and vest in full on March 31, 2027, subject to the reporting person's continued service.</footnote>
+        <footnote id="F3">The restricted stock units have no expiration date.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Christopher Myers</signatureName>
+        <signatureDate>2026-10-23</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,184 @@
+<SEC-DOCUMENT>0001140361-26-041819.txt : 20261103
+<SEC-HEADER>0001140361-26-041819.hdr.sgml : 20261103
+<ACCEPTANCE-DATETIME>20261103162552
+ACCESSION NUMBER:		0001140361-26-041819
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261030
+FILED AS OF DATE:		20261103
+DATE AS OF CHANGE:		20261103
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Horowitz Joshua
+		CENTRAL INDEX KEY:			0001612424
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-05103
+		FILM NUMBER:		261517918
+
+	MAIL ADDRESS:	
+		STREET 1:		72-38 113TH STREET
+		STREET 2:		APARTMENT 3L
+		CITY:			FOREST HILLS
+		STATE:			NY
+		ZIP:			11375
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			BARNWELL INDUSTRIES INC
+		CENTRAL INDEX KEY:			0000010048
+		STANDARD INDUSTRIAL CLASSIFICATION:	CRUDE PETROLEUM & NATURAL GAS [1311]
+		ORGANIZATION NAME:           	01 Energy & Transportation
+		EIN:				720496921
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0930
+
+	BUSINESS ADDRESS:	
+		STREET 1:		24 GREENWAY PLAZA
+		STREET 2:		SUITE 1800Q
+		CITY:			HOUSTON
+		STATE:			TX
+		ZIP:			77046
+		BUSINESS PHONE:		713-906-5705
+
+	MAIL ADDRESS:	
+		STREET 1:		24 GREENWAY PLAZA
+		STREET 2:		SUITE 1800Q
+		CITY:			HOUSTON
+		STATE:			TX
+		ZIP:			77046
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	BMA CORP/TN
+		DATE OF NAME CHANGE:	19770324
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	BARNWELL OFFSHORE INC
+		DATE OF NAME CHANGE:	19671101
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>form4.xml
+<DESCRIPTION>FORM 4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-30</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000010048</issuerCik>
+        <issuerName>BARNWELL INDUSTRIES INC</issuerName>
+        <issuerTradingSymbol>BRN</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001612424</rptOwnerCik>
+            <rptOwnerName>Horowitz Joshua</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O PALM MANAGEMENT (US) LLC</rptOwnerStreet1>
+            <rptOwnerStreet2>19 WEST ELM STREET</rptOwnerStreet2>
+            <rptOwnerCity>GREENWICH</rptOwnerCity>
+            <rptOwnerState>CT</rptOwnerState>
+            <rptOwnerZipCode>06830</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-30</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>69000</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <valueOwnedFollowingTransaction>
+                    <value>271221</value>
+                    <footnoteId id="F2"/>
+                </valueOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <valueOwnedFollowingTransaction>
+                    <value>330187</value>
+                </valueOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Palm Global Small Cap Master Fund LP</value>
+                    <footnoteId id="F3"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The reported transaction involved the Reporting Person's receipt of 69,000 restricted stock units (&quot;RSUs&quot;) granted by the Board of Directors of Barnwell Industries, Inc. on October 30, 2026 as a non-employee director award pursuant to the Barnwell Industries, Inc. 2018 Equity Incentive Plan, as amended and restated. Each RSU represents a contingent right to receive one share of common stock upon vesting. The RSUs vest ratably in three substantially equal annual installments on each of the first three anniversaries of the grant date, subject to the Reporting Person's continued service as a director.</footnote>
+        <footnote id="F2">The total reported in Column 5 includes (i) the 69,000 newly awarded RSUs (ii) 38,774 RSUs that have not yet vested and (iii) 163,447 shares of common stock.</footnote>
+        <footnote id="F3">Palm Management (US) LLC, as the investment manager of Palm Global Small Cap Master Fund LP (&quot;Palm Global&quot;), may be deemed to be a beneficial owner of the shares of common stock disclosed as directly owned by Palm Global. Due to his positions as a portfolio manager and special limited partner of Palm Global and as an employee of Palm Management (US) LLC, Mr. Horowitz may be deemed to be a beneficial owner of the shares of common stock disclosed as directly owned by Palm Global. Palm Management (US) LLC and Mr. Horowitz expressly disclaim such beneficial ownership except to the extent of their pecuniary interest therein.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Joshua Horowitz</signatureName>
+        <signatureDate>2026-11-03</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

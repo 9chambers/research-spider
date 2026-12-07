@@ -1,0 +1,231 @@
+<SEC-DOCUMENT>0001213900-26-112619.txt : 20261026
+<SEC-HEADER>0001213900-26-112619.hdr.sgml : 20261026
+<ACCEPTANCE-DATETIME>20261026205328
+ACCESSION NUMBER:		0001213900-26-112619
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261023
+FILED AS OF DATE:		20261026
+DATE AS OF CHANGE:		20261026
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Eagle Equity Partners IV, LLC
+		CENTRAL INDEX KEY:			0002041465
+		ORGANIZATION NAME:           	
+		STATE OF INCORPORATION:			DE
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-42385
+		FILM NUMBER:		261487105
+
+	BUSINESS ADDRESS:	
+		STREET 1:		955 FIFTH AVENUE
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10075
+		BUSINESS PHONE:		310-209-7280
+
+	MAIL ADDRESS:	
+		STREET 1:		955 FIFTH AVENUE
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10075
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Bold Eagle Acquisition Corp.
+		CENTRAL INDEX KEY:			0001852207
+		STANDARD INDUSTRIAL CLASSIFICATION:	SERVICES-PREPACKAGED SOFTWARE [7372]
+		ORGANIZATION NAME:           	06 Technology
+		EIN:				000000000
+		STATE OF INCORPORATION:			E9
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		955 FIFTH AVENUE
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10075
+		BUSINESS PHONE:		(310) 209-7280
+
+	MAIL ADDRESS:	
+		STREET 1:		955 FIFTH AVENUE
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10075
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Spinning Eagle Acquisition Corp.
+		DATE OF NAME CHANGE:	20210318
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-23</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001852207</issuerCik>
+        <issuerName>Bold Eagle Acquisition Corp.</issuerName>
+        <issuerTradingSymbol>BEAG</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002041465</rptOwnerCik>
+            <rptOwnerName>Eagle Equity Partners IV, LLC</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O BOLD EAGLE ACQUISITION CORP.</rptOwnerStreet1>
+            <rptOwnerStreet2>955 FIFTH AVENUE</rptOwnerStreet2>
+            <rptOwnerCity>NEW YORK</rptOwnerCity>
+            <rptOwnerState>NY</rptOwnerState>
+            <rptOwnerZipCode>10075</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>1</isTenPercentOwner>
+            <isOther>1</isOther>
+            <officerTitle></officerTitle>
+            <otherText>Director by Deputization</otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Class A Ordinary Shares</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-23</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>C</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>5159999</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>5517999</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                    <footnoteId id="F3"/>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Class B Ordinary Shares</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-23</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>C</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>5159999</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.00</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F2"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Ordinary Shares</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>5159999</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>1</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                    <footnoteId id="F3"/>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">On October 23, 2026, the Reporting Person elected to convert 5,159,999 Class B ordinary shares, par value $0.0001 per share (&quot;Class B Ordinary Shares&quot;) of Bold Eagle Acquisition Corp. (the &quot;Issuer&quot;) held by the Reporting Person into Class A ordinary shares of the Issuer, par value $0.0001 (&quot;Class A Ordinary Shares&quot;) on a one-for-one basis for no consideration.</footnote>
+        <footnote id="F2">As described in the Issuer's Registration Statement under the heading &quot;Description of Securities - Founder Shares and Private Placement Shares&quot;, the Class B Ordinary Shares will automatically convert into Class A Ordinary Shares immediately prior to, concurrently with or immediately following the consummation of the Issuer's initial business combination or earlier at the option of the holder on a one-for-one basis, subject to adjustment for share sub-divisions, share capitalizations, reorganizations, recapitalizations and the like, and have no expiration date.</footnote>
+        <footnote id="F3">Eagle Equity Partners IV, LLC is the record holder of the securities reported herein. Mr. Eli Baker, Mr. Jeff Sagansky, and Mr. Harry Sloan are the managing members of Eagle Equity Partners IV, LLC. Each managing member has one vote, and the approval of a majority is required to approve the action. Under the so-called &quot;rule of three,&quot; if voting and dispositive decisions regarding an entity's securities are made by three or more individuals, and voting or dispositive decisions require the approval of a majority of those individuals, then none of the individuals is deemed a beneficial owner of the entity's securities. Based on the foregoing, no individual managing member of Eagle Equity Partners IV, LLC exercises voting or dispositive control over any of the securities held by the entity, even those in which he holds a pecuniary interest. Accordingly, each managing member will not be deemed to have or share beneficial ownership of the securities held by Eagle Equity Partners IV, LLC.</footnote>
+    </footnotes>
+
+    <remarks>Messrs. Sloan, Baker and Sagansky serve on the Board of Directors of the Issuer and Mr. Baker is also the Chief Executive Officer of the Issuer. Eagle Equity Partners IV, LLC may be deemed to be a director by deputization as a result of the service of Messrs. Sloan, Baker and Sagansky.</remarks>
+
+    <ownerSignature>
+        <signatureName>/s/ Eli Baker, Managing Member of Eagle Equity Partners IV, LLC</signatureName>
+        <signatureDate>2026-10-26</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

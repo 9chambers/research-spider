@@ -1,0 +1,160 @@
+<SEC-DOCUMENT>0001193125-26-443632.txt : 20261102
+<SEC-HEADER>0001193125-26-443632.hdr.sgml : 20261102
+<ACCEPTANCE-DATETIME>20261102160504
+ACCESSION NUMBER:		0001193125-26-443632
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261031
+FILED AS OF DATE:		20261102
+DATE AS OF CHANGE:		20261102
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Scott Jeffrey Alexander
+		CENTRAL INDEX KEY:			0002034392
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-11690
+		FILM NUMBER:		261512278
+
+	MAIL ADDRESS:	
+		STREET 1:		3300 ENTERPRISE PARKWAY
+		CITY:			BEACHWOOD
+		STATE:			OH
+		ZIP:			44122
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			SITE Centers Corp.
+		CENTRAL INDEX KEY:			0000894315
+		STANDARD INDUSTRIAL CLASSIFICATION:	REAL ESTATE INVESTMENT TRUSTS [6798]
+		ORGANIZATION NAME:           	05 Real Estate & Construction
+		EIN:				341723097
+		STATE OF INCORPORATION:			OH
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		3300 ENTERPRISE PARKWAY
+		CITY:			BEACHWOOD
+		STATE:			OH
+		ZIP:			44122
+		BUSINESS PHONE:		2167555500
+
+	MAIL ADDRESS:	
+		STREET 1:		3300 ENTERPRISE PARKWAY
+		CITY:			BEACHWOOD
+		STATE:			OH
+		ZIP:			44122
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	DDR CORP
+		DATE OF NAME CHANGE:	20110914
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	DEVELOPERS DIVERSIFIED REALTY CORP
+		DATE OF NAME CHANGE:	19940218
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-31</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000894315</issuerCik>
+        <issuerName>SITE Centers Corp.</issuerName>
+        <issuerTradingSymbol>SITC</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002034392</rptOwnerCik>
+            <rptOwnerName>Scott Jeffrey Alexander</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>3300 ENTERPRISE PARKWAY</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>BEACHWOOD</rptOwnerCity>
+            <rptOwnerState>OH</rptOwnerState>
+            <rptOwnerZipCode>44122</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>SVP &amp; Chief Accounting Officer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Shares</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-31</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>F</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>2235</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.73</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>10758.965</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Closing stock price on October 30, 2026 less $3.00/share pending dividend for which the record date has already passed (which amount will be separately paid to the executive in the form of a dividend equivalent payment).</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Jennifer Daubenspeck, Attorney-In-Fact</signatureName>
+        <signatureDate>2026-11-02</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

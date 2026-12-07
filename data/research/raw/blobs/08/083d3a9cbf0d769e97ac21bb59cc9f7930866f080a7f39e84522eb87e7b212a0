@@ -1,0 +1,225 @@
+<SEC-DOCUMENT>0001214659-26-014903.txt : 20261130
+<SEC-HEADER>0001214659-26-014903.hdr.sgml : 20261130
+<ACCEPTANCE-DATETIME>20261130205510
+ACCESSION NUMBER:		0001214659-26-014903
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261130
+FILED AS OF DATE:		20261130
+DATE AS OF CHANGE:		20261130
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			ADAMEK PETER
+		CENTRAL INDEX KEY:			0002028075
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-31913
+		FILM NUMBER:		261614086
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O NOVAGOLD RESOURCES INC.
+		STREET 2:		201 SOUTH MAIN STREET, SUITE 400
+		CITY:			SALT LAKE CITY
+		STATE:			UT
+		ZIP:			84111
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			NOVAGOLD RESOURCES INC
+		CENTRAL INDEX KEY:			0001173420
+		STANDARD INDUSTRIAL CLASSIFICATION:	GOLD & SILVER ORES [1040]
+		ORGANIZATION NAME:           	01 Energy & Transportation
+		EIN:				000000000
+		STATE OF INCORPORATION:			A1
+		FISCAL YEAR END:			1130
+
+	BUSINESS ADDRESS:	
+		STREET 1:		201 SOUTH MAIN
+		STREET 2:		SUITE 400
+		CITY:			SALT LAKE CITY
+		STATE:			UT
+		ZIP:			84111
+		BUSINESS PHONE:		801-449-9328
+
+	MAIL ADDRESS:	
+		STREET 1:		201 SOUTH MAIN
+		STREET 2:		SUITE 400
+		CITY:			SALT LAKE CITY
+		STATE:			UT
+		ZIP:			84111
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>doc4.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-30</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001173420</issuerCik>
+        <issuerName>NOVAGOLD RESOURCES INC</issuerName>
+        <issuerTradingSymbol>NG</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002028075</rptOwnerCik>
+            <rptOwnerName>ADAMEK PETER</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O NOVAGOLD RESOURCES INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>201 SOUTH MAIN STREET, SUITE 400</rptOwnerStreet2>
+            <rptOwnerCity>SALT LAKE CITY</rptOwnerCity>
+            <rptOwnerState>UT</rptOwnerState>
+            <rptOwnerZipCode>84111</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>Vice President and CFO</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Stock Option (right to buy)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>5.35</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-30</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>180700</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2031-11-29</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Shares</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>180700</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>180700</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Performance Share Units</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F2"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-30</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>5</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>96300</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F2"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Shares</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>96300</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>96300</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The options vest as follows: 1/3 on 11/30/2027; 1/3 on 11/30/2028; and 1/3 on 11/30/2029.</footnote>
+        <footnote id="F2">Represents a grant of Performance Share Units (“PSUs”) made pursuant to the Issuer’s 2009 Performance Share Unit Plan, as amended (“PSU Plan”) which are subject to performance criteria set by the board of directors of the Issuer. The PSUs may convert into common shares of the Issuer or the cash value thereof anywhere between 0% and 150% of the PSU grant amount depending upon actual performance against the performance criteria. The anticipated vesting date is November 29, 2029. The common shares underlying vested PSUs or the cash value thereof, as determined by the Issuer, will be paid to the reporting person, net of applicable tax at the option of the Issuer, as soon as practicable following the vesting date. The reporting person shall not have any voting or dispositive rights with respect to the underlying common shares of the PSUs until the performance criteria has been met and, at the option of the Issuer, the underlying common shares have been issued to the reporting person.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Sean Pettey, as attorney-in-fact for Peter Adamek</signatureName>
+        <signatureDate>2026-11-30</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,173 @@
+<SEC-DOCUMENT>0001193125-26-427979.txt : 20261021
+<SEC-HEADER>0001193125-26-427979.hdr.sgml : 20261021
+<ACCEPTANCE-DATETIME>20261021171732
+ACCESSION NUMBER:		0001193125-26-427979
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261019
+FILED AS OF DATE:		20261021
+DATE AS OF CHANGE:		20261021
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Williams David Woodward
+		CENTRAL INDEX KEY:			0002161474
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-42252
+		FILM NUMBER:		261476627
+
+	MAIL ADDRESS:	
+		STREET 1:		2730 W. TYVOLA ROAD, SUITE 100
+		CITY:			CHARLOTTE
+		STATE:			NC
+		ZIP:			28217
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Terrestrial Energy Inc. /DE/
+		CENTRAL INDEX KEY:			0002019804
+		STANDARD INDUSTRIAL CLASSIFICATION:	FABRICATED PLATE WORK (BOILER SHOPS) [3443]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				981785406
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		2730 W. TYVOLA ROAD, SUITE 100
+		CITY:			CHARLOTTE
+		STATE:			NC
+		ZIP:			28217
+		BUSINESS PHONE:		203-930-2200
+
+	MAIL ADDRESS:	
+		STREET 1:		2730 W. TYVOLA ROAD, SUITE 100
+		CITY:			CHARLOTTE
+		STATE:			NC
+		ZIP:			28217
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	HCM II Acquisition Corp.
+		DATE OF NAME CHANGE:	20240415
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-19</periodOfReport>
+
+    <issuer>
+        <issuerCik>0002019804</issuerCik>
+        <issuerName>Terrestrial Energy Inc. /DE/</issuerName>
+        <issuerTradingSymbol>IMSR</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002161474</rptOwnerCik>
+            <rptOwnerName>Williams David Woodward</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O TERRESTRIAL ENERGY INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>2730 W. TYVOLA ROAD, SUITE 100</rptOwnerStreet2>
+            <rptOwnerCity>CHARLOTTE</rptOwnerCity>
+            <rptOwnerState>NC</rptOwnerState>
+            <rptOwnerZipCode>28217</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>Chief Commercial Officer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Stock Option (Right to Buy)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>3.93</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-19</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>152672</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <value>2027-10-19</value>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2036-10-19</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>152672</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>152672</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Consists of options granted pursuant to the Terrestrial Energy Inc. 2025 Equity Incentive Plan. The options vest in one-third increments on each of the first, second and third anniversaries of the grant date, subject to the reporting person's continued service through each applicable vesting date.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Brian Thrasher, Attorney-in-Fact</signatureName>
+        <signatureDate>2026-10-21</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

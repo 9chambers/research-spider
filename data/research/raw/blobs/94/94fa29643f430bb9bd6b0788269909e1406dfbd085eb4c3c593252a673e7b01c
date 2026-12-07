@@ -1,0 +1,178 @@
+<SEC-DOCUMENT>0001193125-26-431910.txt : 20261026
+<SEC-HEADER>0001193125-26-431910.hdr.sgml : 20261026
+<ACCEPTANCE-DATETIME>20261026160503
+ACCESSION NUMBER:		0001193125-26-431910
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261001
+FILED AS OF DATE:		20261026
+DATE AS OF CHANGE:		20261026
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Ganot Ilan
+		CENTRAL INDEX KEY:			0001727460
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-38360
+		FILM NUMBER:		261485936
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O SOLID BIOSCIENCES, LLC
+		STREET 2:		141 PORTLAND STREET, FIFTH FLOOR
+		CITY:			CAMBRIDGE
+		STATE:			MA
+		ZIP:			02139
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Solid Biosciences Inc.
+		CENTRAL INDEX KEY:			0001707502
+		STANDARD INDUSTRIAL CLASSIFICATION:	BIOLOGICAL PRODUCTS (NO DIAGNOSTIC SUBSTANCES) [2836]
+		ORGANIZATION NAME:           	03 Life Sciences
+		EIN:				900943402
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		500 RUTHERFORD AVENUE
+		STREET 2:		3RD FLOOR
+		CITY:			CHARLESTOWN
+		STATE:			MA
+		ZIP:			02129
+		BUSINESS PHONE:		617-337-4680
+
+	MAIL ADDRESS:	
+		STREET 1:		500 RUTHERFORD AVENUE
+		STREET 2:		3RD FLOOR
+		CITY:			CHARLESTOWN
+		STATE:			MA
+		ZIP:			02129
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Solid Biosciences, LLC
+		DATE OF NAME CHANGE:	20170524
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-01</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001707502</issuerCik>
+        <issuerName>Solid Biosciences Inc.</issuerName>
+        <issuerTradingSymbol>SLDB</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001727460</rptOwnerCik>
+            <rptOwnerName>Ganot Ilan</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O SOLID BIOSCIENCES INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>500 RUTHERFORD AVENUE, THIRD FLOOR</rptOwnerStreet2>
+            <rptOwnerCity>CHARLESTOWN</rptOwnerCity>
+            <rptOwnerState>MA</rptOwnerState>
+            <rptOwnerZipCode>02129</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Restricted Stock Units</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-01</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>150000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.00</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F2"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>150000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>150000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>Wife</value>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Each restricted stock unit represents a contingent right to receive one share of the issuer's common stock (the &quot;RSUs&quot;).</footnote>
+        <footnote id="F2">The RSUs were granted on October 1, 2026 and vest in full on October 1, 2029, subject to Ms. Ganot's continued service through the vesting date.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Kimberly Cornwell as attorney-in-fact for Ilan Ganot</signatureName>
+        <signatureDate>2026-10-26</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

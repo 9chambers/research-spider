@@ -1,0 +1,202 @@
+<SEC-DOCUMENT>0001437749-26-034228.txt : 20261030
+<SEC-HEADER>0001437749-26-034228.hdr.sgml : 20261030
+<ACCEPTANCE-DATETIME>20261030164259
+ACCESSION NUMBER:		0001437749-26-034228
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261028
+FILED AS OF DATE:		20261030
+DATE AS OF CHANGE:		20261030
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Salas Carlos P
+		CENTRAL INDEX KEY:			0001301045
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-29599
+		FILM NUMBER:		261508616
+
+	MAIL ADDRESS:	
+		STREET 1:		129 EAST 17TH STREET
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10003
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			PATRIOT NATIONAL BANCORP INC
+		CENTRAL INDEX KEY:			0001098146
+		STANDARD INDUSTRIAL CLASSIFICATION:	NATIONAL COMMERCIAL BANKS [6021]
+		ORGANIZATION NAME:           	02 Finance
+		EIN:				061559137
+		STATE OF INCORPORATION:			CT
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		900 BEDFORD ST
+		CITY:			STAMFORD
+		STATE:			CT
+		ZIP:			06901
+		BUSINESS PHONE:		2033247500
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>rdgdoc.xml
+<DESCRIPTION>FORM 4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-28</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001098146</issuerCik>
+        <issuerName>PATRIOT NATIONAL BANCORP INC</issuerName>
+        <issuerTradingSymbol>PNBK</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001301045</rptOwnerCik>
+            <rptOwnerName>Salas Carlos P</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O PATRIOT NATIONAL BANCORP, INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>900 BEDFORD STREET</rptOwnerStreet2>
+            <rptOwnerCity>STAMFORD</rptOwnerCity>
+            <rptOwnerState>CT</rptOwnerState>
+            <rptOwnerZipCode>06901</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>1</isOfficer>
+            <officerTitle>EVP &amp; Chief Financial Officer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-28</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>938857</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.8521</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>1148507</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>1333334</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By HECA Management LLC</value>
+                    <footnoteId id="F2"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeHolding>
+            <securityTitle>
+                <value>Restricted Stock Units</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F3"/>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <footnoteId id="F3"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F3"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <footnoteId id="F3"/>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>741650</value>
+                    <footnoteId id="F3"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">On October 28, 2026, the Issuer's Compensation, Nominating and Governance Committee (the &quot;Committee&quot;) granted the Reporting Person 938,857 shares of restricted stock under the Issuer's 2025 Omnibus Equity Incentive Plan. The award was valued at $800,000 based on the closing price of the Issuer's common stock on the grant date. The shares vest in full on March 31, 2027, subject to the Reporting Person's continued employment through that date.</footnote>
+        <footnote id="F2">HECA Management LLC (&quot;HECA Management&quot;) purchased the securities described herein as part of the $57.75 million private placement of the Issuer that was completed on March 20, 2025. The Reporting Person is the managing member of HECA Management and is deemed to hold sole voting and dispositive power over the securities held by HECA Management.</footnote>
+        <footnote id="F3">On October 28, 2026, the Committee amended the reporting person's existing Restricted Stock Units (&quot;RSUs&quot;) award, originally granted on April 30, 2025, to accelerate vesting as follows: (i) 333,333 RSUs became immediately vested and nonforfeitable as of October 28, 2026 (originally scheduled to vest on April 30, 2027), and (ii) the remaining 333,334 unvested RSUs will vest on May 1, 2027 (originally scheduled to vest on April 30, 2028). The Reporting Person's total RSU balance of 741,650 RSUs is unchanged and no RSUs were settled in connection with this vesting acceleration.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Carlos P. Salas</signatureName>
+        <signatureDate>2026-10-30</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

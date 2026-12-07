@@ -1,0 +1,230 @@
+<SEC-DOCUMENT>0001213900-26-120894.txt : 20261116
+<SEC-HEADER>0001213900-26-120894.hdr.sgml : 20261116
+<ACCEPTANCE-DATETIME>20261116180101
+ACCESSION NUMBER:		0001213900-26-120894
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261112
+FILED AS OF DATE:		20261116
+DATE AS OF CHANGE:		20261116
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Juniper Capital III GP, L.P.
+		CENTRAL INDEX KEY:			0001839103
+		ORGANIZATION NAME:           	
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-35922
+		FILM NUMBER:		261563268
+
+	BUSINESS ADDRESS:	
+		STREET 1:		2727 ALLEN PARKWAY
+		STREET 2:		SUITE 1850
+		CITY:			HOUSTON
+		STATE:			TX
+		ZIP:			77019
+		BUSINESS PHONE:		7133354700
+
+	MAIL ADDRESS:	
+		STREET 1:		2727 ALLEN PARKWAY
+		STREET 2:		SUITE 1850
+		CITY:			HOUSTON
+		STATE:			TX
+		ZIP:			77019
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			PEDEVCO CORP
+		CENTRAL INDEX KEY:			0001141197
+		STANDARD INDUSTRIAL CLASSIFICATION:	CRUDE PETROLEUM & NATURAL GAS [1311]
+		ORGANIZATION NAME:           	01 Energy & Transportation
+		EIN:				223755993
+		STATE OF INCORPORATION:			TX
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		575 N. DAIRY ASHFORD
+		STREET 2:		ENERGY CENTER II, SUITE 210
+		CITY:			HOUSTON
+		STATE:			TX
+		ZIP:			77079
+		BUSINESS PHONE:		855-733-3826
+
+	MAIL ADDRESS:	
+		STREET 1:		575 N. DAIRY ASHFORD
+		STREET 2:		ENERGY CENTER II, SUITE 210
+		CITY:			HOUSTON
+		STATE:			TX
+		ZIP:			77079
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	BLAST ENERGY SERVICES, INC.
+		DATE OF NAME CHANGE:	20050610
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	VERDISYS INC
+		DATE OF NAME CHANGE:	20010523
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-12</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001141197</issuerCik>
+        <issuerName>PEDEVCO CORP</issuerName>
+        <issuerTradingSymbol>PED</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001839103</rptOwnerCik>
+            <rptOwnerName>Juniper Capital III GP, L.P.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>2727 ALLEN PARKWAY, SUITE 1850</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>HOUSTON</rptOwnerCity>
+            <rptOwnerState>TX</rptOwnerState>
+            <rptOwnerZipCode>77019</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>1</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-12</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>J</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>3914</value>
+                    <footnoteId id="F2"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>3144883</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>See footnote</value>
+                    <footnoteId id="F3"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-12</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>J</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+                <footnoteId id="F4"/>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>3914</value>
+                    <footnoteId id="F5"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                    <footnoteId id="F4"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>3148797</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>See footnote</value>
+                    <footnoteId id="F3"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Joshua Schmidt, a designated director of one or more affiliates of the Reporting Person, received a grant of Common Stock in consideration for services rendered and agreed to be rendered as a member of the Board of Directors of the Issuer (the &quot;Board&quot;). Upon receipt by Mr. Schmidt, the shares of Common Stock were transferred, in part, to Juniper Capital III PED Holdings, LLC (&quot;Fund III Holdings&quot;).</footnote>
+        <footnote id="F2">The shares of restricted Common Stock were issued to Mr. Schmidt pursuant to the Issuer's 2021 Equity Incentive Plan and are subject to forfeiture. The shares vest at the rate of (i) 25% of the shares on the three (3) month anniversary of October 31, 2026; (ii) 25% on the six (6) month anniversary of October 31, 2026; (iii) 25% on the nine (9) month anniversary of October 31, 2026; and (iv) 25% on the twelve (12) month anniversary of October 31, 2026, subject to Mr. Schmidt's continued service on the Board on such vesting dates, and subject to the terms and conditions of a Restricted Shares Grant Agreement entered into by and between the Issuer and an affiliate of the Reporting Person. Exempt from Section 16(b) pursuant to Rule 16b-3.</footnote>
+        <footnote id="F3">The Reporting Person may be deemed to have voting and dispositive power over such securities by virtue of its general partner interest in Juniper Capital III, L.P., a Delaware limited partnership and investment fund that wholly owns and controls Fund III Holdings. The Reporting Person disclaims beneficial ownership of the securities except to the extent of its pecuniary interest therein.</footnote>
+        <footnote id="F4">Edward Geiser, a designated director of one or more affiliates of the Reporting Person, received a grant of Common Stock in consideration for services rendered and agreed to be rendered as a member of the Board. Upon receipt by Mr. Geiser, the shares of Common Stock were transferred, in part, to Fund III Holdings.</footnote>
+        <footnote id="F5">The shares of restricted Common Stock were issued to the Reporting Person pursuant to the Issuer's 2021 Equity Incentive Plan and are subject to forfeiture. The shares vest at the rate of (i) 25% of the shares on the three (3) month anniversary of February 27, 2027; (ii) 25% on the six (6) month anniversary of February 27, 2027; (iii) 25% on the nine (9) month anniversary of February 27, 2027; and (iv) 25% on the twelve (12) month anniversary of February 27, 2027, subject to the Reporting Person's continued service on the Board on such vesting dates, and subject to the terms and conditions of a Restricted Shares Grant Agreement entered into by and between the Issuer and an affiliate of the Reporting Person. Exempt from Section 16(b) pursuant to Rule 16b-3.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Edward Geiser</signatureName>
+        <signatureDate>2026-11-16</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

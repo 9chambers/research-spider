@@ -1,0 +1,74 @@
+{
+ "url": "https://www.openassetpricing.com/march-2021-data-release/",
+ "final_url": "https://www.openassetpricing.com/march-2021-data-release/",
+ "status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "kind": "html",
+ "retrieved_at": "2026-10-09T22:25:58+00:00",
+ "request_id": "2f478409349bb17d",
+ "sha256": "ac8865346807ef3caac823dce2a6e7510d49ed6371f22e790ca05cba50101705",
+ "size": 32306,
+ "title": "March 2021 Data Release \u2013 Open Source Asset Pricing",
+ "headings": [
+  {
+   "level": "h1",
+   "text": "March 2021 Data Release"
+  },
+  {
+   "level": "h3",
+   "text": "To Download Data"
+  },
+  {
+   "level": "h3",
+   "text": "Authors"
+  },
+  {
+   "level": "h3",
+   "text": "News"
+  }
+ ],
+ "meta": {
+  "viewport": "width=device-width, initial-scale=1",
+  "robots": "max-image-preview:large",
+  "generator": "WordPress 7.1"
+ },
+ "canonical": "https://www.openassetpricing.com/march-2021-data-release/",
+ "links": [
+  "#content",
+  "https://www.openassetpricing.com/",
+  "#",
+  "https://www.openassetpricing.com/data/",
+  "https://www.openassetpricing.com/code/",
+  "https://www.openassetpricing.com/faq/",
+  "https://openassetpricing.com/SignalDoc-Browser.html",
+  "#",
+  "https://drive.google.com/uc?export=download&id=1cEXQ9ko2ZPoC-X1GICE-0-Q_WX7PqxZL",
+  "https://drive.google.com/drive/u/0/folders/1snNXYwwtgiOtp5vS5fame8iclR1GmJIj",
+  "https://drive.google.com/file/d/10YTTmjqsXMB_gwmUyYiRPfATmh0fv8dr/view?usp=sharing",
+  "https://drive.google.com/uc?export=download&id=11taTOp5sjpVqjO03PGVGh1oYtQ2Hoy83",
+  "https://drive.google.com/drive/folders/1QjYk6YnOYOfsn-ZaE6dy7NlhAplBijqm?usp=sharing",
+  "https://drive.google.com/file/d/1adFWMGcXEzF2Jls3qTtqb1fmXUTsRBr1/view?usp=sharing",
+  "https://www.openassetpricing.com/data/",
+  "https://github.com/mk0417/open-asset-pricing-download",
+  "https://researchportal.bath.ac.uk/en/persons/peng-li",
+  "https://github.com/tomz23/OpenSourceAP.DownloadR",
+  "https://sites.google.com/site/chenandrewy/",
+  "http://www.tomzimmermann.net",
+  "https://www.openassetpricing.com/data/",
+  "https://github.com/OpenSourceAP/CrossSection/tree/v1.4.0",
+  "https://superbthemes.com/minimalistblogger/"
+ ],
+ "text": "Portfolio returns Monthly long-short returns of 205 predictors following original papers 205 csvs, each has returns for a portfolio sort using a different predictor following OPs (Gdrive folder) Use this link to get, say, 5 long portfolios based on B/M (BM.csv) or the long- and short portfolios based on dividend seasonality (DivSeason.csv) All 205 predictor portfolio sort csvs in a single file (still following OPs) Stock-level signals 201 predictive firm-level characteristics in wide format, signed so future mean returns increase in characteristics (1.7 GB zipped csv) (missing CRSP predictors and also FirmAge, please do not use) All Data (Google Drive File Explorer) Fixes relative to July 2020 version New signals, signals are renamed to be more intuitive. Many improved signals, including EarningsStreak, DivSeason, UpRecomm, MomSeason, Coskewness. New signals are CoskewACX, AnalystRevision, FEPS, OrderBacklogChg Also removed a couple redundant signals. Test asset returns (e.g. 5 long portfolios build on B/M) is now checked for reliability. For more details see data release notes.",
+ "main_text": "Portfolio returns Monthly long-short returns of 205 predictors following original papers 205 csvs, each has returns for a portfolio sort using a different predictor following OPs (Gdrive folder) Use this link to get, say, 5 long portfolios based on B/M (BM.csv) or the long- and short portfolios based on dividend seasonality (DivSeason.csv) All 205 predictor portfolio sort csvs in a single file (still following OPs) Stock-level signals 201 predictive firm-level characteristics in wide format, signed so future mean returns increase in characteristics (1.7 GB zipped csv) (missing CRSP predictors and also FirmAge, please do not use) All Data (Google Drive File Explorer) Fixes relative to July 2020 version New signals, signals are renamed to be more intuitive. Many improved signals, including EarningsStreak, DivSeason, UpRecomm, MomSeason, Coskewness. New signals are CoskewACX, AnalystRevision, FEPS, OrderBacklogChg Also removed a couple redundant signals. Test asset returns (e.g. 5 long portfolios build on B/M) is now checked for reliability. For more details see data release notes.",
+ "structured": {
+  "json_ld": [],
+  "open_graph": {},
+  "microdata": []
+ },
+ "tables": [],
+ "simhash": "fd0782887623de5b",
+ "pii": {},
+ "pii_redacted": false,
+ "near_duplicate_of": null,
+ "raw_file": "raw/c084e25a0a210f20/20261009T222558Z_ac8865346807.html"
+}

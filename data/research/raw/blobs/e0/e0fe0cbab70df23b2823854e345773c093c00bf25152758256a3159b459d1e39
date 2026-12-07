@@ -1,0 +1,152 @@
+<SEC-DOCUMENT>0001950047-26-011219.txt : 20261117
+<SEC-HEADER>0001950047-26-011219.hdr.sgml : 20261117
+<ACCEPTANCE-DATETIME>20261117162132
+ACCESSION NUMBER:		0001950047-26-011219
+CONFORMED SUBMISSION TYPE:	144
+PUBLIC DOCUMENT COUNT:		1
+FILED AS OF DATE:		20261117
+DATE AS OF CHANGE:		20261117
+
+SUBJECT COMPANY:	
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			ACM Research, Inc.
+		CENTRAL INDEX KEY:			0001680062
+		STANDARD INDUSTRIAL CLASSIFICATION:	SPECIAL INDUSTRY MACHINERY, NEC [3559]
+		ORGANIZATION NAME:           	06 Technology
+		EIN:				000000000
+		STATE OF INCORPORATION:			CA
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		144
+		SEC ACT:		1933 Act
+		SEC FILE NUMBER:	001-38273
+		FILM NUMBER:		261566406
+
+	BUSINESS ADDRESS:	
+		STREET 1:		42307 OSGOOD ROAD, SUITE I
+		CITY:			FREMONT
+		STATE:			CA
+		ZIP:			94539
+		BUSINESS PHONE:		510-445-3700
+
+	MAIL ADDRESS:	
+		STREET 1:		42307 OSGOOD ROAD, SUITE I
+		CITY:			FREMONT
+		STATE:			CA
+		ZIP:			94539
+
+REPORTING-OWNER:	
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Dun Haiping
+		CENTRAL INDEX KEY:			0001721581
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		144
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O ACM RESEARCH, INC.
+		STREET 2:		42307 OSGOOD ROAD, SUITE I
+		CITY:			FREMONT
+		STATE:			CA
+		ZIP:			94539
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>144
+<SEQUENCE>1
+<FILENAME>primary_doc.xml
+<TEXT>
+<XML>
+<?xml version="1.0" encoding="UTF-8"?><edgarSubmission xmlns="http://www.sec.gov/edgar/ownership" xmlns:ns2="http://www.sec.gov/edgar/common">
+    <headerData>
+        <submissionType>144</submissionType>
+        <filerInfo>
+            <filer>
+                <filerCredentials>
+                    <cik>0001721581</cik>
+                    <ccc>XXXXXXXX</ccc>
+                </filerCredentials>
+            </filer>
+            <liveTestFlag>LIVE</liveTestFlag>
+
+
+
+        </filerInfo>
+    </headerData>
+    <formData>
+        <issuerInfo>
+            <issuerCik>0001680062</issuerCik>
+            <issuerName>ACM RESEARCH, INC.</issuerName>
+            <secFileNumber>001-38273</secFileNumber>
+            <issuerAddress>
+                <ns2:street1>42307 Osgood Road, Suite I</ns2:street1>
+                <ns2:city>Fremont</ns2:city>
+                <ns2:stateOrCountry>CA</ns2:stateOrCountry>
+                <ns2:zipCode>94539</ns2:zipCode>
+            </issuerAddress>
+            <issuerContactPhone>(510) 445-3700</issuerContactPhone>
+            <nameOfPersonForWhoseAccountTheSecuritiesAreToBeSold>HAIPING DUN</nameOfPersonForWhoseAccountTheSecuritiesAreToBeSold>
+            <relationshipsToIssuer>
+                <relationshipToIssuer>Director</relationshipToIssuer>
+            </relationshipsToIssuer>
+        </issuerInfo>
+        <securitiesInformation>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <brokerOrMarketmakerDetails>
+                <name>Morgan Stanley Smith Barney LLC Executive Financial Services</name>
+                <address>
+                    <ns2:street1>1 New York Plaza</ns2:street1>
+                    <ns2:street2>8th Floor</ns2:street2>
+                    <ns2:city>New York</ns2:city>
+                    <ns2:stateOrCountry>NY</ns2:stateOrCountry>
+                    <ns2:zipCode>10004</ns2:zipCode>
+                </address>
+            </brokerOrMarketmakerDetails>
+            <noOfUnitsSold>5000</noOfUnitsSold>
+            <aggregateMarketValue>221944.00</aggregateMarketValue>
+            <noOfUnitsOutstanding>65019350</noOfUnitsOutstanding>
+            <approxSaleDate>11/17/2026</approxSaleDate>
+            <securitiesExchangeName>NASDAQ</securitiesExchangeName>
+        </securitiesInformation>
+        <securitiesToBeSold>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <acquiredDate>11/17/2026</acquiredDate>
+            <natureOfAcquisitionTransaction>Stock Option Exercise</natureOfAcquisitionTransaction>
+            <nameOfPersonfromWhomAcquired>ISSUER</nameOfPersonfromWhomAcquired>
+            <isGiftTransaction>N</isGiftTransaction>
+            <amountOfSecuritiesAcquired>5000</amountOfSecuritiesAcquired>
+            <paymentDate>11/17/2026</paymentDate>
+            <natureOfPayment>Cash</natureOfPayment>
+        </securitiesToBeSold>
+        <nothingToReportFlagOnSecuritiesSoldInPast3Months>N</nothingToReportFlagOnSecuritiesSoldInPast3Months>
+        <securitiesSoldInPast3Months>
+            <sellerDetails>
+                <name>HAIPING DUN</name>
+                <address>
+                    <ns2:street1>42307 Osgood Road, Suite I</ns2:street1>
+                    <ns2:city>Fremont</ns2:city>
+                    <ns2:stateOrCountry>CA</ns2:stateOrCountry>
+                    <ns2:zipCode>94539</ns2:zipCode>
+                </address>
+            </sellerDetails>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <saleDate>08/18/2026</saleDate>
+            <amountOfSecuritiesSold>5000</amountOfSecuritiesSold>
+            <grossProceeds>405663.00</grossProceeds>
+        </securitiesSoldInPast3Months>
+        <noticeSignature>
+            <noticeDate>11/17/2026</noticeDate>
+            <planAdoptionDates>
+                <planAdoptionDate>08/13/2025</planAdoptionDate>
+            </planAdoptionDates>
+            <signature>/s/ Haiping Dun</signature>
+        </noticeSignature>
+    </formData>
+</edgarSubmission>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

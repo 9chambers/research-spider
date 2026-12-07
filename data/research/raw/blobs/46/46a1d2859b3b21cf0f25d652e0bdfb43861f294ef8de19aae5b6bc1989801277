@@ -1,0 +1,176 @@
+<SEC-DOCUMENT>0002013319-26-000008.txt : 20261016
+<SEC-HEADER>0002013319-26-000008.hdr.sgml : 20261016
+<ACCEPTANCE-DATETIME>20261016162501
+ACCESSION NUMBER:		0002013319-26-000008
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261015
+FILED AS OF DATE:		20261016
+DATE AS OF CHANGE:		20261016
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Ostergaard Torben
+		CENTRAL INDEX KEY:			0002013319
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-39711
+		FILM NUMBER:		261466391
+
+	MAIL ADDRESS:	
+		STREET 1:		ONE ALMADEN BLVD.
+		STREET 2:		SUITE 400
+		CITY:			SAN JOSE
+		STATE:			CA
+		ZIP:			95113
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Hippo Holdings Inc.
+		CENTRAL INDEX KEY:			0001828105
+		STANDARD INDUSTRIAL CLASSIFICATION:	FIRE, MARINE & CASUALTY INSURANCE [6331]
+		ORGANIZATION NAME:           	02 Finance
+		EIN:				981562010
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		ONE ALMADEN BLVD
+		STREET 2:		SUITE 400
+		CITY:			SAN JOSE
+		STATE:			CA
+		ZIP:			95113
+		BUSINESS PHONE:		(650) 294-8463
+
+	MAIL ADDRESS:	
+		STREET 1:		ONE ALMADEN BLVD
+		STREET 2:		SUITE 400
+		CITY:			SAN JOSE
+		STATE:			CA
+		ZIP:			95113
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Reinvent Technology Partners Z
+		DATE OF NAME CHANGE:	20201029
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Reinvent Technology Partners B
+		DATE OF NAME CHANGE:	20201013
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>primarydocument.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-15</periodOfReport>
+
+    <notSubjectToSection16>false</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001828105</issuerCik>
+        <issuerName>Hippo Holdings Inc.</issuerName>
+        <issuerTradingSymbol>HIPO</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002013319</rptOwnerCik>
+            <rptOwnerName>Ostergaard Torben</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O HIPPO HOLDINGS INC., 1 ALMADEN BLVD</rptOwnerStreet1>
+            <rptOwnerStreet2>SUITE 400</rptOwnerStreet2>
+            <rptOwnerCity>SAN JOSE</rptOwnerCity>
+            <rptOwnerState>CA</rptOwnerState>
+            <rptOwnerZipCode>95113</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>CEO Spinnaker</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>true</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-15</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>1169.00</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>35.0344</value>
+                    <footnoteId id="F2"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>60655.00</value>
+                    <footnoteId id="F3"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable></derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Sales were effected pursuant to a Rule 10b5-1 trading plan dated August 22, 2025</footnote>
+        <footnote id="F2">This transaction was executed in multiple trades at prices ranging from $35.00 to $35.07. The price reported above reflects the weighted average sale price. The reporting person hereby undertakes to provide upon request to the SEC staff, the issuer or a security holder of the issuer full information regarding the number of shares and prices at which the transaction was effected.</footnote>
+        <footnote id="F3">Includes 34,199 RSUs.</footnote>
+    </footnotes>
+
+    <remarks></remarks>
+
+    <ownerSignature>
+        <signatureName>/s /Guy Zeltser, Attorney-in-Fact for Torben Ostergaard</signatureName>
+        <signatureDate>2026-10-16</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

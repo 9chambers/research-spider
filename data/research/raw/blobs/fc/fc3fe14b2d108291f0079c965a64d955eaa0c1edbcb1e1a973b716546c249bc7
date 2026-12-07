@@ -1,0 +1,171 @@
+<SEC-DOCUMENT>0001225208-26-008407.txt : 20261014
+<SEC-HEADER>0001225208-26-008407.hdr.sgml : 20261014
+<ACCEPTANCE-DATETIME>20261014162247
+ACCESSION NUMBER:		0001225208-26-008407
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261013
+FILED AS OF DATE:		20261014
+DATE AS OF CHANGE:		20261014
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Frank Michael J
+		CENTRAL INDEX KEY:			0001583938
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-16091
+		FILM NUMBER:		261460186
+
+	MAIL ADDRESS:	
+		STREET 1:		800 N. LINDBERGH BLVD., A3SA
+		CITY:			ST LOUIS
+		STATE:			MO
+		ZIP:			63167
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			AVIENT CORP
+		CENTRAL INDEX KEY:			0001122976
+		STANDARD INDUSTRIAL CLASSIFICATION:	PLASTICS, MATERIALS, SYNTH RESINS & NONVULCAN ELASTOMERS [2821]
+		ORGANIZATION NAME:           	08 Industrial Applications and Services
+		EIN:				341730488
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		33587 WALKER ROAD
+		CITY:			AVON LAKE
+		STATE:			OH
+		ZIP:			44012
+		BUSINESS PHONE:		440-930-1000
+
+	MAIL ADDRESS:	
+		STREET 1:		33587 WALKER ROAD
+		CITY:			AVON LAKE
+		STATE:			OH
+		ZIP:			44012
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	POLYONE CORP
+		DATE OF NAME CHANGE:	20000830
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>doc4.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-13</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001122976</issuerCik>
+        <issuerName>AVIENT CORP</issuerName>
+        <issuerTradingSymbol>AVNT</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001583938</rptOwnerCik>
+            <rptOwnerName>Frank Michael J</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>AVIENT CORPORATION</rptOwnerStreet1>
+            <rptOwnerStreet2>33587 WALKER ROAD</rptOwnerStreet2>
+            <rptOwnerCity>AVON LAKE</rptOwnerCity>
+            <rptOwnerState>OH</rptOwnerState>
+            <rptOwnerZipCode>44012</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>1</isOfficer>
+            <officerTitle>President &amp; CEO</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable></nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Restricted Stock Units</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-13</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>126455.0000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.0000</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F2"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>126455.0000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>126455.0000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Each restricted stock unit represents a contingent right to receive one share of Avient common stock.</footnote>
+        <footnote id="F2">The restricted stock units vest one-third on October 13, 2029 and the remaining two-thirds will vest on October 13, 2031, unless earlier vested or terminated pursuant to the terms of the grant agreement.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Jeremy D. Siegfried, Power of Attorney for Michael J. Frank</signatureName>
+        <signatureDate>2026-10-14</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

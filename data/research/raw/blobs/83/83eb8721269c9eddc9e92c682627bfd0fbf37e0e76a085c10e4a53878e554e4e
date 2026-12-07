@@ -1,0 +1,186 @@
+<SEC-DOCUMENT>0001437749-26-034863.txt : 20261104
+<SEC-HEADER>0001437749-26-034863.hdr.sgml : 20261104
+<ACCEPTANCE-DATETIME>20261104141348
+ACCESSION NUMBER:		0001437749-26-034863
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261102
+FILED AS OF DATE:		20261104
+DATE AS OF CHANGE:		20261104
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Miles Christen Brooke
+		CENTRAL INDEX KEY:			0001968153
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-26591
+		FILM NUMBER:		261521384
+
+	MAIL ADDRESS:	
+		STREET 1:		P.O. BOX 13007
+		CITY:			ROANOKE
+		STATE:			VA
+		ZIP:			24030
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			RGC RESOURCES INC
+		CENTRAL INDEX KEY:			0001069533
+		STANDARD INDUSTRIAL CLASSIFICATION:	NATURAL GAS TRANSMISSION & DISTRIBUTION [4923]
+		ORGANIZATION NAME:           	01 Energy & Transportation
+		EIN:				541909697
+		STATE OF INCORPORATION:			VA
+		FISCAL YEAR END:			0930
+
+	BUSINESS ADDRESS:	
+		STREET 1:		519 KIMBALLAVENUE N.E.
+		CITY:			ROANOKE
+		STATE:			VA
+		ZIP:			24016
+		BUSINESS PHONE:		5407774427
+
+	MAIL ADDRESS:	
+		STREET 1:		519 KIMBALL AVENUE N.E.
+		CITY:			ROANOKE
+		STATE:			VA
+		ZIP:			24016
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>rdgdoc.xml
+<DESCRIPTION>FORM 4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-02</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001069533</issuerCik>
+        <issuerName>RGC RESOURCES INC</issuerName>
+        <issuerTradingSymbol>RGCO</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001968153</rptOwnerCik>
+            <rptOwnerName>Miles Christen Brooke</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>P. O. BOX 13007</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>ROANOKE</rptOwnerCity>
+            <rptOwnerState>VA</rptOwnerState>
+            <rptOwnerZipCode>24030</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isOfficer>1</isOfficer>
+            <officerTitle>VP, Human Resources</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-02</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>4.34</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>23.04</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>10045.213</value>
+                    <footnoteId id="F2"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeHolding>
+            <securityTitle>
+                <value>Employee Stock Options</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>16.6200</value>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <value>2024-04-18</value>
+            </exerciseDate>
+            <expirationDate>
+                <value>2033-10-18</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>0</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>5000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Purchases made with optional cash contribution pursuant to the RGC Resources, Inc. Dividend Reinvestment and Stock Purchase Plan.</footnote>
+        <footnote id="F2">Includes 19.795 shares purchased 11/02/2026 through dividends reinvested in the RGC Resources, Inc. Dividend Reinvestment and Stock Purchase Plan and 74.105 restricted shares purchased 11/02/2026 through dividends reinvested in the RGC Resources, Inc. Restricted Stock Plan.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Christen Brooke Miles</signatureName>
+        <signatureDate>2026-11-04</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,175 @@
+<SEC-DOCUMENT>0001756041-26-000003.txt : 20261007
+<SEC-HEADER>0001756041-26-000003.hdr.sgml : 20261007
+<ACCEPTANCE-DATETIME>20261007135813
+ACCESSION NUMBER:		0001756041-26-000003
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261001
+FILED AS OF DATE:		20261007
+DATE AS OF CHANGE:		20261007
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Partners Group Private Equity II, LLC
+		CENTRAL INDEX KEY:			0001756041
+		ORGANIZATION NAME:           	
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	811-22241
+		FILM NUMBER:		261446504
+
+	BUSINESS ADDRESS:	
+		STREET 1:		C/O PARTNERS GROUP (USA) INC.
+		STREET 2:		1114 AVENUE OF THE AMERICAS, 37TH FLOOR
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10036
+		BUSINESS PHONE:		212-908-2600
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O PARTNERS GROUP (USA) INC.
+		STREET 2:		1114 AVENUE OF THE AMERICAS, 37TH FLOOR
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10036
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Partners Group Private Equity Fund, LLC
+		CENTRAL INDEX KEY:			0001447247
+		ORGANIZATION NAME:           	
+		EIN:				800270189
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0331
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1114 AVENUE OF THE AMERICAS
+		STREET 2:		37TH FLOOR
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10036
+		BUSINESS PHONE:		212-908-2600
+
+	MAIL ADDRESS:	
+		STREET 1:		1114 AVENUE OF THE AMERICAS
+		STREET 2:		37TH FLOOR
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10036
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Partners Group Private Equity (Master Fund), LLC
+		DATE OF NAME CHANGE:	20081007
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>primary_doc.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-01</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001447247</issuerCik>
+        <issuerName>Partners Group Private Equity Fund, LLC</issuerName>
+        <issuerTradingSymbol>N/A</issuerTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001756041</rptOwnerCik>
+            <rptOwnerName>Partners Group Private Equity II, LLC</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O PARTNERS GROUP (USA) INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>1114 AVENUE OF THE AMERICAS, 37TH FLOOR</rptOwnerStreet2>
+            <rptOwnerCity>NEW YORK</rptOwnerCity>
+            <rptOwnerState>NY</rptOwnerState>
+            <rptOwnerZipCode>10036</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>1</isOther>
+            <otherText>Affiliate of the Adviser</otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Limited Liability Company Shares, Class I</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-01</value>
+                <footnoteId id="F1"/>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness>
+                <value></value>
+            </transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>13619648.613</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>2.2</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <valueOwnedFollowingTransaction>
+                    <value>79409789.16</value>
+                    <footnoteId id="F1"/>
+                </valueOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The Reporting Person has submitted a request to tender Units of the Issuer as of October 1, 2026. The request is subject to acceptance by the Issuer. The amount of Units requested to be tendered, the Unit price and the amount of Units to be beneficially owned after the tender are all estimated herein using the Issuer's August 31, 2026 net asset value (&quot;NAV&quot;), given that a more current NAV is not available at the time of this filing.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Helen Flood (as Director for Reporting Person's Investment Adviser)</signatureName>
+        <signatureDate>2026-10-07</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

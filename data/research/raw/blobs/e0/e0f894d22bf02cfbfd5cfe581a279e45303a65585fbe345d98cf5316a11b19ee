@@ -1,0 +1,180 @@
+<SEC-DOCUMENT>0001213900-26-109918.txt : 20261015
+<SEC-HEADER>0001213900-26-109918.hdr.sgml : 20261015
+<ACCEPTANCE-DATETIME>20261015173228
+ACCESSION NUMBER:		0001213900-26-109918
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261013
+FILED AS OF DATE:		20261015
+DATE AS OF CHANGE:		20261015
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Melton Christopher
+		CENTRAL INDEX KEY:			0001533552
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-41581
+		FILM NUMBER:		261463842
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O SG BLOCKS, INC., 400 MADISON AVENUE
+		STREET 2:		SUITE 16C
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10017
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			RenX Enterprises Corp.
+		CENTRAL INDEX KEY:			0001959023
+		STANDARD INDUSTRIAL CLASSIFICATION:	REFUSE SYSTEMS [4953]
+		ORGANIZATION NAME:           	01 Energy & Transportation
+		EIN:				871375590
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		100 BISCAYNE BLVD.
+		STREET 2:		#1201
+		CITY:			MIAMI
+		STATE:			FL
+		ZIP:			33132
+		BUSINESS PHONE:		(646) 240-4235
+
+	MAIL ADDRESS:	
+		STREET 1:		100 BISCAYNE BLVD.
+		STREET 2:		#1201
+		CITY:			MIAMI
+		STATE:			FL
+		ZIP:			33132
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Safe & Green Development Corp
+		DATE OF NAME CHANGE:	20221219
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-13</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001959023</issuerCik>
+        <issuerName>RenX Enterprises Corp.</issuerName>
+        <issuerTradingSymbol>RENX</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001533552</rptOwnerCik>
+            <rptOwnerName>Melton Christopher</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O RENX ENTERPRISES CORP.</rptOwnerStreet1>
+            <rptOwnerStreet2>100 BISCAYNE BLVD., SUITE 1201</rptOwnerStreet2>
+            <rptOwnerCity>MIAMI</rptOwnerCity>
+            <rptOwnerState>FL</rptOwnerState>
+            <rptOwnerZipCode>33132</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Stock Option</value>
+                <footnoteId id="F1"/>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>1.54</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-13</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>8254</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2036-10-12</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>8254</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>8254</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The options vest pro rata on a monthly basis over six months commencing on November 13, 2026, subject to the Reporting Person's continued service to the Issuer through each vesting date.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Nicolai Brune, Attorney-in-Fact</signatureName>
+        <signatureDate>2026-10-15</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

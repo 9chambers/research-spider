@@ -1,0 +1,154 @@
+<SEC-DOCUMENT>0000946673-26-000201.txt : 20261103
+<SEC-HEADER>0000946673-26-000201.hdr.sgml : 20261103
+<ACCEPTANCE-DATETIME>20261103122137
+ACCESSION NUMBER:		0000946673-26-000201
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261102
+FILED AS OF DATE:		20261103
+DATE AS OF CHANGE:		20261103
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			PORTMANN DENISE
+		CENTRAL INDEX KEY:			0001274471
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-26584
+		FILM NUMBER:		261515629
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			BANNER CORP
+		CENTRAL INDEX KEY:			0000946673
+		STANDARD INDUSTRIAL CLASSIFICATION:	STATE COMMERCIAL BANKS [6022]
+		ORGANIZATION NAME:           	02 Finance
+		EIN:				911691604
+		STATE OF INCORPORATION:			WA
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		10 S FIRST AVENUE
+		CITY:			WALLA WALLA
+		STATE:			WA
+		ZIP:			99362
+		BUSINESS PHONE:		509-527-3636
+
+	MAIL ADDRESS:	
+		STREET 1:		10 S FIRST AVENUE
+		CITY:			WALLA WALLA
+		STATE:			WA
+		ZIP:			99362
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	FIRST WASHINGTON BANCORP INC /WA/
+		DATE OF NAME CHANGE:	19980727
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	FIRST SAVINGS BANK OF WASHINGTON BANCORP INC
+		DATE OF NAME CHANGE:	19950614
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>form4.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-02</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000946673</issuerCik>
+        <issuerName>BANNER CORP</issuerName>
+        <issuerTradingSymbol>BANR</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001274471</rptOwnerCik>
+            <rptOwnerName>PORTMANN DENISE</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>10 S. FIRST AVENUE</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>WALLA WALLA</rptOwnerCity>
+            <rptOwnerState>WA</rptOwnerState>
+            <rptOwnerZipCode>99362</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isOfficer>1</isOfficer>
+            <officerTitle>Executive VP, Banner Bank</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock,  $0.01 par value per share</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-02</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>2895</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>71.52</value>
+                    <footnoteId id="F2"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>26000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents award pursuant to 2018 Omnibus Incentive Plan; shares vest ratably over a three-year period beginning on November 2, 2026 and ending on the third anniversary thereof. Each restricted stock unit represents the right to receive one share of the Issuer's Common Stock upon vesting. These restricted stock units are subject to forfeiture and to limits on transferability until they vest.</footnote>
+        <footnote id="F2">Closing price on November 2, 2026.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Richard C. Arnold, attorney-in-fact for Ms. Portmann</signatureName>
+        <signatureDate>2026-11-03</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

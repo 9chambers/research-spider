@@ -1,0 +1,77 @@
+{
+ "url": "https://www.openassetpricing.com/april-2021-data-release/",
+ "final_url": "https://www.openassetpricing.com/april-2021-data-release/",
+ "status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "kind": "html",
+ "retrieved_at": "2026-10-09T22:25:57+00:00",
+ "request_id": "af3e9824f44cc402",
+ "sha256": "2a9142e449075b13c79d1c6bb959e26930ecdda9db5d17224bd6e43936c8ed75",
+ "size": 33201,
+ "title": "April 2021 Data Release \u2013 Open Source Asset Pricing",
+ "headings": [
+  {
+   "level": "h1",
+   "text": "April 2021 Data Release"
+  },
+  {
+   "level": "h3",
+   "text": "To Download Data"
+  },
+  {
+   "level": "h3",
+   "text": "Authors"
+  },
+  {
+   "level": "h3",
+   "text": "News"
+  }
+ ],
+ "meta": {
+  "viewport": "width=device-width, initial-scale=1",
+  "robots": "max-image-preview:large",
+  "generator": "WordPress 7.1"
+ },
+ "canonical": "https://www.openassetpricing.com/april-2021-data-release/",
+ "links": [
+  "#content",
+  "https://www.openassetpricing.com/",
+  "#",
+  "https://www.openassetpricing.com/data/",
+  "https://www.openassetpricing.com/code/",
+  "https://www.openassetpricing.com/faq/",
+  "https://openassetpricing.com/SignalDoc-Browser.html",
+  "#",
+  "https://github.com/OpenSourceAP/CrossSection/tree/v1.1.0",
+  "https://drive.google.com/file/d/17JWr9dEIod9U6KpET4ebd2OrLwTrfk6j/view?usp=sharing",
+  "https://drive.google.com/drive/folders/1ixRYmfzT5PANn0B2BjiPDO8YfsbyNrb3?usp=sharing",
+  "https://drive.google.com/file/d/10YTTmjqsXMB_gwmUyYiRPfATmh0fv8dr/view?usp=sharing",
+  "https://drive.google.com/drive/folders/1dLxJerlU1mMpgFL6ODhTQisuNBuaj-_v?usp=sharing",
+  "https://drive.google.com/file/d/1-1RUq2wUADu_ncvQJCYY3wxDhqhHxBow/view?usp=sharing",
+  "https://github.com/OpenSourceAP/CrossSectionDemos/blob/main/dl_signals_add_crsp.R",
+  "https://drive.google.com/drive/folders/1I6nMmo8k_zGCcp9tUvmMedKTAkb9734R?usp=sharing",
+  "https://drive.google.com/file/d/1nvRKLqa2G4TspOMhlfXq34CBFXZ2NUlr/view?usp=sharing",
+  "https://www.openassetpricing.com/data/",
+  "https://github.com/mk0417/open-asset-pricing-download",
+  "https://researchportal.bath.ac.uk/en/persons/peng-li",
+  "https://github.com/tomz23/OpenSourceAP.DownloadR",
+  "https://sites.google.com/site/chenandrewy/",
+  "http://www.tomzimmermann.net",
+  "https://www.openassetpricing.com/data/",
+  "https://github.com/OpenSourceAP/CrossSection/tree/v1.4.0",
+  "https://superbthemes.com/minimalistblogger/"
+ ],
+ "text": "This data release is associated with the code release v1.1.0 Portfolio returns Monthly portfolio returns Monthly long-short returns of 205 predictors following OPs (wide csv) 205 csvs, each has returns for a portfolio sort using a different predictor following OPs (Gdrive folder) Use this link to get, say, 5 long portfolios based on B/M (BM.csv) or the long- and short portfolios based on dividend seasonality (DivSeason.csv) All 205 predictor portfolio sort csvs in a single file (still following OPs) Daily portfolio returns Daily portfolio returns (Gdrive folder) Stock-level signals 202 predictive firm-level characteristics in wide format, signed so future mean returns increase in characteristics (1.6 GB zipped csv) Omits Price, Size, and STreversal, which can be downloaded from CRSP Code to automate the download available here All Data (Google Drive File Explorer) Data release notes to help to get an overview of what is available Fixes relative to March 2021 version Fixed missing FirmAge signal. Signal was missing in a couple of the data files. Made daily portfolios ready for sharing. There was code before, but it wasn\u2019t ready to share. Many usability issues resolved: removed unnecessary iclink.csv checks, sort data before posting, font download, package downloads, smaller daily crsp downloads for reliability, default view of SignalDocumentation Fixed a few rebalancing frequencies and detailed descriptions in SignalDocumentation.xlsx",
+ "main_text": "This data release is associated with the code release v1.1.0 Portfolio returns Monthly portfolio returns Monthly long-short returns of 205 predictors following OPs (wide csv) 205 csvs, each has returns for a portfolio sort using a different predictor following OPs (Gdrive folder) Use this link to get, say, 5 long portfolios based on B/M (BM.csv) or the long- and short portfolios based on dividend seasonality (DivSeason.csv) All 205 predictor portfolio sort csvs in a single file (still following OPs) Daily portfolio returns Daily portfolio returns (Gdrive folder) Stock-level signals 202 predictive firm-level characteristics in wide format, signed so future mean returns increase in characteristics (1.6 GB zipped csv) Omits Price, Size, and STreversal, which can be downloaded from CRSP Code to automate the download available here All Data (Google Drive File Explorer) Data release notes to help to get an overview of what is available Fixes relative to March 2021 version Fixed missing FirmAge signal. Signal was missing in a couple of the data files. Made daily portfolios ready for sharing. There was code before, but it wasn\u2019t ready to share. Many usability issues resolved: removed unnecessary iclink.csv checks, sort data before posting, font download, package downloads, smaller daily crsp downloads for reliability, default view of SignalDocumentation Fixed a few rebalancing frequencies and detailed descriptions in SignalDocumentation.xlsx",
+ "structured": {
+  "json_ld": [],
+  "open_graph": {},
+  "microdata": []
+ },
+ "tables": [],
+ "simhash": "dc2ed1c022275ef3",
+ "pii": {},
+ "pii_redacted": false,
+ "near_duplicate_of": null,
+ "raw_file": "raw/f4d86ac1bec3f480/20261009T222557Z_2a9142e44907.html"
+}

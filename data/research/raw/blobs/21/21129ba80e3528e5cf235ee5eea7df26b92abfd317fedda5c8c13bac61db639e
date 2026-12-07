@@ -1,0 +1,164 @@
+<SEC-DOCUMENT>0001493152-26-048733.txt : 20261027
+<SEC-HEADER>0001493152-26-048733.hdr.sgml : 20261027
+<ACCEPTANCE-DATETIME>20261027165655
+ACCESSION NUMBER:		0001493152-26-048733
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261024
+FILED AS OF DATE:		20261027
+DATE AS OF CHANGE:		20261027
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Camarda Michael D
+		CENTRAL INDEX KEY:			0002133186
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-41962
+		FILM NUMBER:		261491269
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O SHARPLINK, INC.
+		STREET 2:		200 S. BISCAYNE BOULEVARD
+		CITY:			MIAMI
+		STATE:			FL
+		ZIP:			33131
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Sharplink, Inc.
+		CENTRAL INDEX KEY:			0001981535
+		STANDARD INDUSTRIAL CLASSIFICATION:	FINANCE SERVICES [6199]
+		ORGANIZATION NAME:           	09 Crypto Assets
+		EIN:				000000000
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		200 S. BISCAYNE BOULEVARD
+		CITY:			MIAMI
+		STATE:			FL
+		ZIP:			33131
+		BUSINESS PHONE:		(612) 293-0619
+
+	MAIL ADDRESS:	
+		STREET 1:		200 S. BISCAYNE BOULEVARD
+		CITY:			MIAMI
+		STATE:			FL
+		ZIP:			33131
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	SharpLink Gaming, Inc.
+		DATE OF NAME CHANGE:	20230614
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-24</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001981535</issuerCik>
+        <issuerName>Sharplink, Inc.</issuerName>
+        <issuerTradingSymbol>SBET</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002133186</rptOwnerCik>
+            <rptOwnerName>Camarda Michael D</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O SHARPLINK, INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>200 S. BISCAYNE BOULEVARD, FLOOR 20</rptOwnerStreet2>
+            <rptOwnerCity>MIAMI</rptOwnerCity>
+            <rptOwnerState>FL</rptOwnerState>
+            <rptOwnerZipCode>33131</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>Chief Development Officer</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-24</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>F</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>6231</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>7.63</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>593993</value>
+                    <footnoteId id="F2"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents shares of the Registrant's common stock withheld to satisfy tax withholding obligations upon the vesting and settlement of restricted stock units (&quot;RSUs&quot;).</footnote>
+        <footnote id="F2">Includes: (i) 424,726 unvested RSUs, and (ii) 169,267 shares of the Registrant's common stock.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Michael D. Camarda</signatureName>
+        <signatureDate>2026-10-27</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

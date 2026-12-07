@@ -1,0 +1,158 @@
+<SEC-DOCUMENT>0001193125-26-463967.txt : 20261116
+<SEC-HEADER>0001193125-26-463967.hdr.sgml : 20261116
+<ACCEPTANCE-DATETIME>20261116174853
+ACCESSION NUMBER:		0001193125-26-463967
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261112
+FILED AS OF DATE:		20261116
+DATE AS OF CHANGE:		20261116
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Simonelli Lorenzo
+		CENTRAL INDEX KEY:			0001709160
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-36085
+		FILM NUMBER:		261563190
+
+	MAIL ADDRESS:	
+		STREET 1:		17021 ALDINE WESTFIELD ROAD
+		CITY:			HOUSTON
+		STATE:			TX
+		ZIP:			77073
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			CNH Industrial N.V.
+		CENTRAL INDEX KEY:			0001567094
+		STANDARD INDUSTRIAL CLASSIFICATION:	CONSTRUCTION MACHINERY & EQUIP [3531]
+		ORGANIZATION NAME:           	06 Technology
+		EIN:				000000000
+		STATE OF INCORPORATION:			P7
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		CRANES FARM ROAD
+		CITY:			BASILDON, ESSEX
+		PROVINCE COUNTRY:   	X0
+		ZIP:			SS14 3AD
+		BUSINESS PHONE:		011 44 1268 533000
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		CRANES FARM ROAD
+		CITY:			BASILDON, ESSEX
+		PROVINCE COUNTRY:   	X0
+		ZIP:			SS14 3AD
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	FI CBM Holdings N.V.
+		DATE OF NAME CHANGE:	20130115
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-12</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001567094</issuerCik>
+        <issuerName>CNH Industrial N.V.</issuerName>
+        <issuerTradingSymbol>CNH</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001709160</rptOwnerCik>
+            <rptOwnerName>Simonelli Lorenzo</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>CRANES FARM ROAD, BASILDON</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>ESSEX</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory></rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>X0</rptOwnerCountry>
+            <rptOwnerZipCode>SS14  3AD</rptOwnerZipCode>
+            <rptOwnerStateDescription>UNITED KINGDOM</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Shares</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-12</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>45600</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>12.4251</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>45600</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The purchase price represents the weighted-average price of common shares acquired in multiple transactions at prices ranging from $12.31 to $12.60, inclusive. The reporting person undertakes to provide to CNH Industrial N.V., any security holder of CNH Industrial N.V., or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of common shares purchased at each separate price within this range.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>Eric Mathison, attorney-in-fact</signatureName>
+        <signatureDate>2026-11-16</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

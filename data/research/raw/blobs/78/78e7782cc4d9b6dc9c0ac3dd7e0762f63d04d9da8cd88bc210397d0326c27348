@@ -1,0 +1,188 @@
+<SEC-DOCUMENT>0001213900-26-116948.txt : 20261106
+<SEC-HEADER>0001213900-26-116948.hdr.sgml : 20261106
+<ACCEPTANCE-DATETIME>20261106164509
+ACCESSION NUMBER:		0001213900-26-116948
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261104
+FILED AS OF DATE:		20261106
+DATE AS OF CHANGE:		20261106
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Schaefer Scott Stephen
+		CENTRAL INDEX KEY:			0002162531
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-32381
+		FILM NUMBER:		261532676
+
+	MAIL ADDRESS:	
+		STREET 1:		800 WEST OLYMPIC BOULEVARD
+		STREET 2:		SUITE 406
+		CITY:			LOS ANGELES
+		STATE:			CA
+		ZIP:			90015
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			HERBALIFE LTD.
+		CENTRAL INDEX KEY:			0001180262
+		STANDARD INDUSTRIAL CLASSIFICATION:	WHOLESALE-DRUGS PROPRIETARIES & DRUGGISTS' SUNDRIES [5122]
+		ORGANIZATION NAME:           	07 Trade & Services
+		EIN:				000000000
+		STATE OF INCORPORATION:			E9
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		P.O. BOX 309GT
+		STREET 2:		UGLAND HOUSE, SOUTH CHURCH STREET
+		CITY:			GEORGE TOWN
+		STATE:			E9
+		ZIP:			00000
+		BUSINESS PHONE:		310 410 9600
+
+	MAIL ADDRESS:	
+		STREET 1:		P.O. BOX 309GT
+		STREET 2:		UGLAND HOUSE, SOUTH CHURCH STREET
+		CITY:			GEORGE TOWN
+		STATE:			E9
+		ZIP:			00000
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	HERBALIFE NUTRITION LTD.
+		DATE OF NAME CHANGE:	20180424
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	HERBALIFE LTD.
+		DATE OF NAME CHANGE:	20041214
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	WH HOLDINGS CAYMAN ISLANDS LTD
+		DATE OF NAME CHANGE:	20020814
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-04</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001180262</issuerCik>
+        <issuerName>HERBALIFE LTD.</issuerName>
+        <issuerTradingSymbol>HLF</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002162531</rptOwnerCik>
+            <rptOwnerName>Schaefer Scott Stephen</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>800 WEST OLYMPIC BOULEVARD</rptOwnerStreet1>
+            <rptOwnerStreet2>SUITE 406</rptOwnerStreet2>
+            <rptOwnerCity>LOS ANGELES</rptOwnerCity>
+            <rptOwnerState>CA</rptOwnerState>
+            <rptOwnerZipCode>90015</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>Chief Financial Officer</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Stock Appreciation Rights</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>15.31</value>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-04</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>3391</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2036-11-04</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>3391</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>3391</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Consists of stock appreciation rights (&quot;SARs&quot;) granted under the Herbalife Ltd. Amended and Restated 2023 Stock Incentive Plan. These SARs will vest in one-third increments on each of November 4th, 2027, November 4th, 2028, and November 4th, 2029, subject to continued service through such date.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Alaaeddine Sahibi, as Attorney-In-Fact for Scott Schaefer</signatureName>
+        <signatureDate>2026-11-06</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

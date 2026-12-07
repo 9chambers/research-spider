@@ -1,0 +1,192 @@
+<SEC-DOCUMENT>0001493152-26-046032.txt : 20261006
+<SEC-HEADER>0001493152-26-046032.hdr.sgml : 20261006
+<ACCEPTANCE-DATETIME>20261006181934
+ACCESSION NUMBER:		0001493152-26-046032
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261002
+FILED AS OF DATE:		20261006
+DATE AS OF CHANGE:		20261006
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Davis Scott G.
+		CENTRAL INDEX KEY:			0001908860
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-37854
+		FILM NUMBER:		261445087
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O EKSO BIONICS HOLDINGS, INC.
+		STREET 2:		1414 HARBOUR WAY SOUTH, SUITE 1201
+		CITY:			RICHMOND
+		STATE:			CA
+		ZIP:			94804
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			ChronoScale Holdings Corp
+		CENTRAL INDEX KEY:			0001549084
+		STANDARD INDUSTRIAL CLASSIFICATION:	GENERAL INDUSTRIAL MACHINERY & EQUIPMENT, NEC [3569]
+		ORGANIZATION NAME:           	06 Technology
+		EIN:				000000000
+		STATE OF INCORPORATION:			NV
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		3811 TURTLE CREEK BLVD.
+		STREET 2:		SUITE 2100
+		CITY:			DALLAS
+		STATE:			TX
+		ZIP:			75219
+		BUSINESS PHONE:		510-984-1761
+
+	MAIL ADDRESS:	
+		STREET 1:		3811 TURTLE CREEK BLVD.
+		STREET 2:		SUITE 2100
+		CITY:			DALLAS
+		STATE:			TX
+		ZIP:			75219
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	ChronoScale Corp
+		DATE OF NAME CHANGE:	20260506
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	EKSO BIONICS HOLDINGS, INC.
+		DATE OF NAME CHANGE:	20140122
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	PN Med Group Inc
+		DATE OF NAME CHANGE:	20120503
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-02</periodOfReport>
+
+    <notSubjectToSection16>1</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001549084</issuerCik>
+        <issuerName>ChronoScale Holdings Corp</issuerName>
+        <issuerTradingSymbol>CHRN</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001908860</rptOwnerCik>
+            <rptOwnerName>Davis Scott G.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>2440 SAND HILL ROAD,</rptOwnerStreet1>
+            <rptOwnerStreet2>SUITE 400</rptOwnerStreet2>
+            <rptOwnerCity>MENLO PARK</rptOwnerCity>
+            <rptOwnerState>CA</rptOwnerState>
+            <rptOwnerZipCode>94025</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-02</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>51626</value>
+                    <footnoteId id="F1"/>
+                    <footnoteId id="F2"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>239760</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>373</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By 401(k)</value>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The restricted stock units (&quot;RSUs&quot;) were granted on October 2, 2026 in connection with the consummation of the disposition of Ekso Bionics, Inc., a wholly owned subsidiary of ChronoScale Holdings Corporation (the &quot;Issuer&quot;), and vested in full on the grant date. Effective as of October 3, 2026, the Reporting Person resigned as a member of the board of directors of the Issuer. Each RSU represents the right to receive one share of common stock of the Issuer and has no expiration date.</footnote>
+        <footnote id="F2">Settlement of the RSUs has been deferred in accordance with the terms of the award agreement.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Jerome Wong</signatureName>
+        <signatureDate>2026-10-06</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

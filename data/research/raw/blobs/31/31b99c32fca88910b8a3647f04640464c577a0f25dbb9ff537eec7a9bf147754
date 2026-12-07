@@ -1,0 +1,186 @@
+<SEC-DOCUMENT>0001628280-26-075255.txt : 20261120
+<SEC-HEADER>0001628280-26-075255.hdr.sgml : 20261120
+<ACCEPTANCE-DATETIME>20261120160525
+ACCESSION NUMBER:		0001628280-26-075255
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261118
+FILED AS OF DATE:		20261120
+DATE AS OF CHANGE:		20261120
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Freda Robert F
+		CENTRAL INDEX KEY:			0001836007
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-00134
+		FILM NUMBER:		261579257
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O CURTISS-WRIGHT CORPORATION
+		STREET 2:		130 HARBOUR PLACE DRIVE
+		CITY:			DAVIDSON
+		STATE:			NC
+		ZIP:			28036
+
+	FORMER NAME:	
+		FORMER CONFORMED NAME:	Freda Robert J
+		DATE OF NAME CHANGE:	20201210
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			CURTISS WRIGHT CORP
+		CENTRAL INDEX KEY:			0000026324
+		STANDARD INDUSTRIAL CLASSIFICATION:	MISC INDUSTRIAL & COMMERCIAL MACHINERY & EQUIPMENT [3590]
+		ORGANIZATION NAME:           	06 Technology
+		EIN:				130612970
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		130 HARBOUR PLACE DRIVE
+		STREET 2:		SUITE 300
+		CITY:			DAVIDSON
+		STATE:			NC
+		ZIP:			28036
+		BUSINESS PHONE:		7048694600
+
+	MAIL ADDRESS:	
+		STREET 1:		130 HARBOUR PLACE DRIVE
+		STREET 2:		SUITE 300
+		CITY:			DAVIDSON
+		STATE:			NC
+		ZIP:			28036
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>wk-form4_1795208722.xml
+<DESCRIPTION>FORM 4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-18</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0000026324</issuerCik>
+        <issuerName>CURTISS WRIGHT CORP</issuerName>
+        <issuerTradingSymbol>CW</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001836007</rptOwnerCik>
+            <rptOwnerName>Freda Robert F</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O CURTISS-WRIGHT CORPORATION</rptOwnerStreet1>
+            <rptOwnerStreet2>130 HARBOUR PLACE DRIVE</rptOwnerStreet2>
+            <rptOwnerCity>DAVIDSON</rptOwnerCity>
+            <rptOwnerState>NC</rptOwnerState>
+            <rptOwnerZipCode>28036</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>Senior VP &amp; Treasurer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable></nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Restricted Stock Unit</value>
+                <footnoteId id="F1"/>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>0</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-18</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>1095</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <value>2029-11-18</value>
+            </exerciseDate>
+            <expirationDate>
+                <value>2029-11-18</value>
+                <footnoteId id="F2"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>1095</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>5364</value>
+                    <footnoteId id="F3"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Each restricted stock unit represents a contingent right to receive one share of Issuer common stock at settlement.</footnote>
+        <footnote id="F2">These restricted stock units will cliff vest three years from the grant date.</footnote>
+        <footnote id="F3">Share total includes dividend credits earned on prior outstanding grants.</footnote>
+    </footnotes>
+
+    <remarks></remarks>
+
+    <ownerSignature>
+        <signatureName>George P. McDonald by Power of Attorney from Robert F. Freda</signatureName>
+        <signatureDate>2026-11-20</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

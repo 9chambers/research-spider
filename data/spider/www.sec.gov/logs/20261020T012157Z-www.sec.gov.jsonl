@@ -1,0 +1,5 @@
+{"t": "2026-10-20T01:21:57+00:00", "kind": "START", "url": "https://www.sec.gov/", "detail": "crawl 20261020T012157Z-www.sec.gov depth=3 max_pages=100000 workers=4", "level": "info", "crawl": "20261020T012157Z-www.sec.gov", "host": "www.sec.gov"}
+{"t": "2026-10-20T01:21:57+00:00", "kind": "ROBOTS", "url": "https://www.sec.gov/robots.txt", "detail": "ok", "level": "info", "crawl": "20261020T012157Z-www.sec.gov", "host": "www.sec.gov"}
+{"t": "2026-10-20T01:21:58+00:00", "kind": "SAVED", "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/index.json", "detail": "200 7KB sha256:eb8b7b40b5f8 +0 queued, 0 records", "level": "info", "crawl": "20261020T012157Z-www.sec.gov", "host": "www.sec.gov"}
+{"t": "2026-10-20T01:21:58+00:00", "kind": "END", "url": "https://www.sec.gov/", "detail": "completed", "level": "info", "crawl": "20261020T012157Z-www.sec.gov", "host": "www.sec.gov"}
+{"t": "2026-10-20T01:21:58+00:00", "kind": "DATASET", "url": "sec-act-forward-20261019-20261019-16894899c74e", "detail": "INCOMPLETE 0 events, 0 quarantined", "level": "info", "crawl": "20261020T012157Z-www.sec.gov"}

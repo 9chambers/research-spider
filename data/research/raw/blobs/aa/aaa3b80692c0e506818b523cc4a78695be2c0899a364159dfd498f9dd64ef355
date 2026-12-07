@@ -1,0 +1,169 @@
+<SEC-DOCUMENT>0000719955-26-000235.txt : 20261104
+<SEC-HEADER>0000719955-26-000235.hdr.sgml : 20261104
+<ACCEPTANCE-DATETIME>20261104175006
+ACCESSION NUMBER:		0000719955-26-000235
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261102
+FILED AS OF DATE:		20261104
+DATE AS OF CHANGE:		20261104
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Bracey Esi Eggleston
+		CENTRAL INDEX KEY:			0001820291
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-14077
+		FILM NUMBER:		261523968
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O WILLIAMS-SONOMA, INC.
+		STREET 2:		3250 VAN NESS AVE
+		CITY:			SAN FRANCISCO
+		STATE:			CA
+		ZIP:			94109
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			WILLIAMS SONOMA INC
+		CENTRAL INDEX KEY:			0000719955
+		STANDARD INDUSTRIAL CLASSIFICATION:	RETAIL-HOME FURNITURE, FURNISHINGS & EQUIPMENT STORES [5700]
+		ORGANIZATION NAME:           	07 Trade & Services
+		EIN:				942203880
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0131
+
+	BUSINESS ADDRESS:	
+		STREET 1:		3250 VAN NESS AVENUE
+		CITY:			SAN FRANCISCO
+		STATE:			CA
+		ZIP:			94109
+		BUSINESS PHONE:		415-421-7900
+
+	MAIL ADDRESS:	
+		STREET 1:		3250 VAN NESS AVENUE
+		CITY:			SAN FRANCISCO
+		STATE:			CA
+		ZIP:			94109
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>form4.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-02</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000719955</issuerCik>
+        <issuerName>WILLIAMS SONOMA INC</issuerName>
+        <issuerTradingSymbol>WSM</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001820291</rptOwnerCik>
+            <rptOwnerName>Bracey Esi Eggleston</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>3250 VAN NESS AVE.</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>SAN FRANCISCO</rptOwnerCity>
+            <rptOwnerState>CA</rptOwnerState>
+            <rptOwnerZipCode>94109</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Deferred Stock Units</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-02</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>107</value>
+                    <footnoteId id="F2"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F3"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F3"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>107</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>107</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Each deferred stock unit represents a contingent right to receive one share of WSM common stock.</footnote>
+        <footnote id="F2">The reporting person elected to receive these deferred stock units, which were granted under the Issuer's 2001 Long-Term Incentive Plan, pursuant to the Issuer's Director Compensation Policy (the &quot;Policy&quot;), in lieu of the cash portion of the annual retainers under the Policy.</footnote>
+        <footnote id="F3">The deferred stock units are fully vested and will be delivered to the reporting person in June 2037, the end of the deferral period, subject to earlier delivery upon the occurrence of certain events.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ David R. King, Attorney-in-Fact for Esi Eggleston Bracey</signatureName>
+        <signatureDate>2026-11-04</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

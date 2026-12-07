@@ -1,0 +1,168 @@
+<SEC-DOCUMENT>0001225208-26-008818.txt : 20261112
+<SEC-HEADER>0001225208-26-008818.hdr.sgml : 20261112
+<ACCEPTANCE-DATETIME>20261112060055
+ACCESSION NUMBER:		0001225208-26-008818
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261106
+FILED AS OF DATE:		20261112
+DATE AS OF CHANGE:		20261112
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Joachimczyk Paul
+		CENTRAL INDEX KEY:			0001689220
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-11261
+		FILM NUMBER:		261542402
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O TOPBUILD CORP.
+		STREET 2:		260 JIMMY ANN DRIVE
+		CITY:			DAYTONA BEACH
+		STATE:			FL
+		ZIP:			32114
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			SONOCO PRODUCTS CO
+		CENTRAL INDEX KEY:			0000091767
+		STANDARD INDUSTRIAL CLASSIFICATION:	PAPERBOARD CONTAINERS & BOXES [2650]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				570248420
+		STATE OF INCORPORATION:			SC
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		ONE NORTH SECOND ST
+		STREET 2:		P O BOX 160
+		CITY:			HARTSVILLE
+		STATE:			SC
+		ZIP:			29551-0160
+		BUSINESS PHONE:		8433837000
+
+	MAIL ADDRESS:	
+		STREET 1:		ONE N. SECOND STREET
+		CITY:			HARTSVILLE
+		STATE:			SC
+		ZIP:			29550
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>doc4.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-06</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000091767</issuerCik>
+        <issuerName>SONOCO PRODUCTS CO</issuerName>
+        <issuerTradingSymbol>SON</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001689220</rptOwnerCik>
+            <rptOwnerName>Joachimczyk Paul</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>ONE NORTH SECOND ST</rptOwnerStreet1>
+            <rptOwnerStreet2>P O BOX 160</rptOwnerStreet2>
+            <rptOwnerCity>HARTSVILLE</rptOwnerCity>
+            <rptOwnerState>SC</rptOwnerState>
+            <rptOwnerZipCode>29551-0160</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isOfficer>1</isOfficer>
+            <officerTitle>CFO</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable></nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Restricted Stock Units</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-06</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>32349.0000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>46.3700</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <value>2028-11-06</value>
+            </exerciseDate>
+            <expirationDate>
+                <value>2028-11-30</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>32349.0000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>32349.0000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Each restricted stock unit represents a contingent right to receive one share of Sonoco Products Company common stock.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>By:Elizabeth R Kremer-Power of Attorney for Paul Joachimczyk</signatureName>
+        <signatureDate>2026-11-10</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

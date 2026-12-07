@@ -1,0 +1,177 @@
+<SEC-DOCUMENT>0002162733-26-000004.txt : 20261120
+<SEC-HEADER>0002162733-26-000004.hdr.sgml : 20261120
+<ACCEPTANCE-DATETIME>20261120160622
+ACCESSION NUMBER:		0002162733-26-000004
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261012
+FILED AS OF DATE:		20261120
+DATE AS OF CHANGE:		20261120
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Chisholm Colin
+		CENTRAL INDEX KEY:			0002162733
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-42507
+		FILM NUMBER:		261579295
+
+	MAIL ADDRESS:	
+		STREET 1:		885 PARAGON WAY
+		CITY:			ROCK HILL
+		STATE:			SC
+		ZIP:			29730
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Powerus Corp
+		CENTRAL INDEX KEY:			0002009312
+		STANDARD INDUSTRIAL CLASSIFICATION:	SERVICES-MEMBERSHIP SPORTS & RECREATION CLUBS [7997]
+		ORGANIZATION NAME:           	07 Trade & Services
+		EIN:				990418678
+		STATE OF INCORPORATION:			NV
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		885 PARAGON WAY
+		CITY:			ROCK HILL
+		STATE:			SC
+		ZIP:			29730
+		BUSINESS PHONE:		1-914-843-1982
+
+	MAIL ADDRESS:	
+		STREET 1:		885 PARAGON WAY
+		CITY:			ROCK HILL
+		STATE:			SC
+		ZIP:			29730
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Aureus Greenway Holdings Inc
+		DATE OF NAME CHANGE:	20240123
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>form4-11202026_091117.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-12</periodOfReport>
+
+    <issuer>
+        <issuerCik>0002009312</issuerCik>
+        <issuerName>Powerus Corp</issuerName>
+        <issuerTradingSymbol>PUSA</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002162733</rptOwnerCik>
+            <rptOwnerName>Chisholm Colin</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O POWERUS CORPORATION</rptOwnerStreet1>
+            <rptOwnerStreet2>885 PARAGON WAY</rptOwnerStreet2>
+            <rptOwnerCity>ROCK HILL</rptOwnerCity>
+            <rptOwnerState>SC</rptOwnerState>
+            <rptOwnerZipCode>29730</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>Chief Operating Officer</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable></nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>NQ Stock Option</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>2.30</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-12</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>300000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2036-10-12</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>300000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>300000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value></value>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The options vest and becomes exercisable in eight equal semi-annual installments of 37,500 shares each, beginning on April 12, 2027, and ending on October 12, 2030, subject to the reporting person's continued service through each vesting date.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Charles Lange, attorney-in-fact</signatureName>
+        <signatureDate>2026-11-20</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

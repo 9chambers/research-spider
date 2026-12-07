@@ -1,0 +1,162 @@
+<SEC-DOCUMENT>0001435109-26-000161.txt : 20261027
+<SEC-HEADER>0001435109-26-000161.hdr.sgml : 20261027
+<ACCEPTANCE-DATETIME>20261027092746
+ACCESSION NUMBER:		0001435109-26-000161
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261026
+FILED AS OF DATE:		20261027
+DATE AS OF CHANGE:		20261027
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Staloch Alison
+		CENTRAL INDEX KEY:			0001867181
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	811-23448
+		FILM NUMBER:		261487837
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O FUNDRISE ADVISORS, LLC
+		STREET 2:		11 DUPONT CIRCLE, NW, 9TH FLOOR
+		CITY:			WASHINGTON
+		STATE:			DC
+		ZIP:			20036
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Fundrise Real Estate Interval Fund, LLC
+		CENTRAL INDEX KEY:			0001777677
+		ORGANIZATION NAME:           	
+		EIN:				834327607
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		11 DUPONT CIRCLE NW
+		STREET 2:		9TH FLOOR
+		CITY:			WASHINGTON
+		STATE:			DC
+		ZIP:			20036
+		BUSINESS PHONE:		2025840550
+
+	MAIL ADDRESS:	
+		STREET 1:		11 DUPONT CIRCLE NW
+		STREET 2:		9TH FLOOR
+		CITY:			WASHINGTON
+		STATE:			DC
+		ZIP:			20036
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	INCOME EREIT INTERVAL FUND LLC
+		DATE OF NAME CHANGE:	20190523
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>primary_doc.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-26</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001777677</issuerCik>
+        <issuerName>Fundrise Real Estate Interval Fund, LLC</issuerName>
+        <issuerTradingSymbol>NONE</issuerTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001867181</rptOwnerCik>
+            <rptOwnerName>Staloch Alison</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O FUNDRISE ADVISORS LLC</rptOwnerStreet1>
+            <rptOwnerStreet2>11 DUPONT CIRCLE, NW, 9TH FLOOR</rptOwnerStreet2>
+            <rptOwnerCity>WASHINGTON</rptOwnerCity>
+            <rptOwnerState>DC</rptOwnerState>
+            <rptOwnerZipCode>20036</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>Treasurer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Shares</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-26</value>
+                <footnoteId id="F1"/>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness>
+                <value></value>
+            </transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>41.876</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>11.94</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>4247.2613</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Reflects the settlement date, which is the date the price per share of the purchased shares and the number of shares being purchased was determined.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/Darren Thayer, Attorney-in-Fact for Alison Staloch</signatureName>
+        <signatureDate>2026-10-27</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

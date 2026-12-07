@@ -1,0 +1,177 @@
+<SEC-DOCUMENT>0001193125-26-477049.txt : 20261125
+<SEC-HEADER>0001193125-26-477049.hdr.sgml : 20261125
+<ACCEPTANCE-DATETIME>20261125100949
+ACCESSION NUMBER:		0001193125-26-477049
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261123
+FILED AS OF DATE:		20261125
+DATE AS OF CHANGE:		20261125
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Carlson Christopher
+		CENTRAL INDEX KEY:			0001669069
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-13425
+		FILM NUMBER:		261595893
+
+	MAIL ADDRESS:	
+		STREET 1:		2 WESTBROOK CORPORATE CENTER
+		CITY:			WESTCHESTER
+		STATE:			IL
+		ZIP:			60154
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			RB GLOBAL INC.
+		CENTRAL INDEX KEY:			0001046102
+		STANDARD INDUSTRIAL CLASSIFICATION:	SERVICES-BUSINESS SERVICES, NEC [7389]
+		ORGANIZATION NAME:           	07 Trade & Services
+		EIN:				000000000
+		STATE OF INCORPORATION:			A6
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		9500 GLENLYON PARKWAY
+		CITY:			BURNABY
+		NON US STATE TERRITORY:  	BRITISH COLUMBIA, CANADA
+		PROVINCE COUNTRY:   	A1
+		ZIP:			V5J 0C6
+		BUSINESS PHONE:		(778) 331-5300
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		9500 GLENLYON PARKWAY
+		CITY:			BURNABY
+		NON US STATE TERRITORY:  	BRITISH COLUMBIA, CANADA
+		PROVINCE COUNTRY:   	A1
+		ZIP:			V5J 0C6
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	RITCHIE BROS AUCTIONEERS INC
+		DATE OF NAME CHANGE:	19970912
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-23</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001046102</issuerCik>
+        <issuerName>RB GLOBAL INC.</issuerName>
+        <issuerTradingSymbol>RBA</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001669069</rptOwnerCik>
+            <rptOwnerName>Carlson Christopher</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O RB GLOBAL, INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>2 WESTBROOK CORPORATE CENTER</rptOwnerStreet2>
+            <rptOwnerCity>WESTCHESTER</rptOwnerCity>
+            <rptOwnerState>IL</rptOwnerState>
+            <rptOwnerZipCode>60154</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>Chief Accounting Officer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Restricted Share Units (2026 RSUs)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-23</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>5484</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F2"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Shares</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>5484</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>5484</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Each restricted share unit (&quot;RSU&quot;) represents a contingent right to receive one RBA common share or the economic equivalent thereof.</footnote>
+        <footnote id="F2">The RSUs vest 50% on November 23, 2028 and the remaining 50% on November 23, 2029.  The common shares underlying vested RSUs will be released to the reporting person, net of tax.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Maria Teresa Punsalan, attorney-in-fact for Christopher Carlson</signatureName>
+        <signatureDate>2026-11-25</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

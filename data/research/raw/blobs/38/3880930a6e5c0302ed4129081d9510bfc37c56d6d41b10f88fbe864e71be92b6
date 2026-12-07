@@ -1,0 +1,163 @@
+<SEC-DOCUMENT>0001292814-26-004870.txt : 20261008
+<SEC-HEADER>0001292814-26-004870.hdr.sgml : 20261008
+<ACCEPTANCE-DATETIME>20261008174315
+ACCESSION NUMBER:		0001292814-26-004870
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20260930
+FILED AS OF DATE:		20261008
+DATE AS OF CHANGE:		20261008
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			de Magalhaes Ricardo Olivare
+		CENTRAL INDEX KEY:			0002122845
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-34476
+		FILM NUMBER:		261450658
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		AV PRESIDENTE JUSCELINO KUBITSCHEK, 2041
+		STREET 2:		CJ 281, BLOCO A, COND. WTORRE JK
+		CITY:			SAO PAULO
+		NON US STATE TERRITORY:  	SAO PAULO
+		PROVINCE COUNTRY:   	D5
+		ZIP:			04543-011
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Banco Santander (Brasil) S.A.
+		CENTRAL INDEX KEY:			0001471055
+		STANDARD INDUSTRIAL CLASSIFICATION:	COMMERCIAL BANKS, NEC [6029]
+		ORGANIZATION NAME:           	02 Finance
+		EIN:				000000000
+		STATE OF INCORPORATION:			D5
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		AV. JUSCELINO KUBITSCHEK, 2235
+		STREET 2:		AV. JUSCELINO KUBITSCHEK, 2041
+		CITY:			SAO PAULO, SP
+		STATE:			D5
+		ZIP:			04543-011
+		BUSINESS PHONE:		(55 11) 3174-8589
+
+	MAIL ADDRESS:	
+		STREET 1:		AV. JUSCELINO KUBITSCHEK, 2235
+		STREET 2:		AV. JUSCELINO KUBITSCHEK, 2041
+		CITY:			SAO PAULO, SP
+		STATE:			D5
+		ZIP:			04543-011
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-09-30</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001471055</issuerCik>
+        <issuerName>Banco Santander (Brasil) S.A.</issuerName>
+        <issuerTradingSymbol>BSBR</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002122845</rptOwnerCik>
+            <rptOwnerName>de Magalhaes Ricardo Olivare</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>AV PRESIDENTE JUSCELINO KUBITSCHEK, 2041</rptOwnerStreet1>
+            <rptOwnerStreet2>CJ 281, BLOCO A, COND. WTORRE JK</rptOwnerStreet2>
+            <rptOwnerCity>SAO PAULO</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory>SAO PAULO</rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>D5</rptOwnerCountry>
+            <rptOwnerZipCode>04543-011</rptOwnerZipCode>
+            <rptOwnerStateDescription>BRAZIL</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>Officer w/o Specific Desig</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>UNIT - SANB11</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-09-30</value>
+            </transactionDate>
+            <deemedExecutionDate>
+                <value>2026-09-03</value>
+            </deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>7145</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>36505</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The reported transaction represents the delivery of shares upon vesting and settlement of a long-term incentive award previously granted under the issuer's Long-Term Incentive Plan. No purchase of shares in the open market was involved.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>Ricardo Olivare de Magalhaes</signatureName>
+        <signatureDate>2026-09-08</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

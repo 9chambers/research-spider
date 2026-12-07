@@ -1,0 +1,225 @@
+<SEC-DOCUMENT>0000950103-26-017713.txt : 20261117
+<SEC-HEADER>0000950103-26-017713.hdr.sgml : 20261117
+<ACCEPTANCE-DATETIME>20261117193750
+ACCESSION NUMBER:		0000950103-26-017713
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20260713
+FILED AS OF DATE:		20261117
+DATE AS OF CHANGE:		20261117
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			STEPHENS WILLIAM BRADFORD
+		CENTRAL INDEX KEY:			0001366498
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-43379
+		FILM NUMBER:		261567732
+
+	MAIL ADDRESS:	
+		STREET 1:		ONE SANSOME STREET, SUITE 2900
+		CITY:			SAN FRANCISCO
+		STATE:			CA
+		ZIP:			94104
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Securitize Corp.
+		CENTRAL INDEX KEY:			0002094496
+		STANDARD INDUSTRIAL CLASSIFICATION:	FINANCE SERVICES [6199]
+		ORGANIZATION NAME:           	09 Crypto Assets
+		EIN:				000000000
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		78 SW 7TH STREET, SUITE 500
+		CITY:			MIAMI
+		STATE:			FL
+		ZIP:			33130
+		BUSINESS PHONE:		(646) 918-5012
+
+	MAIL ADDRESS:	
+		STREET 1:		78 SW 7TH STREET, SUITE 500
+		CITY:			MIAMI
+		STATE:			FL
+		ZIP:			33130
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Securitize Holdings, Inc.
+		DATE OF NAME CHANGE:	20251029
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>FORM 4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-07-13</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0002094496</issuerCik>
+        <issuerName>Securitize Corp.</issuerName>
+        <issuerTradingSymbol>SECZ</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001366498</rptOwnerCik>
+            <rptOwnerName>STEPHENS WILLIAM BRADFORD</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>78 SW 7TH STREET, SUITE 500</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>MIAMI</rptOwnerCity>
+            <rptOwnerState>FL</rptOwnerState>
+            <rptOwnerZipCode>33130</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Shares</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-07-13</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>19250</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>19250</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Shares</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>1686408</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>Blockchain Capital III Digital Liquid Venture Fund, L.P</value>
+                    <footnoteId id="F2"/>
+                    <footnoteId id="F3"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Shares</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>7156054</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>Blockchain Capital IV, LP</value>
+                    <footnoteId id="F2"/>
+                    <footnoteId id="F4"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Shares</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>1431187</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>Blockchain Capital Parallel IV, LP</value>
+                    <footnoteId id="F2"/>
+                    <footnoteId id="F5"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Each Restricted Stock Unit (&quot;RSU&quot;) represents a contingent right to receive one common share (&quot;Common Share&quot;) of Securitize Corp. (the &quot;Issuer&quot;). One hundred percent (100%) of the RSUs shall become vested on July 1, 2027, subject to the reporting person's continued service with the Issuer through July 1, 2027.</footnote>
+        <footnote id="F2">The general partner of each of Blockchain Capital III Digital Liquid Venture Fund, LP, Blockchain Capital IV, LP, and Blockchain Capital Parallel IV, LP (collectively, the Blockchain Capital Funds) is BC III DLVF GP, LLC or Blockchain Capital IV GP, LLC, as applicable (the &quot;Blockchain GP Entities&quot;). The managing member of each Blockchain GP Entity is Blockchain Capital, LLC. Blockchain Capital, LLC is jointly managed by Brad Stephens and P. Bartlett Stephens, who share voting and dispositive power with respect to the securities held by the Blockchain Capital Funds. Accordingly, the reporting person may be deemed to have indirect voting and dispositive power over the securities held by the Blockchain Capital Funds. The reporting person disclaims beneficial ownership of such securities except to the extent of his pecuniary interest therein. The address for Blockchain Capital, LLC is 600 Montgomery St, Fl 35, San Francisco, CA, 94111.</footnote>
+        <footnote id="F3">Includes 72,590 restricted Common Shares that may become earned and delivered pursuant to the earnout provided for in that certain business combination agreement, dated as of October 27, 2025, by and between Issuer, Securitize, Inc., Cantor Equity Partners II, Inc. and certain other parties thereto (the &quot;Business Combination Agreement&quot; and such restricted Common Shares, the &quot;Earnout Shares&quot;), which reflects an increase of 451 Earnout Shares as a result of the forfeiture of Issuer equity awards held by individuals other than the reporting person and which were reallocated to the reporting person in accordance with Section 2.16(a) of the Business Combination Agreement (the &quot;Earnout Reallocation Provisions&quot;).</footnote>
+        <footnote id="F4">Includes 308,032 Earnout Shares, which reflects an increase of 1,920 Earnout Shares as a result of the application of the Earnout Reallocation Provisions.</footnote>
+        <footnote id="F5">Includes 61,604 Earnout Shares, which reflects an increase of 383 Earnout Shares as a result of the application of the Earnout Reallocation Provisions.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Jerome Roche, attorney-in-fact for Brad Stephens</signatureName>
+        <signatureDate>2026-11-17</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

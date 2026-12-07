@@ -1,0 +1,276 @@
+<SEC-DOCUMENT>0001213900-26-108161.txt : 20261008
+<SEC-HEADER>0001213900-26-108161.hdr.sgml : 20261008
+<ACCEPTANCE-DATETIME>20261008202753
+ACCESSION NUMBER:		0001213900-26-108161
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261006
+FILED AS OF DATE:		20261008
+DATE AS OF CHANGE:		20261008
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Baltzer Rodney
+		CENTRAL INDEX KEY:			0002080757
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-56406
+		FILM NUMBER:		261450925
+
+	MAIL ADDRESS:	
+		STREET 1:		2001 ADDISON STREET
+		STREET 2:		SUITE 300
+		CITY:			BERKELEY
+		STATE:			CA
+		ZIP:			94704
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Deep Isolation Nuclear, Inc.
+		CENTRAL INDEX KEY:			0001918080
+		STANDARD INDUSTRIAL CLASSIFICATION:	REFUSE SYSTEMS [4953]
+		ORGANIZATION NAME:           	01 Energy & Transportation
+		EIN:				874225965
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		5717 LEGACY DRIVE, SUITE 250
+		STREET 2:		OFFICE 2079
+		CITY:			PIANO
+		STATE:			TX
+		ZIP:			75024
+		BUSINESS PHONE:		561 464 2841
+
+	MAIL ADDRESS:	
+		STREET 1:		1761 GEORGE WASHINGTON WAY
+		STREET 2:		#362
+		CITY:			RICHLAND
+		STATE:			WA
+		ZIP:			99354
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Aspen-1 Acquisition Inc.
+		DATE OF NAME CHANGE:	20220317
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-06</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001918080</issuerCik>
+        <issuerName>Deep Isolation Nuclear, Inc.</issuerName>
+        <issuerTradingSymbol>DBHL</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002080757</rptOwnerCik>
+            <rptOwnerName>Baltzer Rodney</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O DEEP ISOLATION NUCLEAR, INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>5717 LEGACY DRIVE, STE 250, OFFICE 2079</rptOwnerStreet2>
+            <rptOwnerCity>PLANO</rptOwnerCity>
+            <rptOwnerState>TX</rptOwnerState>
+            <rptOwnerZipCode>75024</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>President and CEO</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+                <footnoteId id="F1"/>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-06</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>82054</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>1161764</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Stock Option (right to buy)</value>
+                <footnoteId id="F2"/>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>3.50</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-06</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>93212</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2036-09-29</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>93212</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>93212</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Stock Option (right to buy)</value>
+                <footnoteId id="F2"/>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>3.50</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-06</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>38526</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F3"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2036-09-29</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>38526</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>38526</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents a grant of restricted stock units (&quot;RSUs&quot;) to the Reporting Person pursuant to the Deep Isolation Nuclear, Inc. 2025 Equity Incentive Plan. Each RSU represents a contingent right to receive one share of common stock upon vesting. The RSUs shall vest as follows: 20,514 RSUs on September 29, 2027, 20,513 RSUs on September 29, 2028, 20,514 RSUs on September 29, 2029 and 20,513 RSUs on September 29, 2030, subject to the Reporting Person's continued service through each vesting date.</footnote>
+        <footnote id="F2">Represents a grant of incentive stock option pursuant to the Deep Isolation Nuclear, Inc. 2025 Equity Incentive Plan. The option shall vest as follows: 22,500 option shares on September 29, 2027, with the remaining option shares vesting in monthly installments on the 29th day of each month (or the last day of the month, if earlier) from January through September of each of 2028, 2029 and 2030, in each case subject to the Reporting Person's continued service through each vesting date.</footnote>
+        <footnote id="F3">Represents a grant of non-qualified stock option pursuant to the Deep Isolation Nuclear, Inc. 2025 Equity Incentive Plan. The option shall vest as follows: 10,435 option shares on September 29, 2027, 2,201 option shares on September 29, 2028 and 1,190 option shares on September 29, 2029, with the remaining option shares vesting in monthly installments of 2,744 or 2,745 option shares on each of October 29, November 29 and December 29 of 2027, 2028 and 2029, in each case subject to the Reporting Person's continued service through each vesting date.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Rodney Baltzer</signatureName>
+        <signatureDate>2026-10-08</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

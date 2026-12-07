@@ -1,0 +1,161 @@
+<SEC-DOCUMENT>0001193125-26-451370.txt : 20261106
+<SEC-HEADER>0001193125-26-451370.hdr.sgml : 20261106
+<ACCEPTANCE-DATETIME>20261106130449
+ACCESSION NUMBER:		0001193125-26-451370
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261105
+FILED AS OF DATE:		20261106
+DATE AS OF CHANGE:		20261106
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			HENRY GWEN
+		CENTRAL INDEX KEY:			0001542268
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-55146
+		FILM NUMBER:		261530806
+
+	MAIL ADDRESS:	
+		STREET 1:		2901 BUTTERFIELD ROAD
+		CITY:			OAK BROOK
+		STATE:			IL
+		ZIP:			60523
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Inland Real Estate Income Trust, Inc.
+		CENTRAL INDEX KEY:			0001528985
+		STANDARD INDUSTRIAL CLASSIFICATION:	REAL ESTATE INVESTMENT TRUSTS [6798]
+		ORGANIZATION NAME:           	05 Real Estate & Construction
+		EIN:				453079597
+		STATE OF INCORPORATION:			MD
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		2901 BUTTERFIELD ROAD
+		CITY:			OAK BROOK
+		STATE:			IL
+		ZIP:			60523
+		BUSINESS PHONE:		6302188000
+
+	MAIL ADDRESS:	
+		STREET 1:		2901 BUTTERFIELD ROAD
+		CITY:			OAK BROOK
+		STATE:			IL
+		ZIP:			60523
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Inland Monthly Income Trust, Inc.
+		DATE OF NAME CHANGE:	20120130
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Inland Core Assets Real Estate Trust, Inc.
+		DATE OF NAME CHANGE:	20110830
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-05</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001528985</issuerCik>
+        <issuerName>Inland Real Estate Income Trust, Inc.</issuerName>
+        <issuerTradingSymbol>N/A</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001542268</rptOwnerCik>
+            <rptOwnerName>HENRY GWEN</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>2901 BUTTERFIELD ROAD</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>OAK BROOK</rptOwnerCity>
+            <rptOwnerState>IL</rptOwnerState>
+            <rptOwnerZipCode>60523</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-05</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>2368.265</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>15244.095</value>
+                    <footnoteId id="F2"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Shares of common stock were granted to the reporting person under the Issuer's Employee and Director Restricted Share Plan. These shares were issued on account of the reporting person's service as a non-employee director of the Issuer and without additional consideration. The shares become vested in equal installments of 33-1/3% on November 5, 2027, November 5, 2028, and November 5, 2029, subject to the reporting person's continued service to the Issuer, provided that 100% of any then unvested shares becomes fully vested upon the consummation of a liquidity event or the reporting person's death or disability.</footnote>
+        <footnote id="F2">Includes shares of common stock acquired through the Issuer's Distribution Reinvestment Plan (DRP), including 204.281 shares acquired through the DRP since the reporting person's last Form 4 filing.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>Cathleen M. Hrtanek, Attorney-in-Fact</signatureName>
+        <signatureDate>2026-11-06</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

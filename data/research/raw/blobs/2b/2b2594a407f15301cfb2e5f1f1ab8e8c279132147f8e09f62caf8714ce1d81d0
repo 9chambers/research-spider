@@ -1,0 +1,194 @@
+<SEC-DOCUMENT>0001225208-26-008289.txt : 20261006
+<SEC-HEADER>0001225208-26-008289.hdr.sgml : 20261006
+<ACCEPTANCE-DATETIME>20261006113242
+ACCESSION NUMBER:		0001225208-26-008289
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261005
+FILED AS OF DATE:		20261006
+DATE AS OF CHANGE:		20261006
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Mosconi Patricia Ann
+		CENTRAL INDEX KEY:			0002111349
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-33220
+		FILM NUMBER:		261442846
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O BROADRIDGE FINANCIAL SOLUTIONS, INC.
+		STREET 2:		5 DAKOTA DRIVE
+		CITY:			LAKE SUCCESS
+		STATE:			NY
+		ZIP:			11042
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			BROADRIDGE FINANCIAL SOLUTIONS, INC.
+		CENTRAL INDEX KEY:			0001383312
+		STANDARD INDUSTRIAL CLASSIFICATION:	SERVICES-BUSINESS SERVICES, NEC [7389]
+		ORGANIZATION NAME:           	07 Trade & Services
+		EIN:				331151291
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0630
+
+	BUSINESS ADDRESS:	
+		STREET 1:		605 THIRD AVENUE
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10158
+		BUSINESS PHONE:		212 918-6900
+
+	MAIL ADDRESS:	
+		STREET 1:		605 THIRD AVENUE
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10158
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	BROADRIDGE FINANCIAL SOLUTIONS, LLC
+		DATE OF NAME CHANGE:	20070126
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	BSG LLC
+		DATE OF NAME CHANGE:	20061212
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>doc4.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-05</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001383312</issuerCik>
+        <issuerName>BROADRIDGE FINANCIAL SOLUTIONS, INC.</issuerName>
+        <issuerTradingSymbol>BR</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002111349</rptOwnerCik>
+            <rptOwnerName>Mosconi Patricia Ann</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>605 THIRD AVENUE</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>NEW YORK</rptOwnerCity>
+            <rptOwnerState>NY</rptOwnerState>
+            <rptOwnerZipCode>10158</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-05</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>2.0000</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.0000</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>823.0000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-05</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>1.0000</value>
+                    <footnoteId id="F2"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.0000</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>824.0000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable></derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The reported transaction reflects the award of additional Deferred Stock Units under Broadridge's 2018 Omnibus Award Plan in connection with the payment of Broadridge's regular quarterly dividend on the common stock underlying the Deferred Stock Units previously issued. This amount represents a like number of shares of Broadridge common stock. The Deferred Stock Units vest in full upon grant and will settle in shares of Broadridge common stock upon the director's separation from service with Broadridge.</footnote>
+        <footnote id="F2">The reported transaction reflects the award of additional Deferred Stock Units under Broadridge's 2018 Omnibus Award Plan in connection with the payment of Broadridge's regular quarterly dividend on the common stock underlying the Deferred Stock Units previously issued in lieu of cash compensation under the Director Deferred Compensation Program (the &quot;DCUs &quot;). This amount represents a like number of shares of Broadridge common stock. The DCUs vest in full upon grant and will settle in shares of Broadridge common stock commencing with the director's separation from service with Broadridge.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>Maria Allen, Power of Attorney</signatureName>
+        <signatureDate>2026-10-06</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

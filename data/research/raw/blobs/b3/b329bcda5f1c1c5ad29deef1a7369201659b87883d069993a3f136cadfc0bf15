@@ -1,0 +1,169 @@
+<SEC-DOCUMENT>0002122411-26-000002.txt : 20261008
+<SEC-HEADER>0002122411-26-000002.hdr.sgml : 20261008
+<ACCEPTANCE-DATETIME>20261008071226
+ACCESSION NUMBER:		0002122411-26-000002
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261006
+FILED AS OF DATE:		20261008
+DATE AS OF CHANGE:		20261008
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Sharma Mani
+		CENTRAL INDEX KEY:			0002122411
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-11960
+		FILM NUMBER:		261448297
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		1 FRANCIS CRICK AVENUE
+		STREET 2:		CAMBRIDGE BIOMEDICAL CAMPUS
+		CITY:			CAMBRIDGE
+		PROVINCE COUNTRY:   	X0
+		ZIP:			CB2 0AA
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			ASTRAZENECA PLC
+		CENTRAL INDEX KEY:			0000901832
+		STANDARD INDUSTRIAL CLASSIFICATION:	PHARMACEUTICAL PREPARATIONS [2834]
+		ORGANIZATION NAME:           	03 Life Sciences
+		EIN:				000000000
+		STATE OF INCORPORATION:			X0
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		1 FRANCIS CRICK AVENUE
+		STREET 2:		CAMBRIDGE BIOMEDICAL CAMPUS
+		CITY:			CAMBRIDGE
+		PROVINCE COUNTRY:   	X0
+		ZIP:			CB2 0AA
+		BUSINESS PHONE:		011 44 20 7304 5000
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		1 FRANCIS CRICK AVENUE
+		STREET 2:		CAMBRIDGE BIOMEDICAL CAMPUS
+		CITY:			CAMBRIDGE
+		PROVINCE COUNTRY:   	X0
+		ZIP:			CB2 0AA
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	ZENECA GROUP PLC
+		DATE OF NAME CHANGE:	19930422
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>primary_doc.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-06</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0000901832</issuerCik>
+        <issuerName>ASTRAZENECA PLC</issuerName>
+        <issuerTradingSymbol>AZN</issuerTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002122411</rptOwnerCik>
+            <rptOwnerName>Sharma Mani</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>1 FRANCIS CRICK AVENUE</rptOwnerStreet1>
+            <rptOwnerStreet2>CAMBRIDGE BIOMEDICAL CAMPUS</rptOwnerStreet2>
+            <rptOwnerCity>CAMBRIDGE</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory></rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>X0</rptOwnerCountry>
+            <rptOwnerZipCode>CB2 0AA</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>See remarks</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Ordinary Shares</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-06</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness>
+                <value></value>
+            </transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>2</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>159.8</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>19290.6989</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents the acquisition of shares pursuant to the Issuer's Share Incentive Plan at a price of GBP120.75, which has been converted from British pounds sterling to United States dollars at a conversion rate of GBP1.0000 to $1.3234 on October 2, 2026 as published by the Board of Governors of the Federal Reserve System.</footnote>
+    </footnotes>
+
+    <remarks>SVP, Group Controller and Head of Global Finance Services</remarks>
+
+    <ownerSignature>
+        <signatureName>/s/ Mani Sharma</signatureName>
+        <signatureDate>2026-10-08</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

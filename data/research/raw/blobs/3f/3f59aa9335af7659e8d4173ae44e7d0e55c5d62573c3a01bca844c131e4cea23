@@ -1,0 +1,172 @@
+<SEC-DOCUMENT>0001140361-26-040424.txt : 20261021
+<SEC-HEADER>0001140361-26-040424.hdr.sgml : 20261021
+<ACCEPTANCE-DATETIME>20261021184151
+ACCESSION NUMBER:		0001140361-26-040424
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261018
+FILED AS OF DATE:		20261021
+DATE AS OF CHANGE:		20261021
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Dawson John Andrew
+		CENTRAL INDEX KEY:			0002161463
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-37568
+		FILM NUMBER:		261476886
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O PDS BIOTECHNOLOGY CORP
+		STREET 2:		303A COLLEGE ROAD EAST
+		CITY:			PRINCETON
+		STATE:			NJ
+		ZIP:			08540
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			PDS Biotechnology Corp
+		CENTRAL INDEX KEY:			0001472091
+		STANDARD INDUSTRIAL CLASSIFICATION:	PHARMACEUTICAL PREPARATIONS [2834]
+		ORGANIZATION NAME:           	03 Life Sciences
+		EIN:				264231384
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		303A COLLEGE ROAD EAST
+		CITY:			PRINCETON
+		STATE:			NJ
+		ZIP:			08540
+		BUSINESS PHONE:		800-208-3343
+
+	MAIL ADDRESS:	
+		STREET 1:		303A COLLEGE ROAD EAST
+		CITY:			PRINCETON
+		STATE:			NJ
+		ZIP:			08540
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Edge Therapeutics, Inc.
+		DATE OF NAME CHANGE:	20090911
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>form4.xml
+<DESCRIPTION>FORM 4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-18</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001472091</issuerCik>
+        <issuerName>PDS Biotechnology Corp</issuerName>
+        <issuerTradingSymbol>PDSB</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002161463</rptOwnerCik>
+            <rptOwnerName>Dawson John Andrew</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O PDS BIOTECHNOLOGY CORPORATION</rptOwnerStreet1>
+            <rptOwnerStreet2>303A COLLEGE ROAD EAST</rptOwnerStreet2>
+            <rptOwnerCity>PRINCETON</rptOwnerCity>
+            <rptOwnerState>NJ</rptOwnerState>
+            <rptOwnerZipCode>08540</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Stock Option (Right to Buy)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>1.13</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-18</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>22700</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.00</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2036-10-18</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>22700</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>22700</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The Stock Option shall vest in three (3) equal annual installments beginning on the first anniversary of the date of grant, subject to the Reporting Person's continued service to the Issuer through such dates.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ John Andrew Dawson</signatureName>
+        <signatureDate>2026-10-21</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

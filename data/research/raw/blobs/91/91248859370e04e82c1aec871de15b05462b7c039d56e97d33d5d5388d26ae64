@@ -1,0 +1,157 @@
+<SEC-DOCUMENT>0001193125-26-478464.txt : 20261125
+<SEC-HEADER>0001193125-26-478464.hdr.sgml : 20261125
+<ACCEPTANCE-DATETIME>20261125160448
+ACCESSION NUMBER:		0001193125-26-478464
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261124
+FILED AS OF DATE:		20261125
+DATE AS OF CHANGE:		20261125
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			HALE BRETT
+		CENTRAL INDEX KEY:			0001965293
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-39949
+		FILM NUMBER:		261600322
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O HYPERFINE, INC.
+		STREET 2:		351 NEW WHITFIELD STREET
+		CITY:			GUILFORD
+		STATE:			CT
+		ZIP:			06437
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Hyperfine, Inc.
+		CENTRAL INDEX KEY:			0001833769
+		STANDARD INDUSTRIAL CLASSIFICATION:	ELECTROMEDICAL & ELECTROTHERAPEUTIC APPARATUS [3845]
+		ORGANIZATION NAME:           	08 Industrial Applications and Services
+		EIN:				000000000
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		351 NEW WHITFIELD STREET
+		CITY:			GUILFORD
+		STATE:			CT
+		ZIP:			06437
+		BUSINESS PHONE:		866-796-6767
+
+	MAIL ADDRESS:	
+		STREET 1:		351 NEW WHITFIELD STREET
+		CITY:			GUILFORD
+		STATE:			CT
+		ZIP:			06437
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	HealthCor Catalio Acquisition Corp.
+		DATE OF NAME CHANGE:	20201124
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-24</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001833769</issuerCik>
+        <issuerName>Hyperfine, Inc.</issuerName>
+        <issuerTradingSymbol>HYPR</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001965293</rptOwnerCik>
+            <rptOwnerName>HALE BRETT</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O HYPERFINE, INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>351 NEW WHITFIELD STREET</rptOwnerStreet2>
+            <rptOwnerCity>GUILFORD</rptOwnerCity>
+            <rptOwnerState>CT</rptOwnerState>
+            <rptOwnerZipCode>06437</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>CFO and CAO</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Class A Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-24</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>7000</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.5799</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>585420</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The sales reported in this Form 4 were effected to cover tax withholding obligations in connection with the vesting of restricted stock units (&quot;RSUs&quot;) that were granted on March 31, 2025 pursuant to a &quot;sell to cover&quot; provision included in the RSU agreement.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Brett Hale</signatureName>
+        <signatureDate>2026-11-25</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

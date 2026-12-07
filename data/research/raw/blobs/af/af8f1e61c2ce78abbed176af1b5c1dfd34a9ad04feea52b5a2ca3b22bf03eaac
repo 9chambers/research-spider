@@ -1,0 +1,193 @@
+<SEC-DOCUMENT>0001213900-26-111341.txt : 20261021
+<SEC-HEADER>0001213900-26-111341.hdr.sgml : 20261021
+<ACCEPTANCE-DATETIME>20261021160506
+ACCESSION NUMBER:		0001213900-26-111341
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20260611
+FILED AS OF DATE:		20261021
+DATE AS OF CHANGE:		20261021
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Fitzsimons Catherine Michele
+		CENTRAL INDEX KEY:			0002123065
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-43203
+		FILM NUMBER:		261475705
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		C/O HORIZON QUANTUM
+		STREET 2:		24 FITZWILLIAM PLACE
+		CITY:			DUBLIN
+		PROVINCE COUNTRY:   	L2
+		ZIP:			D02 T296
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Horizon Quantum Holdings Ltd.
+		CENTRAL INDEX KEY:			0002088256
+		STANDARD INDUSTRIAL CLASSIFICATION:	SERVICES-COMPUTER PROGRAMMING SERVICES [7371]
+		ORGANIZATION NAME:           	06 Technology
+		EIN:				000000000
+		STATE OF INCORPORATION:			U0
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		ALICE@MEDIAOPOLIS
+		STREET 2:		29 MEDIA CIRCLE #05-22
+		CITY:			SINGAPORE
+		PROVINCE COUNTRY:   	U0
+		ZIP:			138565
+		BUSINESS PHONE:		6581015024
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		ALICE@MEDIAOPOLIS
+		STREET 2:		29 MEDIA CIRCLE #05-22
+		CITY:			SINGAPORE
+		PROVINCE COUNTRY:   	U0
+		ZIP:			138565
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Horizon Quantum Holdings Pte. Ltd.
+		DATE OF NAME CHANGE:	20251230
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Rose Holdco Pte. Ltd.
+		DATE OF NAME CHANGE:	20250924
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-06-11</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0002088256</issuerCik>
+        <issuerName>Horizon Quantum Holdings Ltd.</issuerName>
+        <issuerTradingSymbol>HQ</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002123065</rptOwnerCik>
+            <rptOwnerName>Fitzsimons Catherine Michele</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O HORIZON QUANTUM HOLDINGS LTD.</rptOwnerStreet1>
+            <rptOwnerStreet2>29 MEDIA, CIR. #05-22</rptOwnerStreet2>
+            <rptOwnerCity>SINGAPORE</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory></rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>U0</rptOwnerCountry>
+            <rptOwnerZipCode>138565</rptOwnerZipCode>
+            <rptOwnerStateDescription>SINGAPORE</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>CLO and CCO</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Stock Option (Right to Buy)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>10.78</value>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-06-11</value>
+                <footnoteId id="F2"/>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>601932</value>
+                    <footnoteId id="F2"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>10.78</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2036-06-11</value>
+                <footnoteId id="F2"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Ordinary Shares</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>601932</value>
+                    <footnoteId id="F1"/>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>601932</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Each stock option has an exercise price of $10.78 and is exercisable for one Class A Ordinary Share of Horizon Quantum Holdings Ltd. (the &quot;Company&quot;). Ms. Fitzsimons's stock options, once fully vested, will be exercisable for an aggregate of 601,932 Class A Ordinary Shares of the Company.</footnote>
+        <footnote id="F2">On June 11, 2026 (the &quot;Grant Date&quot;), Ms. Fitzsimons was granted a total of 601,932 unvested stock options. The unvested stock options granted to Ms. Fitzsimons vest in sixteen approximately equal quarterly installments over a four-year period beginning on August 11, 2026, with each vesting installment subject to Ms. Fitzsimons's continued employment with the Company. The unvested stock options expire ten years from the Grant Date, or June 11, 2036. Of the 601,932 unvested stock options granted to Ms. Fitzsimons, 37,620 are fully vested and exercisable as of the date hereof.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Catherine Michele Fitzsimons</signatureName>
+        <signatureDate>2026-10-21</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

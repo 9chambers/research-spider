@@ -1,0 +1,80 @@
+{
+ "url": "https://www.openassetpricing.com/july-2020-data-release/",
+ "final_url": "https://www.openassetpricing.com/july-2020-data-release/",
+ "status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "kind": "html",
+ "retrieved_at": "2026-10-09T22:25:59+00:00",
+ "request_id": "1a04aae7f0be980f",
+ "sha256": "30f1aad0f3313af34ca54a586c3479011747da5a6c329c94b89436a9226af996",
+ "size": 36183,
+ "title": "July 2020 Data Release \u2013 Open Source Asset Pricing",
+ "headings": [
+  {
+   "level": "h1",
+   "text": "July 2020 Data Release"
+  },
+  {
+   "level": "h3",
+   "text": "To Download Data"
+  },
+  {
+   "level": "h3",
+   "text": "Authors"
+  },
+  {
+   "level": "h3",
+   "text": "News"
+  }
+ ],
+ "meta": {
+  "viewport": "width=device-width, initial-scale=1",
+  "robots": "max-image-preview:large",
+  "generator": "WordPress 7.1"
+ },
+ "canonical": "https://www.openassetpricing.com/july-2020-data-release/",
+ "links": [
+  "#content",
+  "https://www.openassetpricing.com/",
+  "#",
+  "https://www.openassetpricing.com/data/",
+  "https://www.openassetpricing.com/code/",
+  "https://www.openassetpricing.com/faq/",
+  "https://openassetpricing.com/SignalDoc-Browser.html",
+  "#",
+  "https://www.google.com/url?q=https%3A%2F%2Fyangliu-finance.github.io%2Fresearch%2F&sa=D&sntz=1&usg=AFQjCNHL4LgRotlSbdm3OmV3PoNmFKAfyg",
+  "https://drive.google.com/file/d/1QX8jpkASZHbQ6efLaiOXDxuVyiCFo59p/view?usp=sharing",
+  "https://drive.google.com/file/d/1SAtPi5fqRqg0gFBqxI6Wb0jqDHXw4XVr/view?usp=sharing",
+  "https://drive.google.com/file/d/1FqbVSYHdpMUxowbl_E1E5ff59e4DLkIE/view?usp=sharing",
+  "https://drive.google.com/file/d/1dsmI6Ui-hybY_YBihcEmkb6RLS9Kym8E/view?usp=sharing",
+  "https://drive.google.com/file/d/1AtQ4mMeEAdMDLFfIk_WHPy7HMkv40A1y/view?usp=sharing",
+  "https://drive.google.com/file/d/1hCMvdvAKPLim86NGH2Q8XW_5jquoM3eG/view?usp=sharing",
+  "https://www.google.com/url?q=https%3A%2F%2Facademic.oup.com%2Frfs%2Farticle%2F30%2F4%2F1382%2F2908895&sa=D&sntz=1&usg=AFQjCNFOmuaRZW06B7bx-WLAYZCSiFYAKA",
+  "https://www.google.com/url?q=https%3A%2F%2Facademic.oup.com%2Frfs%2Farticle%2F33%2F5%2F2134%2F5739455&sa=D&sntz=1&usg=AFQjCNF6Tb9tejf5EoFzFJNqYdVtTXqf4w",
+  "https://drive.google.com/file/d/1iD5kNmeqcIuNseDcFKVdNmvYJljKC15Y/view?usp=sharing",
+  "https://drive.google.com/open?id=1W256-g-RxqOZBjNtkSJuuWXUqHZEYHsM",
+  "https://drive.google.com/file/d/1qvUuushOIr9oAAiJUQWbXFuZ_EHGWKUo/view?usp=sharing",
+  "https://www.openassetpricing.com/data/",
+  "https://github.com/mk0417/open-asset-pricing-download",
+  "https://researchportal.bath.ac.uk/en/persons/peng-li",
+  "https://github.com/tomz23/OpenSourceAP.DownloadR",
+  "https://sites.google.com/site/chenandrewy/",
+  "http://www.tomzimmermann.net",
+  "https://www.openassetpricing.com/data/",
+  "https://github.com/OpenSourceAP/CrossSection/tree/v1.4.0",
+  "https://superbthemes.com/minimalistblogger/"
+ ],
+ "text": "Fixes Previously, quarterly Compustat data was only lagged one month instead of 3. This lag is intended to account for the delayed release of accounting data. We also revised Cash and EarnIncrease to be closer to the original papers as these two predictors were affected by this revision. Incidentally, this seems to be the same bug that Robert Novy-Marx found affected earlier versions of the Hou, Xue, and Zhang (previously L. Chen and Zhang) 4-factor model. This fix makes the t-stats for NumEarnIncrease, EarnIncrease, and EarnSupBig decline by 6.0, 1.6, and 1.5, respectively, but has little effect on our main results. Previously, the method we were using for merging datasets would drop permnos if multiple permnos were assigned to the same ticker. This dropped only 301 permnos out of 27,000 in the full dataset. We now are more careful with our merge to make sure no permnos are dropped. This results in small changes to the t-stats of all predictors. The average change is -0.007, and the standard deviation of the changes is 0.078. We are grateful to Yang Liu (Tsinghua Finance), who carefully examined our data and pointed out the quarterly Compustat error. Data 208 firm-level characteristics (1GB zipped csv) These omit size and price characteristics, which can be downloaded from WRDS. Warning: Matlab has trouble reading very large CSV files (H/T Chris Jones @USC). Returns for 210 long-short portfolios Link is fixed (Jan 27, 2021) thanks to Huichou Huang. Additional \u201cTest Asset\u201d Portfolios Caution: the code behind these portfolios is not in the repo and has not been checked carefully. Returns for N portfolios for each predictor based on the original papers For each predictor, we generate 5 portfolios if our benchmark is quintiles, 10 portfolios if our benchmark is deciles, 2 if binary, etc. Returns for 10 portfolios for each non-binary predictor formed by decile sorts. Portfolio weights based on the original papers (typically equal-weighted), all stock breakpoints Value-weighted returns, all stock breakpoints Value-weighted returns, NYSE breakpoints Caution: some predictors are not well-behaved enough to produce deciles Additional Data for Making the Extended Dataset (Not Recommended) The extended data contains characteristics that were not shown to clearly predict returns in the original papers. Most of these come from Hou, Xue, and Zhang\u2019s (2020) \u201cReplicating Anomalies\u201d paper. This includes, for example, R&D / Sales. Chan, Lakonshok, and Sougiannis (2001) find that \u201cthere is little if any relation between R&D relative to sales and future returns.\u201d This also includes, for example, analyst coverage. Scherbina (2008) shows that change in analyst coverage predicts returns, based on the idea that a decline in coverage may be caused by bad news. Elgers, Lo, and Pfeiffer (2001) use analyst coverage to show their predictor\u2019s power is related to information frictions. Neither paper examines the predictive power of analyst coverage nor argues that analyst coverage should predict returns. For readers interested in characteristics that may or may not predict returns, we recommend randomly generating characteristics following Yan and Zheng (2017) or Chordia, Goyal, and Saretto (2020) But if you must, here are 104 additional firm-level characteristics that may or may not predict returns (0.7 GB) This omits the bid-ask spread from TAQ due to license restrictions. TAQ spreads can be produced using code from Andrews work with Mihail Velikov, which is based on Holden and Jacobsen\u2019s code. Here are 1,050 additional portfolios These are mostly made by altering the rebalancing frequency of other portfolios.",
+ "main_text": "Fixes Previously, quarterly Compustat data was only lagged one month instead of 3. This lag is intended to account for the delayed release of accounting data. We also revised Cash and EarnIncrease to be closer to the original papers as these two predictors were affected by this revision. Incidentally, this seems to be the same bug that Robert Novy-Marx found affected earlier versions of the Hou, Xue, and Zhang (previously L. Chen and Zhang) 4-factor model. This fix makes the t-stats for NumEarnIncrease, EarnIncrease, and EarnSupBig decline by 6.0, 1.6, and 1.5, respectively, but has little effect on our main results. Previously, the method we were using for merging datasets would drop permnos if multiple permnos were assigned to the same ticker. This dropped only 301 permnos out of 27,000 in the full dataset. We now are more careful with our merge to make sure no permnos are dropped. This results in small changes to the t-stats of all predictors. The average change is -0.007, and the standard deviation of the changes is 0.078. We are grateful to Yang Liu (Tsinghua Finance), who carefully examined our data and pointed out the quarterly Compustat error. Data 208 firm-level characteristics (1GB zipped csv) These omit size and price characteristics, which can be downloaded from WRDS. Warning: Matlab has trouble reading very large CSV files (H/T Chris Jones @USC). Returns for 210 long-short portfolios Link is fixed (Jan 27, 2021) thanks to Huichou Huang. Additional \u201cTest Asset\u201d Portfolios Caution: the code behind these portfolios is not in the repo and has not been checked carefully. Returns for N portfolios for each predictor based on the original papers For each predictor, we generate 5 portfolios if our benchmark is quintiles, 10 portfolios if our benchmark is deciles, 2 if binary, etc. Returns for 10 portfolios for each non-binary predictor formed by decile sorts. Portfolio weights based on the original papers (typically equal-weighted), all stock breakpoints Value-weighted returns, all stock breakpoints Value-weighted returns, NYSE breakpoints Caution: some predictors are not well-behaved enough to produce deciles Additional Data for Making the Extended Dataset (Not Recommended) The extended data contains characteristics that were not shown to clearly predict returns in the original papers. Most of these come from Hou, Xue, and Zhang\u2019s (2020) \u201cReplicating Anomalies\u201d paper. This includes, for example, R&D / Sales. Chan, Lakonshok, and Sougiannis (2001) find that \u201cthere is little if any relation between R&D relative to sales and future returns.\u201d This also includes, for example, analyst coverage. Scherbina (2008) shows that change in analyst coverage predicts returns, based on the idea that a decline in coverage may be caused by bad news. Elgers, Lo, and Pfeiffer (2001) use analyst coverage to show their predictor\u2019s power is related to information frictions. Neither paper examines the predictive power of analyst coverage nor argues that analyst coverage should predict returns. For readers interested in characteristics that may or may not predict returns, we recommend randomly generating characteristics following Yan and Zheng (2017) or Chordia, Goyal, and Saretto (2020) But if you must, here are 104 additional firm-level characteristics that may or may not predict returns (0.7 GB) This omits the bid-ask spread from TAQ due to license restrictions. TAQ spreads can be produced using code from Andrews work with Mihail Velikov, which is based on Holden and Jacobsen\u2019s code. Here are 1,050 additional portfolios These are mostly made by altering the rebalancing frequency of other portfolios.",
+ "structured": {
+  "json_ld": [],
+  "open_graph": {},
+  "microdata": []
+ },
+ "tables": [],
+ "simhash": "66cbc3c11ed600da",
+ "pii": {},
+ "pii_redacted": false,
+ "near_duplicate_of": null,
+ "raw_file": "raw/23d7f9956aaf766c/20261009T222559Z_30f1aad0f331.html"
+}

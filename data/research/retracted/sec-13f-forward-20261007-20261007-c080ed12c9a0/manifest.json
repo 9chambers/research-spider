@@ -1,0 +1,78 @@
+{
+ "code": {
+  "commit": "f9e07eb79507c7bbf33af06596db7d55332d2483",
+  "dirty": true,
+  "spider_version": "3.0"
+ },
+ "created_at": "2026-10-07T18:02:24+00:00",
+ "dataset_id": "sec-13f-forward-20261007-20261007-c080ed12c9a0",
+ "documents": 1,
+ "duplicates_identical": 0,
+ "environment": "FORWARD",
+ "event_types": [
+  "13F"
+ ],
+ "family": "13F",
+ "files": {
+  "events.jsonl": {
+   "bytes": 0,
+   "records": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "quarantine.jsonl": {
+   "bytes": 0,
+   "records": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ },
+ "firewall": {
+  "calendar": [
+   "2026-10-06",
+   null
+  ],
+  "environment": "FORWARD",
+  "sealed": {
+   "HOLDOUT": [
+    "2021-01-01",
+    "2025-12-31"
+   ]
+  },
+  "sources": [
+   "INS docs/research_families/INS/preregistration_draft.md D29 (frozen): discovery 2006-2015, validation 2016-2020, holdout 2021-2025",
+   "ACT-13D docs/research_families/ACT-13D/preregistration_draft.md AD32 (frozen): same periods",
+   "FOMC-A proposal: nothing after 2020-12-31 while the INS holdout is sealed (cross-sectional equity firewall)",
+   "INS-FWD docs/research_families/INS-FWD/preregistration.md (frozen 2026-10-06): forward collection from 2026-10-06",
+   "13F has no lab family yet; the shared equity calendar applies because the INS holdout seal covers it"
+  ]
+ },
+ "index_dates": [],
+ "job_id": "20261007T180224Z-www.sec.gov",
+ "manifest_version": 1,
+ "missing": [],
+ "parsed": {
+  "path": "jobs/20261007T180224Z-www.sec.gov/parsed.jsonl",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "parser_version": "sec-parser/2",
+ "quarantine_count": 0,
+ "quarantine_reasons": {},
+ "raw_hashes": [
+  "b2627c1a365d386d6141701b5ce1e2d6f8f1b011012c1caa342b0c5a3229580b"
+ ],
+ "record_count": 0,
+ "retrieval_window": {
+  "first": "2026-10-07T18:02:24+00:00",
+  "last": "2026-10-07T18:02:24+00:00"
+ },
+ "schema_version": "sec-event/2",
+ "source": "sec",
+ "status": "COMPLETE",
+ "time_basis": "see each event's time_basis; null timestamps are unknown, never estimated",
+ "torn_parsed_lines": 0,
+ "window": {
+  "basis": "EDGAR filing date (daily form index date), inclusive",
+  "end": "2026-10-07",
+  "start": "2026-10-07"
+ },
+ "withheld_documents": 0
+}

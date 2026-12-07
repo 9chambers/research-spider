@@ -1,0 +1,151 @@
+<SEC-DOCUMENT>0001193125-26-467262.txt : 20261118
+<SEC-HEADER>0001193125-26-467262.hdr.sgml : 20261118
+<ACCEPTANCE-DATETIME>20261118170016
+ACCESSION NUMBER:		0001193125-26-467262
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261117
+FILED AS OF DATE:		20261118
+DATE AS OF CHANGE:		20261118
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Thompson Warren M
+		CENTRAL INDEX KEY:			0001297893
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-37578
+		FILM NUMBER:		261571348
+
+	MAIL ADDRESS:	
+		STREET 1:		4951 LAKE BROOK DRIVE, SUITE 500
+		CITY:			GLEN ALLEN
+		STATE:			VA
+		ZIP:			23060
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Performance Food Group Co
+		CENTRAL INDEX KEY:			0001618673
+		STANDARD INDUSTRIAL CLASSIFICATION:	WHOLESALE-GROCERIES & GENERAL LINE [5141]
+		ORGANIZATION NAME:           	07 Trade & Services
+		EIN:				431983182
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0703
+
+	BUSINESS ADDRESS:	
+		STREET 1:		12500 WEST CREEK PARKWAY
+		CITY:			RICHMOND
+		STATE:			VA
+		ZIP:			23238
+		BUSINESS PHONE:		(804) 484-7700
+
+	MAIL ADDRESS:	
+		STREET 1:		12500 WEST CREEK PARKWAY
+		CITY:			RICHMOND
+		STATE:			VA
+		ZIP:			23238
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-17</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001618673</issuerCik>
+        <issuerName>Performance Food Group Co</issuerName>
+        <issuerTradingSymbol>PFGC</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001297893</rptOwnerCik>
+            <rptOwnerName>Thompson Warren M</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>12500 WEST CREEK PKWY</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>RICHMOND</rptOwnerCity>
+            <rptOwnerState>VA</rptOwnerState>
+            <rptOwnerZipCode>23238</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-17</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>1767</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>18418</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents the grant of restricted stock units that vest in full on the earlier of (i) November 17, 2027 and (ii) the next regularly scheduled annual meeting of stockholders of Performance Food Group Company.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ A. Brent King, as Attorney-in-Fact</signatureName>
+        <signatureDate>2026-11-18</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

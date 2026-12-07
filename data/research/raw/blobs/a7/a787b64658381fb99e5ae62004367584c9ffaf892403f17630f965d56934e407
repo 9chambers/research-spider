@@ -1,0 +1,209 @@
+<SEC-DOCUMENT>0001193125-26-472865.txt : 20261123
+<SEC-HEADER>0001193125-26-472865.hdr.sgml : 20261123
+<ACCEPTANCE-DATETIME>20261123195921
+ACCESSION NUMBER:		0001193125-26-472865
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261119
+FILED AS OF DATE:		20261123
+DATE AS OF CHANGE:		20261123
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Edgar Randall W.
+		CENTRAL INDEX KEY:			0002121178
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-43227
+		FILM NUMBER:		261585968
+
+	MAIL ADDRESS:	
+		STREET 1:		817 E. 4TH STREET
+		CITY:			TULSA
+		STATE:			OK
+		ZIP:			74120
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Suncrete, Inc.
+		CENTRAL INDEX KEY:			0002094433
+		STANDARD INDUSTRIAL CLASSIFICATION:	CONCRETE PRODUCTS, EXCEPT BLOCK & BRICK [3272]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				394989597
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		521 E. 2ND STREET
+		CITY:			TULSA
+		STATE:			OK
+		BUSINESS PHONE:		918-355-5700
+
+	MAIL ADDRESS:	
+		STREET 1:		521 E. 2ND STREET
+		CITY:			TULSA
+		STATE:			OK
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-19</periodOfReport>
+
+    <issuer>
+        <issuerCik>0002094433</issuerCik>
+        <issuerName>Suncrete, Inc.</issuerName>
+        <issuerTradingSymbol>RMIX</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002121178</rptOwnerCik>
+            <rptOwnerName>Edgar Randall W.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>521 E. 2ND STREET, SUITE 1000</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>TULSA</rptOwnerCity>
+            <rptOwnerState>OK</rptOwnerState>
+            <rptOwnerZipCode>74120</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>true</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>Chief Executive Officer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Class A Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-19</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>15732</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>6.36</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>15732</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Class A Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>4808790</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>See Footnote</value>
+                    <footnoteId id="F2"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeHolding>
+            <securityTitle>
+                <value>Series A Preferred Stock</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F3"/>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <footnoteId id="F3"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F3"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <footnoteId id="F2"/>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>10400</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>See Footnote</value>
+                    <footnoteId id="F2"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The price reported is a weighted average price. These shares were purchased in multiple transactions at prices ranging from $6.325 to $6.380, inclusive. The reporting person undertakes to provide to Suncrete, Inc. (the &quot;Issuer&quot;), any security holder of the Issuer, or the staff of the U.S. Securities and Exchange Commission, upon request, full information regarding the number of shares purchased at each separate price within the range set forth in footnote (1) to this Form 4.</footnote>
+        <footnote id="F2">These securities are directly held by Eaglesnest Investments, LLC (&quot;Eaglesnest&quot;). Mr. Edgar controls Eaglesnest and may be deemed to beneficially own securities of the Issuer held by Eaglesnest. Mr. Edgar disclaims beneficial ownership of such securities except to the extent of his pecuniary interest therein. This report shall not be deemed an admission that Mr. Edgar is the beneficial owner of such securities for purposes of Sections 13 and 16 of the Securities Exchange Act of 1934, as amended (the &quot;Exchange Act&quot;), or for any other purpose. The reporting person declares that neither the filing of this statement nor anything herein shall be construed as an admission that such person is, for the purposes of Section 13(d) or 13(g) of the Exchange Act or any other purpose, a member of a group with respect to the Issuer or securities of the Issuer.</footnote>
+        <footnote id="F3">Represents shares of Series A Convertible Perpetual Preferred Stock, par value $0.0001 per share, of the Issuer (&quot;Series A Preferred Stock&quot;), which are convertible, at the option of the holder, into a number of shares of Class A common stock, par value $0.0001 per share, of the Issuer (&quot;Class A common stock&quot;) equal to the conversion rate in effect on the conversion date, at a conversion price equal to the greater of (i) the floor price of $18.00 per share and (ii) the volume-weighted average price of the Class A common stock for the five consecutive trading days immediately preceding the conversion date. The conversion rate is equal to the stated value of such share divided by the conversion price. The Series A Preferred Stock has a stated value and liquidation preference of $1,000 per share and is perpetual and has no stated maturity date.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Randall W. Edgar</signatureName>
+        <signatureDate>2026-11-23</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

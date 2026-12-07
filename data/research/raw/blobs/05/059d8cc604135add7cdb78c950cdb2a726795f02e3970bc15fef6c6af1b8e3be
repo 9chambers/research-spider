@@ -1,0 +1,164 @@
+<SEC-DOCUMENT>0001127602-15-032668.txt : 20151127
+<SEC-HEADER>0001127602-15-032668.hdr.sgml : 20151126
+<ACCEPTANCE-DATETIME>20151127152639
+ACCESSION NUMBER:		0001127602-15-032668
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20151124
+FILED AS OF DATE:		20151127
+DATE AS OF CHANGE:		20151127
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			VECTREN CORP
+		CENTRAL INDEX KEY:			0001096385
+		STANDARD INDUSTRIAL CLASSIFICATION:	GAS & OTHER SERVICES COMBINED [4932]
+		IRS NUMBER:				352086905
+		STATE OF INCORPORATION:			IN
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		ONE VECTREN SQUARE
+		CITY:			EVANSVILLE
+		STATE:			IN
+		ZIP:			47708
+		BUSINESS PHONE:		8124914000
+
+	MAIL ADDRESS:	
+		STREET 1:		ONE VECTREN SQUARE
+		CITY:			EVANSVILLE
+		STATE:			IN
+		ZIP:			47708
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			JONES ROBERT G
+		CENTRAL INDEX KEY:			0001232429
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-15467
+		FILM NUMBER:		151258119
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O KEYCORP
+		STREET 2:		127 PUBLIC SQUARE 2ND FL. LAW DEPT
+		CITY:			CLEVELAND
+		STATE:			OH
+		ZIP:			44114
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>form4.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0306</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2015-11-24</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001096385</issuerCik>
+        <issuerName>VECTREN CORP</issuerName>
+        <issuerTradingSymbol>VVC</issuerTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001232429</rptOwnerCik>
+            <rptOwnerName>JONES ROBERT G</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerStreet1>ONE VECTREN SQUARE</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>EVANSVILLE</rptOwnerCity>
+            <rptOwnerState>IN</rptOwnerState>
+            <rptOwnerZipCode>47708</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Phantom Stock</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>0</value>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2015-11-24</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+                <footnoteId id="F2"/>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>5656.1988</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>42.15</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F3"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F3"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>5656.1988</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>7756.5908</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">(2)(3)</footnote>
+        <footnote id="F2">Exempt acquisition of phantom shares acquired through Vectren Corporation (Vectren) Non-Qualified Deferred Compensation Plan (Plan). These transactions are exempt under Rule 16b-3.</footnote>
+        <footnote id="F3">Phantom stock units held under the non-qualified deferred compensation plan will effectively be exercised at the time amounts represented by those units are paid out under the Plan. Generally, unless provided otherwise by the participant, the payout begins with the end of the board member's service as a member of the board. Pursuant to the non-qualified deferred compensation plan, payouts can occur for up to 15 years. Amounts held in the phantom stock accounts would be amortized over that period unless directed otherwise by the participant. Each share of VVC phantom stock/phantom units is the equivalent of one share of VVC common stock.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/Ronald E. Christian</signatureName>
+        <signatureDate>2015-11-27</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

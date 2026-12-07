@@ -1,0 +1,169 @@
+<SEC-DOCUMENT>0002049674-26-000007.txt : 20261113
+<SEC-HEADER>0002049674-26-000007.hdr.sgml : 20261113
+<ACCEPTANCE-DATETIME>20261113183310
+ACCESSION NUMBER:		0002049674-26-000007
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20260903
+FILED AS OF DATE:		20261113
+DATE AS OF CHANGE:		20261113
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			V-Cube, Inc.
+		CENTRAL INDEX KEY:			0002049674
+		ORGANIZATION NAME:           	
+		STATE OF INCORPORATION:			M0
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-42515
+		FILM NUMBER:		261554556
+
+	BUSINESS ADDRESS:	
+		STREET 1:		NBF PLATINUM TOWER
+		STREET 2:		1-17-3 SHIROKANE, MINATO-KU
+		CITY:			TOKYO
+		STATE:			M0
+		ZIP:			108-0072
+		BUSINESS PHONE:		81-3-5475-7250
+
+	MAIL ADDRESS:	
+		STREET 1:		NBF PLATINUM TOWER
+		STREET 2:		1-17-3 SHIROKANE, MINATO-KU
+		CITY:			TOKYO
+		STATE:			M0
+		ZIP:			108-0072
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			TEN Holdings, Inc.
+		CENTRAL INDEX KEY:			0002030954
+		STANDARD INDUSTRIAL CLASSIFICATION:	SERVICES-BUSINESS SERVICES, NEC [7389]
+		ORGANIZATION NAME:           	07 Trade & Services
+		EIN:				991291725
+		STATE OF INCORPORATION:			NV
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1170 WHEELER WAY
+		CITY:			LANGHORNE
+		STATE:			PA
+		ZIP:			19047
+		BUSINESS PHONE:		1.800.909.9598
+
+	MAIL ADDRESS:	
+		STREET 1:		1170 WHEELER WAY
+		CITY:			LANGHORNE
+		STATE:			PA
+		ZIP:			19047
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>primary_doc.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-09-03</periodOfReport>
+
+    <notSubjectToSection16>1</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0002030954</issuerCik>
+        <issuerName>TEN Holdings, Inc.</issuerName>
+        <issuerTradingSymbol>XHLD</issuerTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002049674</rptOwnerCik>
+            <rptOwnerName>V-Cube, Inc.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>NBF PLATINUM TOWER</rptOwnerStreet1>
+            <rptOwnerStreet2>16-17/F 1-17-3 SHIROKANE, MINATO-KU</rptOwnerStreet2>
+            <rptOwnerCity>TOKYO</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory></rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>M0</rptOwnerCountry>
+            <rptOwnerZipCode>108-0072</rptOwnerZipCode>
+            <rptOwnerStateDescription>JAPAN</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>1</isTenPercentOwner>
+            <isOther>0</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-09-03</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness>
+                <value></value>
+            </transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>322738</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>9.3281</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>1197261</value>
+                    <footnoteId id="F2"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The reported sales were effected through a broker-dealer in multiple open-market transactions on September 3, 2026 at prices ranging from $9.07 to $9.47 per share.  The price reported in Column 4 is the weighted-average price for these transactions.  V-Cube, Inc. undertakes to provide, upon request by the staff of the Securities and Exchange Commission, the Issuer or a security holder of the Issuer, full information regarding the number of shares sold at each separate price.</footnote>
+        <footnote id="F2">V-Cube, Inc. ceased to be the beneficial owner of more than 10% of the Issuer's common stock upon completion of the threshold-crossing execution included in the aggregate sales reported herein.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>V-Cube, Inc., By: /s/ Jun Mizutani, Representative Director and CEO</signatureName>
+        <signatureDate>2026-11-06</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

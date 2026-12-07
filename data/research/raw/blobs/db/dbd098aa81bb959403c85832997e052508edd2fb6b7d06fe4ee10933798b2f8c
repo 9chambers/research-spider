@@ -1,0 +1,156 @@
+<SEC-DOCUMENT>0001493152-26-051085.txt : 20261110
+<SEC-HEADER>0001493152-26-051085.hdr.sgml : 20261110
+<ACCEPTANCE-DATETIME>20261110215620
+ACCESSION NUMBER:		0001493152-26-051085
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261106
+FILED AS OF DATE:		20261110
+DATE AS OF CHANGE:		20261110
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Hoge Brett Widney
+		CENTRAL INDEX KEY:			0001966393
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-41701
+		FILM NUMBER:		261542365
+
+	MAIL ADDRESS:	
+		STREET 1:		121 GRASSLANDS CT
+		CITY:			ADVANCE
+		STATE:			NC
+		ZIP:			27006
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Newton Golf Company, Inc.
+		CENTRAL INDEX KEY:			0001934245
+		STANDARD INDUSTRIAL CLASSIFICATION:	 [3949]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				824938288
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		551 CALLE SAN PABLO
+		CITY:			CAMARILLO
+		STATE:			CA
+		ZIP:			93012
+		BUSINESS PHONE:		833-776-6659
+
+	MAIL ADDRESS:	
+		STREET 1:		551 CALLE SAN PABLO
+		CITY:			CAMARILLO
+		STATE:			CA
+		ZIP:			93012
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Sacks Parente Golf, Inc.
+		DATE OF NAME CHANGE:	20220616
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-06</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001934245</issuerCik>
+        <issuerName>Newton Golf Company, Inc.</issuerName>
+        <issuerTradingSymbol>NWTG</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001966393</rptOwnerCik>
+            <rptOwnerName>Hoge Brett Widney</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>551 CALLE SAN PABLO</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>CAMARILLO,</rptOwnerCity>
+            <rptOwnerState>CA</rptOwnerState>
+            <rptOwnerZipCode>93012</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-06</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>403225</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>1.24</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>759450</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <ownerSignature>
+        <signatureName>/s/ Brett Hoge</signatureName>
+        <signatureDate>2026-11-10</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

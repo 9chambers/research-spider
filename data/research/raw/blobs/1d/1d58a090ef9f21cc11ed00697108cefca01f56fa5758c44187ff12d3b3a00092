@@ -1,0 +1,176 @@
+<SEC-DOCUMENT>0001454944-26-000008.txt : 20261102
+<SEC-HEADER>0001454944-26-000008.hdr.sgml : 20261102
+<ACCEPTANCE-DATETIME>20261102145335
+ACCESSION NUMBER:		0001454944-26-000008
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261101
+FILED AS OF DATE:		20261102
+DATE AS OF CHANGE:		20261102
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Fonseca Lidia
+		CENTRAL INDEX KEY:			0001454944
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-10686
+		FILM NUMBER:		261511759
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O MANPOWERGROUP INC.
+		STREET 2:		100 MANPOWER PLACE
+		CITY:			MILWAUKEE, WI
+		STATE:			WI
+		ZIP:			53212
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			ManpowerGroup Inc.
+		CENTRAL INDEX KEY:			0000871763
+		STANDARD INDUSTRIAL CLASSIFICATION:	SERVICES-HELP SUPPLY SERVICES [7363]
+		ORGANIZATION NAME:           	07 Trade & Services
+		EIN:				391672779
+		STATE OF INCORPORATION:			WI
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		100 MANPOWER PLACE
+		CITY:			MILWAUKEE
+		STATE:			WI
+		ZIP:			53212
+		BUSINESS PHONE:		414 961-1000
+
+	MAIL ADDRESS:	
+		STREET 1:		100 MANPOWER PLACE
+		CITY:			MILWAUKEE
+		STATE:			WI
+		ZIP:			53212
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	MANPOWER INC /WI/
+		DATE OF NAME CHANGE:	19930328
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-01</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000871763</issuerCik>
+        <issuerName>ManpowerGroup Inc.</issuerName>
+        <issuerTradingSymbol>MAN</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001454944</rptOwnerCik>
+            <rptOwnerName>Fonseca Lidia</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O MANPOWERGROUP INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>100 MANPOWER PLACE</rptOwnerStreet2>
+            <rptOwnerCity>MILWAUKEE</rptOwnerCity>
+            <rptOwnerState>WI</rptOwnerState>
+            <rptOwnerZipCode>53212</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Deferred Stock</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-01</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+                <footnoteId id="F2"/>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>650</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>46.30</value>
+                    <footnoteId id="F3"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F1"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>650</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>650</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">650 shares of deferred stock will vest on December 31, 2026, and such deferred stock will be settled in shares of ManpowerGroup Inc. common stock on a 1 for 1 basis on the earlier of November 1, 2029 or within 30 days after the reporting person's termination of service as a director, except as otherwise provided in the Terms and Conditions (as defined below).</footnote>
+        <footnote id="F2">Prorated annual grant of deferred stock under the Equity Incentive Plan of ManpowerGroup Inc. and the Terms and Conditions Regarding Grant of Awards to Non-Employee Directors under the Plan (the &quot;Terms and Conditions&quot;).</footnote>
+        <footnote id="F3">Represents the Closing Price of ManpowerGroup Inc. common stock on the New York Stock Exchange on October 30, 2026.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Dale Johnson (pursuant to Power of Attorney previously filed)</signatureName>
+        <signatureDate>2026-11-02</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

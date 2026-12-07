@@ -1,0 +1,177 @@
+<SEC-DOCUMENT>0001213900-26-120889.txt : 20261116
+<SEC-HEADER>0001213900-26-120889.hdr.sgml : 20261116
+<ACCEPTANCE-DATETIME>20261116174501
+ACCESSION NUMBER:		0001213900-26-120889
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261116
+FILED AS OF DATE:		20261116
+DATE AS OF CHANGE:		20261116
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Shukla Chinmay
+		CENTRAL INDEX KEY:			0002142352
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-43442
+		FILM NUMBER:		261563170
+
+	MAIL ADDRESS:	
+		STREET 1:		1288 NJ-73
+		STREET 2:		SUITE 401
+		CITY:			MT LAUREL TOWNSHIP
+		STATE:			NJ
+		ZIP:			08054
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Leader's Advantage Acquisition Corp.
+		CENTRAL INDEX KEY:			0002109823
+		STANDARD INDUSTRIAL CLASSIFICATION:	BLANK CHECKS [6770]
+		ORGANIZATION NAME:           	05 Real Estate & Construction
+		EIN:				981898982
+		STATE OF INCORPORATION:			E9
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1288 NJ-73
+		STREET 2:		SUITE 401
+		CITY:			MT LAUREL TOWNSHIP
+		STATE:			NJ
+		ZIP:			08054
+		BUSINESS PHONE:		856.533.1866
+
+	MAIL ADDRESS:	
+		STREET 1:		1288 NJ-73
+		STREET 2:		SUITE 401
+		CITY:			MT LAUREL TOWNSHIP
+		STATE:			NJ
+		ZIP:			08054
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-16</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0002109823</issuerCik>
+        <issuerName>Leader's Advantage Acquisition Corp.</issuerName>
+        <issuerTradingSymbol>LEDR</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002142352</rptOwnerCik>
+            <rptOwnerName>Shukla Chinmay</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O LEADER'S ADVANTAGE ACQUISITION CORP.</rptOwnerStreet1>
+            <rptOwnerStreet2>1288 NJ-73, SUITE 401</rptOwnerStreet2>
+            <rptOwnerCity>MT LAUREL TOWNSHIP</rptOwnerCity>
+            <rptOwnerState>NJ</rptOwnerState>
+            <rptOwnerZipCode>08054</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Class B Ordinary Shares</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-16</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>J</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+                <footnoteId id="F2"/>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>15000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.006</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F1"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Ordinary Shares</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>15000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>0</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The Class B ordinary shares are automatically convertible into the shares of the Issuer's Class A ordinary shares at the time of the Issuer's initial business combination on a one-for-one basis, subject to adjustment pursuant to certain anti-dilution rights, and have no expiration date. The Class B ordinary shares are subject to forfeiture under certain circumstances relating to Mr. Shukla's service on the Issuer's Board of Directors.</footnote>
+        <footnote id="F2">As contemplated by the securities purchase agreement between Leader's Advantage Company, LLC (the &quot;Sponsor&quot;) and Mr. Shukla, dated November 10, 2026, Mr. Shukla disposed of 15,000 Class B ordinary shares to the Sponsor.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Chinmay Shukla, by Paul Weiss with Power of Attorney</signatureName>
+        <signatureDate>2026-11-16</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

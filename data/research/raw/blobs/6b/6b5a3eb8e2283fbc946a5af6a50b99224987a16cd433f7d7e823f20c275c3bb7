@@ -1,0 +1,183 @@
+<SEC-DOCUMENT>0001213900-26-122484.txt : 20261120
+<SEC-HEADER>0001213900-26-122484.hdr.sgml : 20261120
+<ACCEPTANCE-DATETIME>20261120100919
+ACCESSION NUMBER:		0001213900-26-122484
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261119
+FILED AS OF DATE:		20261120
+DATE AS OF CHANGE:		20261120
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Kalkofen Donald A.
+		CENTRAL INDEX KEY:			0001771066
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-56589
+		FILM NUMBER:		261577262
+
+	MAIL ADDRESS:	
+		STREET 1:		750 WEST PENDER STREET SUITE 1200
+		CITY:			VANCOUVER
+		STATE:			A1
+		ZIP:			V6C 2T8
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Genvor Inc
+		CENTRAL INDEX KEY:			0001792941
+		STANDARD INDUSTRIAL CLASSIFICATION:	AGRICULTURE PRODUCTION - CROPS [0100]
+		ORGANIZATION NAME:           	08 Industrial Applications and Services
+		EIN:				832054746
+		STATE OF INCORPORATION:			NV
+		FISCAL YEAR END:			0930
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1550 W HORIZON RIDGE PKWY
+		STREET 2:		STE R #3040
+		CITY:			HENDERSON
+		STATE:			NV
+		ZIP:			89012
+		BUSINESS PHONE:		715.903.6473
+
+	MAIL ADDRESS:	
+		STREET 1:		1550 W HORIZON RIDGE PKWY
+		STREET 2:		STE R #3040
+		CITY:			HENDERSON
+		STATE:			NV
+		ZIP:			89012
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Allure Worldwide, Inc.
+		DATE OF NAME CHANGE:	20191031
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-19</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001792941</issuerCik>
+        <issuerName>Genvor Inc</issuerName>
+        <issuerTradingSymbol>GNVR</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001771066</rptOwnerCik>
+            <rptOwnerName>Kalkofen Donald A.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>12708 FLORA MANOR DRIVE</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>LA MARQUE</rptOwnerCity>
+            <rptOwnerState>TX</rptOwnerState>
+            <rptOwnerZipCode>77568</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>Chief Financial Officer</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Nonqualified Stock Option (right to buy)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>0.2664</value>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-19</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>575000</value>
+                    <footnoteId id="F2"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F3"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2036-11-19</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>575000</value>
+                    <footnoteId id="F2"/>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>575000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The exercise price equals the fair market value of a share of common stock on the date of grant, determined under the Issuer's 2026 Omnibus Equity Incentive Plan as the average of the closing bid and asked prices on the OTCQB market for the last preceding date on which there was a sale, which was November 18, 2026.</footnote>
+        <footnote id="F2">Share amounts are stated before any reverse stock split. The number of shares subject to the option and the exercise price are subject to proportionate adjustment under the Plan for any reverse stock split or other change in capitalization.</footnote>
+        <footnote id="F3">The option was granted under the Issuer's 2026 Omnibus Equity Incentive Plan pursuant to the Reporting Person's Amended and Restated Acting Chief Financial Officer Services Agreement dated May 21, 2026. As to 425,000 shares, the option vests in twelve equal monthly installments on each monthly anniversary of May 18, 2026, with installments whose vesting dates preceded the grant date vested on the grant date; as to 150,000 shares, the option vests in full upon an Uplisting Event as defined in that agreement. The option may not be exercised until a registration statement on Form S-8 covering the underlying shares has become effective. The grant was approved by the Issuer's Board of Directors and is exempt under Rule 16b-3(d).</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Donald A. Kalkofen</signatureName>
+        <signatureDate>2026-11-20</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

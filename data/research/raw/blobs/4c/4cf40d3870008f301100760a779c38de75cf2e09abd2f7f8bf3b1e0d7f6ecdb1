@@ -1,0 +1,156 @@
+<SEC-DOCUMENT>0001225208-26-009048.txt : 20261118
+<SEC-HEADER>0001225208-26-009048.hdr.sgml : 20261118
+<ACCEPTANCE-DATETIME>20261118155544
+ACCESSION NUMBER:		0001225208-26-009048
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261117
+FILED AS OF DATE:		20261118
+DATE AS OF CHANGE:		20261118
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Feeley Sean
+		CENTRAL INDEX KEY:			0001533628
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	811-22562
+		FILM NUMBER:		261570321
+
+	MAIL ADDRESS:	
+		STREET 1:		BARINGS LLC
+		STREET 2:		300 SOUTH TRYON STREET, SUITE 2500
+		CITY:			CHARLOTTE
+		STATE:			NC
+		ZIP:			28202
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			BARINGS GLOBAL SHORT DURATION HIGH YIELD FUND
+		CENTRAL INDEX KEY:			0001521404
+		ORGANIZATION NAME:           	
+		EIN:				000000000
+		STATE OF INCORPORATION:			MA
+
+	BUSINESS ADDRESS:	
+		STREET 1:		C/O BARINGS LLC
+		STREET 2:		300 SOUTH TRYON STREET, SUITE 2500
+		CITY:			CHARLOTTE
+		STATE:			NC
+		ZIP:			28202
+		BUSINESS PHONE:		704-805-7200
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O BARINGS LLC
+		STREET 2:		300 SOUTH TRYON STREET, SUITE 2500
+		CITY:			CHARLOTTE
+		STATE:			NC
+		ZIP:			28202
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	BABSON CAPITAL GLOBAL SHORT DURATION HIGH YIELD FUND
+		DATE OF NAME CHANGE:	20120615
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	BABSON CAPITAL GLOBAL FLOATING RATE & INCOME FUND
+		DATE OF NAME CHANGE:	20110520
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>doc4.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-17</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001521404</issuerCik>
+        <issuerName>BARINGS GLOBAL SHORT DURATION HIGH YIELD FUND</issuerName>
+        <issuerTradingSymbol>BGH</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001533628</rptOwnerCik>
+            <rptOwnerName>Feeley Sean</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O BARINGS LLC</rptOwnerStreet1>
+            <rptOwnerStreet2>300 SOUTH TRYON STREET, SUITE 2500</rptOwnerStreet2>
+            <rptOwnerCity>CHARLOTTE</rptOwnerCity>
+            <rptOwnerState>NC</rptOwnerState>
+            <rptOwnerZipCode>28202</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isOfficer>1</isOfficer>
+            <officerTitle>President</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Shares</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-17</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>1000.0000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>12.3700</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>9491.5660</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable></derivativeTable>
+
+    <footnotes></footnotes>
+
+    <ownerSignature>
+        <signatureName>Stacy Standridge, as Attorney-in-fact</signatureName>
+        <signatureDate>2026-11-18</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

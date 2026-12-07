@@ -1,0 +1,105 @@
+{
+ "code": {
+  "commit": "986698714aed6268b1307fd07f673241802cbecc",
+  "dirty": false,
+  "spider_version": "3.0"
+ },
+ "created_at": "2026-11-24T04:01:32+00:00",
+ "dataset_id": "sec-act-forward-20261116-20261116-88912b69fde7",
+ "documents": 25,
+ "duplicates_identical": 0,
+ "environment": "FORWARD",
+ "event_types": [
+  "ACT"
+ ],
+ "family": "ACT",
+ "files": {
+  "events.jsonl": {
+   "bytes": 39122,
+   "records": 23,
+   "sha256": "40b8c6d5f7e7c5396cbd26345dab72a0d351fb4bd7531f98904f4840ce9bafa8"
+  },
+  "quarantine.jsonl": {
+   "bytes": 0,
+   "records": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ },
+ "firewall": {
+  "calendar": [
+   "2026-10-06",
+   null
+  ],
+  "environment": "FORWARD",
+  "sealed": {
+   "HOLDOUT": [
+    "2021-01-01",
+    "2025-12-31"
+   ]
+  },
+  "sources": [
+   "INS docs/research_families/INS/preregistration_draft.md D29 (frozen): discovery 2006-2015, validation 2016-2020, holdout 2021-2025",
+   "ACT-13D docs/research_families/ACT-13D/preregistration_draft.md AD32 (frozen): same periods",
+   "FOMC-A proposal: nothing after 2020-12-31 while the INS holdout is sealed (cross-sectional equity firewall)",
+   "INS-FWD docs/research_families/INS-FWD/preregistration.md (frozen 2026-10-06): forward collection from 2026-10-06",
+   "13F has no lab family yet; the shared equity calendar applies because the INS holdout seal covers it",
+   "F144 (Form 144, RET-144 IDEA): researcher decision R-4 2026-10-09; forward collection only; 2023-2025 (first electronic Form 144s) lies in the sealed HOLDOUT"
+  ]
+ },
+ "index_dates": [
+  "2026-11-16"
+ ],
+ "job_id": "20261124T040114Z-www.sec.gov",
+ "manifest_version": 1,
+ "missing": [],
+ "parsed": {
+  "path": "jobs/20261124T040114Z-www.sec.gov/parsed.jsonl",
+  "sha256": "2d7ab75db711bfd090d67973f72648f29c2a11f4dedc50694d83066c0b41a411"
+ },
+ "parser_version": "sec-parser/2",
+ "quarantine_count": 0,
+ "quarantine_reasons": {},
+ "raw_hashes": [
+  "0334992329364a17d71d1f1c432d506f65ea2c6285333a99b656b59a3382b818",
+  "0e649df9409a671325e1fef60f54a8cb262de77b4eaaab8c9db86593e1d85b62",
+  "177a8dc02530d18ea86b63f701aa8d5085fd7aab1327bc1f947373d5d2b5fba5",
+  "2183a90e1dafed3dcd3797f34543103204b0e8efd5e0205104e3945e61d5952f",
+  "238391227fefed79e791b7b43b2caa7d76199b9f58a9a4a55d1996faa0d344f1",
+  "3081c6efee0a5d47d8d0e0cf7afd7d966991bff0a20a4ac5b33d404719048b00",
+  "412b731936e232ad4990d4b689c1f97e720b9f5a55ecd4f3f53bd1f491acc291",
+  "54a15c4edc88ba3cd608bce2bdb569f6a3a7ea4583e64f7b0c715adfaad2b4e0",
+  "57fb8cf5bd02c164ee27f9d73592680f29498c1336f15a8a0f112f191a3646a2",
+  "5b4520b5e3e89131ca0db5bc18976bf70e33a94caeb7c65c2e51f021a538d762",
+  "8af51cfe9eeb179109b62da2cffd20fd45c6dae58cf55dcb7e61daf6ebd678f0",
+  "92fde880e7d672b194d83796eb6b5ffe635125564f3362ffaaba02373287a519",
+  "ab8fe895730e14b2a4300ee6160f854f1a20efb454af28a007813b1e469e26f2",
+  "af06b2e38483baf4035569695542eaa49372ad39cf00d16e4ca535d26d7b36c4",
+  "bbc5659669fe58924430169f033ce934a2fb1755f3e0472854945f50092aa827",
+  "bcf4403d23cf9d8d17432e253d34cb8f398e3a4388887b369479d377ee8000f4",
+  "c2c5b28074fe70fc607bac0cde9ae38009c22b82ac49c96625fa4312989bfe85",
+  "c4856484c2e054c0bd7c28b02bc03ff8cd564b08533ad991a3e369beec286596",
+  "c8baffc81cf9d9716289ac1b8cf2939758db0b0993b8ef0ca1f06b9d9a040bfb",
+  "e22758f5fd7757a2efe467c1c2dc99af8dae6bfa091cca44e3cc52e79c07bf47",
+  "e76870d55972b5e125b2572d6774ff7e51726fa3b705dfd7d47df255acd069fb",
+  "ea6735b14add9adad033ab1ac5be594f02b9551a75500d4fc61e94800e13dd45",
+  "f573f6a7c1734cbc12bbb2e7e96eebbe488d0e53af6588ae4b70af0d58d5d8aa",
+  "f6b1205ebae7db76212fda0ecbb75a05841e3127381d22c0c3fac7ca72e0c75e",
+  "fa00ec725c07761e34c2736dcc73d9685f97248da595251658102b1a8a2cdb2d"
+ ],
+ "record_count": 23,
+ "retrieval_window": {
+  "first": "2026-11-24T04:01:14+00:00",
+  "last": "2026-11-24T04:01:31+00:00"
+ },
+ "schema_version": "sec-event/2",
+ "source": "sec",
+ "status": "COMPLETE",
+ "time_basis": "see each event's time_basis; null timestamps are unknown, never estimated",
+ "torn_parsed_lines": 0,
+ "window": {
+  "basis": "EDGAR filing date (daily form index date), inclusive",
+  "end": "2026-11-16",
+  "start": "2026-11-16"
+ },
+ "withheld_documents": 0
+}

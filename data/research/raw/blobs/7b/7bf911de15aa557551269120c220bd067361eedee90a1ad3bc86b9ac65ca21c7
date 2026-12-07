@@ -1,0 +1,191 @@
+<SEC-DOCUMENT>0001493152-26-048147.txt : 20261022
+<SEC-HEADER>0001493152-26-048147.hdr.sgml : 20261022
+<ACCEPTANCE-DATETIME>20261022190002
+ACCESSION NUMBER:		0001493152-26-048147
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261020
+FILED AS OF DATE:		20261022
+DATE AS OF CHANGE:		20261022
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			ROTH JAY W
+		CENTRAL INDEX KEY:			0001005645
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-42422
+		FILM NUMBER:		261479639
+
+	MAIL ADDRESS:	
+		STREET 1:		2 N. CASCADE AVE., SUITE 1400
+		CITY:			COLORADO SPRINGS
+		STATE:			CO
+		ZIP:			80903
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Venu Holding Corp
+		CENTRAL INDEX KEY:			0001770501
+		STANDARD INDUSTRIAL CLASSIFICATION:	SERVICES-AMUSEMENT & RECREATION SERVICES [7900]
+		ORGANIZATION NAME:           	07 Trade & Services
+		EIN:				820890721
+		STATE OF INCORPORATION:			CO
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1755 TELSTAR DR
+		STREET 2:		STE 501
+		CITY:			COLORADO SPRINGS
+		STATE:			CO
+		ZIP:			80920
+		BUSINESS PHONE:		719-895-5483
+
+	MAIL ADDRESS:	
+		STREET 1:		1755 TELSTAR DR
+		STREET 2:		STE 501
+		CITY:			COLORADO SPRINGS
+		STATE:			CO
+		ZIP:			80920
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	NOTES LIVE, INC.
+		DATE OF NAME CHANGE:	20220523
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	B ENTERTAINMENT LLC
+		DATE OF NAME CHANGE:	20210818
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Bourbon Brothers Entertainment, LLC
+		DATE OF NAME CHANGE:	20190313
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-20</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001770501</issuerCik>
+        <issuerName>Venu Holding Corp</issuerName>
+        <issuerTradingSymbol>VENU</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001005645</rptOwnerCik>
+            <rptOwnerName>ROTH JAY W</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O VENU HOLDING CORPORATION</rptOwnerStreet1>
+            <rptOwnerStreet2>1755 TELSTAR DRIVE, SUITE 501</rptOwnerStreet2>
+            <rptOwnerCity>COLORADO SPRINGS</rptOwnerCity>
+            <rptOwnerState>CO</rptOwnerState>
+            <rptOwnerZipCode>80920</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>1</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>CEO &amp; Chairman</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Warrant (right to buy)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>1.20</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-20</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>5000000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <value>2026-10-20</value>
+            </exerciseDate>
+            <expirationDate>
+                <value>2031-10-19</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock, par value $0.001 per share</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>5000000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>5000000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By J.W. Roth Holding Corporation</value>
+                    <footnoteId id="F1"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">This warrant is owned directly by J.W. Roth Holding Corporation (&quot;HoldCo&quot;). As an officer and director of HoldCo, Mr. Jay W. Roth is deemed to have indirect beneficial ownership of the securities held by HoldCo due to his pecuniary interest therein. The grant of this warrant was approved by the board of directors of Venu Holding Corporation and is exempt from Section 16(b) of the Securities Exchange Act of 1934, as amended, pursuant to Rule 16b-3(d)(1) promulgated thereunder.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Heather Atkinson, at attorney-in-fact for Jay W. Roth</signatureName>
+        <signatureDate>2026-10-22</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

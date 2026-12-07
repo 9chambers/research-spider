@@ -1,0 +1,157 @@
+<SEC-DOCUMENT>0001193125-26-470232.txt : 20261120
+<SEC-HEADER>0001193125-26-470232.hdr.sgml : 20261120
+<ACCEPTANCE-DATETIME>20261120160508
+ACCESSION NUMBER:		0001193125-26-470232
+CONFORMED SUBMISSION TYPE:	4/A
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20260803
+FILED AS OF DATE:		20261120
+DATE AS OF CHANGE:		20261120
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Eisen Scott G.
+		CENTRAL INDEX KEY:			0001985269
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4/A
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-38004
+		FILM NUMBER:		261579227
+
+	MAIL ADDRESS:	
+		STREET 1:		5420 LBJ FREEWAY, SUITE 600
+		CITY:			DALLAS
+		STATE:			TX
+		ZIP:			75240
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Invitation Homes Inc.
+		CENTRAL INDEX KEY:			0001687229
+		STANDARD INDUSTRIAL CLASSIFICATION:	REAL ESTATE OPERATORS (NO DEVELOPERS) & LESSORS [6510]
+		ORGANIZATION NAME:           	05 Real Estate & Construction
+		EIN:				900939055
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		5420 LBJ FREEWAY, SUITE 600
+		CITY:			DALLAS
+		STATE:			TX
+		ZIP:			75240
+		BUSINESS PHONE:		(972) 421-3600
+
+	MAIL ADDRESS:	
+		STREET 1:		5420 LBJ FREEWAY, SUITE 600
+		CITY:			DALLAS
+		STATE:			TX
+		ZIP:			75240
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4/A
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4/A
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4/A</documentType>
+
+    <periodOfReport>2026-08-03</periodOfReport>
+
+    <dateOfOriginalSubmission>2026-08-03</dateOfOriginalSubmission>
+
+    <issuer>
+        <issuerCik>0001687229</issuerCik>
+        <issuerName>Invitation Homes Inc.</issuerName>
+        <issuerTradingSymbol>INVH</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001985269</rptOwnerCik>
+            <rptOwnerName>Eisen Scott G.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O INVITATION HOMES</rptOwnerStreet1>
+            <rptOwnerStreet2>5420 LBJ FREEWAY, SUITE 600</rptOwnerStreet2>
+            <rptOwnerCity>DALLAS</rptOwnerCity>
+            <rptOwnerState>TX</rptOwnerState>
+            <rptOwnerZipCode>75240</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>EVP, Chief Investment Officer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-07-31</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>F</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>7420</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>29.72</value>
+                    <footnoteId id="F2"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                    <footnoteId id="F1"/>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>263812</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents shares withheld to satisfy tax withholding obligations in connection with the vesting of the Reporting Person's restricted stock units.</footnote>
+        <footnote id="F2">Reflects the closing trading price of the Issuer's common stock on July 31, 2026.</footnote>
+    </footnotes>
+
+    <remarks>The purpose of this amendment is to update the signature of the reporting person to reflect that Mark Solls has signed as attorney in fact for Scott G. Eisen.</remarks>
+
+    <ownerSignature>
+        <signatureName>/s/ Mark Solls, as Attorney-in-Fact</signatureName>
+        <signatureDate>2026-11-20</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

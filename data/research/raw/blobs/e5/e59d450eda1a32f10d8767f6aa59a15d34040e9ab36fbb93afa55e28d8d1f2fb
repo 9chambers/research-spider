@@ -1,0 +1,178 @@
+<SEC-DOCUMENT>0001209992-26-000056.txt : 20261130
+<SEC-HEADER>0001209992-26-000056.hdr.sgml : 20261130
+<ACCEPTANCE-DATETIME>20261130144045
+ACCESSION NUMBER:		0001209992-26-000056
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261127
+FILED AS OF DATE:		20261130
+DATE AS OF CHANGE:		20261130
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			ENDEAVOR FOUNDATION, INC.
+		CENTRAL INDEX KEY:			0001006975
+		ORGANIZATION NAME:           	
+		STATE OF INCORPORATION:			NY
+		FISCAL YEAR END:			0930
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	811-00179
+		FILM NUMBER:		261611739
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1060 PARK AVE
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10028
+		BUSINESS PHONE:		2125346620
+
+	MAIL ADDRESS:	
+		STREET 1:		1060 PARK AVE
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10028
+
+	FORMER NAME:	
+		FORMER CONFORMED NAME:	JOHNSON CHRISTIAN A ENDEAVOR FOUNDATION
+		DATE OF NAME CHANGE:	19960201
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			CENTRAL SECURITIES CORP
+		CENTRAL INDEX KEY:			0000018748
+		STANDARD INDUSTRIAL CLASSIFICATION:	UNKNOWN SIC - 0000 [0000]
+		ORGANIZATION NAME:           	
+		EIN:				131875970
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		630 FIFTH AVENUE
+		STREET 2:		SUITE 820
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10111
+		BUSINESS PHONE:		212-698-2020
+
+	MAIL ADDRESS:	
+		STREET 1:		630 FIFTH AVENUE
+		STREET 2:		SUITE 820
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10111
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	TRANS CENTRAL SECURITIES CORP
+		DATE OF NAME CHANGE:	19700722
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	BUERGER LADET & RADINSKY INC
+		DATE OF NAME CHANGE:	19671026
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-27</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0000018748</issuerCik>
+        <issuerName>CENTRAL SECURITIES CORP</issuerName>
+        <issuerTradingSymbol>CET</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001006975</rptOwnerCik>
+            <rptOwnerName>ENDEAVOR FOUNDATION, INC.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>1060 PARK AVE</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>NEW YORK</rptOwnerCity>
+            <rptOwnerState>NY</rptOwnerState>
+            <rptOwnerZipCode>10028</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>1</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-27</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>G</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>97500</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>9335285</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Bona-fide gift</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/Marlene A. Krumholz as Attorney-in-Fact for Endeavor Foundation, Inc.</signatureName>
+        <signatureDate>2026-11-30</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

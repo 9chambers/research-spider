@@ -1,0 +1,254 @@
+<SEC-DOCUMENT>0001193125-26-430732.txt : 20261023
+<SEC-HEADER>0001193125-26-430732.hdr.sgml : 20261023
+<ACCEPTANCE-DATETIME>20261023183011
+ACCESSION NUMBER:		0001193125-26-430732
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261022
+FILED AS OF DATE:		20261023
+DATE AS OF CHANGE:		20261023
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Springer David
+		CENTRAL INDEX KEY:			0001684056
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-40350
+		FILM NUMBER:		261483202
+
+	BUSINESS ADDRESS:	
+		BUSINESS PHONE:		(512) 626-8252
+
+	MAIL ADDRESS:	
+		STREET 1:		2718 LOYAGA DRIVE
+		CITY:			ROUND ROCK
+		STATE:			TX
+		ZIP:			78681
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			FTC Solar, Inc.
+		CENTRAL INDEX KEY:			0001828161
+		STANDARD INDUSTRIAL CLASSIFICATION:	SEMICONDUCTORS & RELATED DEVICES [3674]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				814816270
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		10900 STONELAKE BLVD.
+		STREET 2:		SUITE 100 QUARRY OAKS II BUILDING
+		CITY:			AUSTIN
+		STATE:			TX
+		BUSINESS PHONE:		(907) 312-0717
+
+	MAIL ADDRESS:	
+		STREET 1:		10900 STONELAKE BLVD.
+		STREET 2:		SUITE 100 QUARRY OAKS II BUILDING
+		CITY:			AUSTIN
+		STATE:			TX
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-22</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001828161</issuerCik>
+        <issuerName>FTC Solar, Inc.</issuerName>
+        <issuerTradingSymbol>FTCI</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001684056</rptOwnerCik>
+            <rptOwnerName>Springer David</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>10900 STONELAKE BLVD.</rptOwnerStreet1>
+            <rptOwnerStreet2>SUITE 100 QUARRY OAKS II BUILDING</rptOwnerStreet2>
+            <rptOwnerCity>AUSTIN</rptOwnerCity>
+            <rptOwnerState>TX</rptOwnerState>
+            <rptOwnerZipCode>78759</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-22</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>22222</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>711444</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>33616</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Trust</value>
+                    <footnoteId id="F2"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>33616</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Trust</value>
+                    <footnoteId id="F3"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>33616</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Trust</value>
+                    <footnoteId id="F4"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>49136</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Trust</value>
+                    <footnoteId id="F5"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>32987</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Trust</value>
+                    <footnoteId id="F6"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Reflects a grant of restricted stock units pursuant to the Issuer's 2021 Stock Incentive Plan in lieu of cash consideration otherwise payable for the Reporting Person's service on the Issuer's board of directors and is fully vested on the date of grant.</footnote>
+        <footnote id="F2">These shares are owned directly by the ZS 2021 Trust for the benefit of the Reporting Person's child. The Reporting Person has sole power to acquire for himself any asset held in the trust, including the shares, by substituting other property of equivalent value of the ZS 2021 Trust. The Reporting Person disclaims beneficial ownership of these securities, except to the extent of his pecuniary interest therein, if any, and this report shall not be deemed an admission that he is the beneficial owner of such securities for Section 16 or any other purpose.</footnote>
+        <footnote id="F3">These shares are owned directly by the NS 2021 Trust for the benefit of the Reporting Person's child. The Reporting Person has sole power to acquire for himself any asset held in the trust, including the shares, by substituting other property of equivalent value of the NS 2021 Trust. The Reporting Person disclaims beneficial ownership of these securities, except to the extent of his pecuniary interest therein, if any, and this report shall not be deemed an admission that he is the beneficial owner of such securities for Section 16 or any other purpose.</footnote>
+        <footnote id="F4">These shares are owned directly by the AS 2021 Trust for the benefit of the Reporting Person's child. The Reporting Person has sole power to acquire for himself any asset held in the trust, including the shares, by substituting other property of equivalent value of the AS 2021 Trust. The Reporting Person disclaims beneficial ownership of these securities, except to the extent of his pecuniary interest therein, if any, and this report shall not be deemed an admission that he is the beneficial owner of such securities for Section 16 or any other purpose.</footnote>
+        <footnote id="F5">These shares are owned directly by the DS 2022 GRAT for the benefit of the Reporting Person. The Reporting Person (a) is the sole trustee, (b) has sole voting and dispositive power with respect to the shares held by the trust and (c) has sole power to acquire for himself any asset held in the trust, including the shares, by substituting other property of equivalent value of the DS 2022 GRAT. The Reporting Person disclaims beneficial ownership of these securities, except to the extent of his pecuniary interest therein, if any, and this report shall not be deemed an admission that he is the beneficial owner of such securities for Section 16 or any other purpose.</footnote>
+        <footnote id="F6">These shares are owned directly by the KC 2021 Trust for the benefit of the Reporting Person's fiancee. The Reporting Person disclaims beneficial ownership of these securities, except to the extent of his pecuniary interest therein, if any, and this report shall not be deemed an admission that he is the beneficial owner of such securities for Section 16 or any other purpose.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Cathy Behnen, as Attorney-in-Fact</signatureName>
+        <signatureDate>2026-10-23</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

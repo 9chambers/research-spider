@@ -1,0 +1,192 @@
+<SEC-DOCUMENT>0001193125-26-421812.txt : 20261014
+<SEC-HEADER>0001193125-26-421812.hdr.sgml : 20261014
+<ACCEPTANCE-DATETIME>20261014171559
+ACCESSION NUMBER:		0001193125-26-421812
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261012
+FILED AS OF DATE:		20261014
+DATE AS OF CHANGE:		20261014
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			DEMARTINI RICHARD M
+		CENTRAL INDEX KEY:			0001189874
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-38388
+		FILM NUMBER:		261460562
+
+	MAIL ADDRESS:	
+		STREET 1:		BANK OF AMERICA CORP
+		STREET 2:		9 WEST 57TH STREET NY1-301-48-02
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10019
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Victory Capital Holdings, Inc.
+		CENTRAL INDEX KEY:			0001570827
+		STANDARD INDUSTRIAL CLASSIFICATION:	INVESTMENT ADVICE [6282]
+		ORGANIZATION NAME:           	02 Finance
+		EIN:				000000000
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		4900 TIEDEMANN ROAD
+		STREET 2:		4TH FLOOR
+		CITY:			BROOKLYN
+		STATE:			OH
+		ZIP:			44144
+		BUSINESS PHONE:		216-898-2400
+
+	MAIL ADDRESS:	
+		STREET 1:		4900 TIEDEMANN ROAD
+		STREET 2:		4TH FLOOR
+		CITY:			BROOKLYN
+		STATE:			OH
+		ZIP:			44144
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-12</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001570827</issuerCik>
+        <issuerName>Victory Capital Holdings, Inc.</issuerName>
+        <issuerTradingSymbol>VCTR</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001189874</rptOwnerCik>
+            <rptOwnerName>DEMARTINI RICHARD M</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O VICTORY CAPITAL HOLDINGS, INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>15935 LA CANTERA PARKWAY</rptOwnerStreet2>
+            <rptOwnerCity>SAN ANTONIO</rptOwnerCity>
+            <rptOwnerState>TX</rptOwnerState>
+            <rptOwnerZipCode>78256</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-12</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>326</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>110.95</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>274389</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>27841</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Spouse</value>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>645184</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>See Footnote</value>
+                    <footnoteId id="F2"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">These shares of Common Stock were issued to Mr. DeMartini at: (i) the Company's election in lieu of quarterly director fees for service on the Company Board payable in cash in the amount of $28,750 (ii) Mr. DeMartini's election in lieu of director fees for service as the chairperson of the Company's Nominating, Governance and Sustainability Committee payable in cash in the amount of $5,000 and (iii) Mr. DeMartini's election in lieu of director fees for service Compensation Committee payable in cash in the amount of $2,500. The price is based on the closing price of the Company's shares on October 12, 2026.</footnote>
+        <footnote id="F2">Includes Common Stock Shares held by The DeMartini 2018 Childrens Trust, a family trust in which the Reporting Person's spouse serves as the trustee and the Reporting Person has investment control. These shares were received pursuant to exempt prorata distributions from DeMartini Investors, L.P., of which The DeMartini 2018 Childrens Trust is a limited partner. The Reporting Person disclaims beneficial ownership of these Common Stock Shares except to the extent of his pecuniary interest therein.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Nina Gupta, attorney-in-fact for Mr. DeMartini</signatureName>
+        <signatureDate>2026-10-14</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

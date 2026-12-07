@@ -1,0 +1,180 @@
+<SEC-DOCUMENT>0001178913-26-005408.txt : 20261127
+<SEC-HEADER>0001178913-26-005408.hdr.sgml : 20261127
+<ACCEPTANCE-DATETIME>20261127160701
+ACCESSION NUMBER:		0001178913-26-005408
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261127
+FILED AS OF DATE:		20261127
+DATE AS OF CHANGE:		20261127
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Yaacov-Garbeli Dana
+		CENTRAL INDEX KEY:			0001909822
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-38556
+		FILM NUMBER:		261607869
+
+	MAIL ADDRESS:	
+		STREET 1:		KIRYAT HADASSAH
+		STREET 2:		MINRAV BUILDING, FIFTH FLOOR
+		CITY:			JERUSALEM
+		STATE:			L3
+		ZIP:			9112002
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Entera Bio Ltd.
+		CENTRAL INDEX KEY:			0001638097
+		STANDARD INDUSTRIAL CLASSIFICATION:	BIOLOGICAL PRODUCTS (NO DIAGNOSTIC SUBSTANCES) [2836]
+		ORGANIZATION NAME:           	03 Life Sciences
+		EIN:				000000000
+		STATE OF INCORPORATION:			L3
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		KIRYAT HADASSAH, MINRAV BUILDING
+		STREET 2:		FIFTH FLOOR
+		CITY:			JERUSALEM
+		PROVINCE COUNTRY:   	L3
+		ZIP:			9112002
+		BUSINESS PHONE:		972-2-532-7151
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		KIRYAT HADASSAH, MINRAV BUILDING
+		STREET 2:		FIFTH FLOOR
+		CITY:			JERUSALEM
+		PROVINCE COUNTRY:   	L3
+		ZIP:			9112002
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>FORM 4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-27</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001638097</issuerCik>
+        <issuerName>Entera Bio Ltd.</issuerName>
+        <issuerTradingSymbol>ENTX</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001909822</rptOwnerCik>
+            <rptOwnerName>Yaacov-Garbeli Dana</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>KIRYAT HADASSAH</rptOwnerStreet1>
+            <rptOwnerStreet2>MINRAV BUILDING, 5TH FLOOR</rptOwnerStreet2>
+            <rptOwnerCity>JERUSALEM</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory></rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>L3</rptOwnerCountry>
+            <rptOwnerZipCode>9112002</rptOwnerZipCode>
+            <rptOwnerStateDescription>ISRAEL</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>Chief Financial Officer</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Stock Option (right to buy)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>2.96</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-27</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>1595260</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2036-09-16</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Ordinary Shares, par value NIS 0.0000769 per share</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>1595260</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>1595260</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents a grant of options to purchase ordinary shares. As disclosed in Entera Bio Ltd.'s (the &quot;Company&quot;) proxy statement filed on October 14, 2026, this
+grant of options was made in connection with the consummation of the Company's July 2026 financing transaction and approved by the Board of Directors (the &quot;Board&quot;) of the Company on September 16, 2026, subject to (i) approval by the Company's shareholders, which was obtained on November 24, 2026 and (ii) the filing by the Company of a Registration Statement on Form S-8 registering the ordinary shares underlying the option grant, which occurred on November 27, 2026. The options vest over a three year period which began on September 16, 2026, with one third of the options vesting on September 16, 2027 and the remaining two-thirds vesting ratably on a quarterly basis over the remaining two-year period, subject to full acceleration upon a Change in Control (as defined in the Company's 2018 Equity Incentive Plan).</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Dana Yaacov-Garbeli</signatureName>
+        <signatureDate>2026-11-27</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

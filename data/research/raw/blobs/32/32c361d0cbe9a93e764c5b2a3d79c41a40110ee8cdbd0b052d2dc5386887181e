@@ -1,0 +1,181 @@
+<SEC-DOCUMENT>0000006955-26-000077.txt : 20261020
+<SEC-HEADER>0000006955-26-000077.hdr.sgml : 20261020
+<ACCEPTANCE-DATETIME>20261020124955
+ACCESSION NUMBER:		0000006955-26-000077
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261016
+FILED AS OF DATE:		20261020
+DATE AS OF CHANGE:		20261020
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Ferland E James Jr
+		CENTRAL INDEX KEY:			0001404512
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-11288
+		FILM NUMBER:		261471597
+
+	MAIL ADDRESS:	
+		STREET 1:		648 N. PLANKINTON AVE., 4TH FLOOR
+		CITY:			MILWAUKEE
+		STATE:			WI
+		ZIP:			53203
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			ENERPAC TOOL GROUP CORP
+		CENTRAL INDEX KEY:			0000006955
+		STANDARD INDUSTRIAL CLASSIFICATION:	MISC INDUSTRIAL & COMMERCIAL MACHINERY & EQUIPMENT [3590]
+		ORGANIZATION NAME:           	06 Technology
+		EIN:				390168610
+		STATE OF INCORPORATION:			WI
+		FISCAL YEAR END:			0831
+
+	BUSINESS ADDRESS:	
+		STREET 1:		648 N PLANKINTON AVE, 4TH FLOOR
+		CITY:			MILWAUKEE
+		STATE:			WI
+		ZIP:			53203-2917
+		BUSINESS PHONE:		262-293-1500
+
+	MAIL ADDRESS:	
+		STREET 1:		648 N PLANKINTON AVE, 4TH FLOOR
+		CITY:			MILWAUKEE
+		STATE:			WI
+		ZIP:			53203-2917
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	ACTUANT CORP
+		DATE OF NAME CHANGE:	20010110
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	APPLIED POWER INC
+		DATE OF NAME CHANGE:	19920703
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	APPLIED POWER INDUSTRIES INC
+		DATE OF NAME CHANGE:	19730123
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>form4.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-16</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000006955</issuerCik>
+        <issuerName>ENERPAC TOOL GROUP CORP</issuerName>
+        <issuerTradingSymbol>EPAC</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001404512</rptOwnerCik>
+            <rptOwnerName>Ferland E James Jr</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O ENERPAC TOOL GROUP CORP</rptOwnerStreet1>
+            <rptOwnerStreet2>648 N. PLANKINTON AVE. 4TH FLOOR</rptOwnerStreet2>
+            <rptOwnerCity>MILWAUKEE</rptOwnerCity>
+            <rptOwnerState>WI</rptOwnerState>
+            <rptOwnerZipCode>53203</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Phantom Stock</value>
+                <footnoteId id="F1"/>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F2"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-16</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>7</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>35.17</value>
+                    <footnoteId id="F3"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F1"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>7</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>6539</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Pursuant to Outside Director's Deferred Compensation Plan, the phantom stock units are settled generally following the director's termination of service or a specified date.</footnote>
+        <footnote id="F2">The phantom stock is converted 1 for 1 into shares of Class A Common Stock.</footnote>
+        <footnote id="F3">Price is based on the closing selling price of the Class A Common Stock on the date of accrual of the dividend equivalent rights.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Noah Popp, Attorney-in-Fact</signatureName>
+        <signatureDate>2026-10-20</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

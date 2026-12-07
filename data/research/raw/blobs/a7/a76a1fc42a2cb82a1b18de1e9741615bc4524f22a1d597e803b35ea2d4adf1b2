@@ -1,0 +1,162 @@
+<SEC-DOCUMENT>0001292814-26-004956.txt : 20261020
+<SEC-HEADER>0001292814-26-004956.hdr.sgml : 20261020
+<ACCEPTANCE-DATETIME>20261020112000
+ACCESSION NUMBER:		0001292814-26-004956
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261019
+FILED AS OF DATE:		20261020
+DATE AS OF CHANGE:		20261020
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Sales Pedro Franco
+		CENTRAL INDEX KEY:			0002121860
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-14668
+		FILM NUMBER:		261471254
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		JOSE IZIDORO BIAZETTO STREET
+		STREET 2:		N. 158, BLOCK A
+		CITY:			CURITIBA
+		NON US STATE TERRITORY:  	PR
+		PROVINCE COUNTRY:   	D5
+		ZIP:			81200-240
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			ENERGY CO OF PARANA
+		CENTRAL INDEX KEY:			0001041792
+		STANDARD INDUSTRIAL CLASSIFICATION:	ELECTRIC SERVICES [4911]
+		ORGANIZATION NAME:           	01 Energy & Transportation
+		EIN:				000000000
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		RUA JOSE IZIDORO BIAZETTO 158
+		STREET 2:		81200 240 CURITIBA PARANA
+		CITY:			FEDERATIVE REPUBLIC
+		NON US STATE TERRITORY:  	PARANA
+		PROVINCE COUNTRY:   	D5
+		BUSINESS PHONE:		41-3331-4011
+
+	MAIL ADDRESS:	
+		STREET 1:		CT CORPORATION SYSTEM
+		STREET 2:		1633 BROADWAY
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10019
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-19</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001041792</issuerCik>
+        <issuerName>ENERGY CO OF PARANA</issuerName>
+        <issuerTradingSymbol>ELPC</issuerTradingSymbol>
+        <issuerForeignTradingSymbol>CPLE3</issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002121860</rptOwnerCik>
+            <rptOwnerName>Sales Pedro Franco</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>JOSE IZIDORO BIAZETTO STREET</rptOwnerStreet1>
+            <rptOwnerStreet2>N. 158, BLOCK A</rptOwnerStreet2>
+            <rptOwnerCity>CURITIBA</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory>PR</rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>D5</rptOwnerCountry>
+            <rptOwnerZipCode>81200-240</rptOwnerZipCode>
+            <rptOwnerStateDescription>BRAZIL</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Shares</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-19</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>50000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>3.4768</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>24844</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents a sale price of BRL17.58 per share, converted to U.S. dollars at the selling exchange rate as of October 19, 2026 of USD1.00 to BRL5.0564 reported by the Central Bank of Brazil.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Pedro Franco Sales</signatureName>
+        <signatureDate>2026-10-20</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

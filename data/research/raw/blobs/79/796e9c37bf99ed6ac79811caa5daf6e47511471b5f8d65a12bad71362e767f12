@@ -1,0 +1,152 @@
+<SEC-DOCUMENT>0001437749-26-038059.txt : 20261123
+<SEC-HEADER>0001437749-26-038059.hdr.sgml : 20261123
+<ACCEPTANCE-DATETIME>20261123160139
+ACCESSION NUMBER:		0001437749-26-038059
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261119
+FILED AS OF DATE:		20261123
+DATE AS OF CHANGE:		20261123
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			West Eric
+		CENTRAL INDEX KEY:			0002070093
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-37515
+		FILM NUMBER:		261584101
+
+	MAIL ADDRESS:	
+		STREET 1:		5370 KIETZKE LN
+		STREET 2:		SUITE 201
+		CITY:			RENO
+		STATE:			NV
+		ZIP:			89511
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Aqua Metals, Inc.
+		CENTRAL INDEX KEY:			0001621832
+		STANDARD INDUSTRIAL CLASSIFICATION:	SECONDARY SMELTING & REFINING OF NONFERROUS METALS [3341]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				471169572
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		2500 PERU DR.
+		CITY:			MCCARRAN
+		STATE:			NV
+		ZIP:			89437
+		BUSINESS PHONE:		(775) 525-1936
+
+	MAIL ADDRESS:	
+		STREET 1:		2500 PERU DR.
+		CITY:			MCCARRAN
+		STATE:			NV
+		ZIP:			89437
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>rdgdoc.xml
+<DESCRIPTION>FORM 4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-19</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001621832</issuerCik>
+        <issuerName>Aqua Metals, Inc.</issuerName>
+        <issuerTradingSymbol>AQMS</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002070093</rptOwnerCik>
+            <rptOwnerName>West Eric</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>5370 KIETZKE LN</rptOwnerStreet1>
+            <rptOwnerStreet2>SUITE 201</rptOwnerStreet2>
+            <rptOwnerCity>RENO</rptOwnerCity>
+            <rptOwnerState>NV</rptOwnerState>
+            <rptOwnerZipCode>89511</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isOfficer>1</isOfficer>
+            <officerTitle>Chief Financial Officer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-19</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>F</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>720</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.98</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>111476</value>
+                    <footnoteId id="F2"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents the withholding of 720 shares of common stock to satisfy tax withholding obligations in connection with the November 19, 2026 vesting of 1,700 previously reported restricted stock units.</footnote>
+        <footnote id="F2">Includes 74,437 shares underlying restricted stock units (&quot;RSUs&quot;) that are not yet vested and deliverable.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Eric West</signatureName>
+        <signatureDate>2026-11-23</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

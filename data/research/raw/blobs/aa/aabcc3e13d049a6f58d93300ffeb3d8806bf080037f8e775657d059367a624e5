@@ -1,0 +1,156 @@
+<SEC-DOCUMENT>0001193125-26-434222.txt : 20261027
+<SEC-HEADER>0001193125-26-434222.hdr.sgml : 20261027
+<ACCEPTANCE-DATETIME>20261027161003
+ACCESSION NUMBER:		0001193125-26-434222
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261023
+FILED AS OF DATE:		20261027
+DATE AS OF CHANGE:		20261027
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			SILVERSTEIN WENDY
+		CENTRAL INDEX KEY:			0001246489
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-38156
+		FILM NUMBER:		261490560
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O VORNADO REALTY TRUST
+		STREET 2:		888 SEVENTH AVENUE
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10019
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			TPG RE Finance Trust, Inc.
+		CENTRAL INDEX KEY:			0001630472
+		STANDARD INDUSTRIAL CLASSIFICATION:	REAL ESTATE INVESTMENT TRUSTS [6798]
+		ORGANIZATION NAME:           	05 Real Estate & Construction
+		EIN:				000000000
+		STATE OF INCORPORATION:			MD
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		C/O TPG CAPITAL, L.P.
+		STREET 2:		345 CALIFORNIA STREET, SUITE 3300
+		CITY:			SAN FRANCISCO
+		STATE:			CA
+		ZIP:			94104
+		BUSINESS PHONE:		415-743-1500
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O TPG CAPITAL, L.P.
+		STREET 2:		345 CALIFORNIA STREET, SUITE 3300
+		CITY:			SAN FRANCISCO
+		STATE:			CA
+		ZIP:			94104
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-23</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001630472</issuerCik>
+        <issuerName>TPG RE Finance Trust, Inc.</issuerName>
+        <issuerTradingSymbol>TRTX</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001246489</rptOwnerCik>
+            <rptOwnerName>SILVERSTEIN WENDY</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O TPG RE FINANCE TRUST, INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>888 SEVENTH AVENUE, 35TH FLOOR</rptOwnerStreet2>
+            <rptOwnerCity>NEW YORK</rptOwnerCity>
+            <rptOwnerState>NY</rptOwnerState>
+            <rptOwnerZipCode>10106</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-23</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>1524</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>6.33</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>100223</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents shares of common stock (&quot;Common Stock&quot;) of TPG RE Finance Trust, Inc. (the &quot;Issuer&quot;) underlying deferred stock units (&quot;DSUs&quot;) issued to Ms. Wendy Silverstein in lieu of dividends payable on DSUs owned by Ms. Silverstein.  The number of DSUs was calculated by dividing (i) the product of the number of DSUs owned by Ms. Silverstein that provide for the issuance of DSUs in lieu of cash dividends and the $0.24 per share dollar amount of the Common Stock dividend paid by the Issuer on October 23, 2026 by (ii) the closing price of the Issuer's Common Stock as of the record date for the Common Stock dividend paid by the Issuer on October 23, 2026.</footnote>
+    </footnotes>
+
+    <remarks>(2) Matthew Coleman is signing on behalf of Ms. Silverstein pursuant to the power of attorney dated June 26, 2017, which was previously filed with the Securities and Exchange Commission.</remarks>
+
+    <ownerSignature>
+        <signatureName>/s/ Matthew Coleman, By:  Matthew Coleman, on behalf of Wendy Silverstein (2)</signatureName>
+        <signatureDate>2026-10-27</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

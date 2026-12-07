@@ -1,0 +1,292 @@
+<SEC-DOCUMENT>0001185185-26-005410.txt : 20261113
+<SEC-HEADER>0001185185-26-005410.hdr.sgml : 20261113
+<ACCEPTANCE-DATETIME>20261113185527
+ACCESSION NUMBER:		0001185185-26-005410
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20260430
+FILED AS OF DATE:		20261113
+DATE AS OF CHANGE:		20261113
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Halabu David Elias
+		CENTRAL INDEX KEY:			0002110997
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-39669
+		FILM NUMBER:		261554631
+
+	MAIL ADDRESS:	
+		STREET 1:		9632 NE 5TH AVE RD.
+		CITY:			MIAMI SHORES
+		STATE:			FL
+		ZIP:			33138
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Z Squared Inc.
+		CENTRAL INDEX KEY:			0001759186
+		STANDARD INDUSTRIAL CLASSIFICATION:	FINANCE SERVICES [6199]
+		ORGANIZATION NAME:           	09 Crypto Assets
+		EIN:				981465952
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		550 SOUTH ANDREWS AVE.
+		STREET 2:		STE #700
+		CITY:			FORT LAUDERDALE
+		STATE:			FL
+		ZIP:			33301
+		BUSINESS PHONE:		954-400-9994
+
+	MAIL ADDRESS:	
+		STREET 1:		550 SOUTH ANDREWS AVE.
+		STREET 2:		STE #700
+		CITY:			FORT LAUDERDALE
+		STATE:			FL
+		ZIP:			33301
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Coeptis Therapeutics Holdings, Inc.
+		DATE OF NAME CHANGE:	20221031
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Bull Horn Holdings Corp.
+		DATE OF NAME CHANGE:	20181115
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-04-30</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001759186</issuerCik>
+        <issuerName>Z Squared Inc.</issuerName>
+        <issuerTradingSymbol>ZSQR</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002110997</rptOwnerCik>
+            <rptOwnerName>Halabu David Elias</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O Z SQUARED INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>550 SOUTH ANDREWS AVENUE, SUITE 700</rptOwnerStreet2>
+            <rptOwnerCity>FORT LAUDERDALE</rptOwnerCity>
+            <rptOwnerState>FL</rptOwnerState>
+            <rptOwnerZipCode>33301</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>Chief Executive Officer</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-27</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>M</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>19737</value>
+                    <footnoteId id="F2"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                    <footnoteId id="F2"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>39474</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-04-30</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>J</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+                <footnoteId id="F4"/>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>12576</value>
+                    <footnoteId id="F4"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                    <footnoteId id="F4"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>12576</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Naneva Capital LLC</value>
+                    <footnoteId id="F4"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>1412855</value>
+                    <footnoteId id="F3"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By SMSC Capital Holdings LLC</value>
+                    <footnoteId id="F3"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Restricted Stock Units</value>
+                <footnoteId id="F1"/>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>0</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-27</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>M</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>19737</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <footnoteId id="F2"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F1"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>19737</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>39473</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">On April 27, 2026, pursuant to Section 3(b) of the reporting person's Amended and Restated Executive Employment Agreement, the issuer agreed to grant the reporting person restricted stock units (&quot;RSUs&quot;), each representing a contingent right to receive one share of common stock upon vesting and having no expiration date, under the issuer's 2025 Incentive Compensation Plan as an annual bonus award. The number of RSUs was determined by dividing $1,200,000 by the April 27, 2026 closing price ($15.20), rounded down to the nearest whole share, and confirmed by resolution of the issuer's Board of Directors adopted September 23, 2026. The grant of the RSUs was previously reported on the reporting person's Form 4 filed on October 2, 2026. The RSUs vest in four substantially equal quarterly installments (19,737 RSUs on each of July 27, 2026, October 27, 2026 and January 27, 2027, and 19,736 RSUs on April 27, 2027), subject to continued employment on each vesting date.</footnote>
+        <footnote id="F2">Represents the second quarterly vesting of the RSUs described in footnote 1, which vested on October 27, 2026. Each RSU was settled in one share of common stock for no consideration.</footnote>
+        <footnote id="F3">Consists of 1,412,855 shares of common stock held of record by SMSC Capital Holdings LLC (&quot;SMSC&quot;), previously reported on the reporting person's Form 3 filed April 29, 2026. The reporting person owns a 1% membership interest in SMSC, and the David E. Halabu Irrevocable Trust, for which the reporting person acts as trustee, owns the remaining 99% membership interest in SMSC. The reporting person disclaims beneficial ownership of the shares held by SMSC except to the extent of his pecuniary interest therein.</footnote>
+        <footnote id="F4">Represents 12,576 shares of common stock received by Naneva Capital LLC (&quot;Naneva&quot;) on April 30, 2026 in a pro rata distribution, for no consideration, by BSG Series CM, LLC (&quot;BSG&quot;) of all shares of common stock of the issuer held by BSG to its members in accordance with their respective percentage membership interests. The reporting person owns a 90% membership interest in Naneva, and the reporting person's spouse owns the remaining 10% membership interest in Naneva. The reporting person disclaims beneficial ownership of the shares held by Naneva except to the extent of his pecuniary interest therein.</footnote>
+    </footnotes>
+
+    <remarks>The shares of common stock reported in Table I as acquired upon settlement of restricted stock units were issued under the issuer's registration statement on Form S-8 filed with the Securities and Exchange Commission on August 21, 2026. The acquisition of 12,576 shares of common stock by Naneva Capital LLC on April 30, 2026 reported in Table I was inadvertently not reported on a timely basis, and those shares were inadvertently omitted from the holdings reported on the reporting person's Form 4 filed October 2, 2026.</remarks>
+
+    <ownerSignature>
+        <signatureName>/s/ Elissa Stall, as Attorney-in-Fact for David Halabu</signatureName>
+        <signatureDate>2026-11-13</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

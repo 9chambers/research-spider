@@ -1,0 +1,180 @@
+<SEC-DOCUMENT>0001213900-26-109028.txt : 20261013
+<SEC-HEADER>0001213900-26-109028.hdr.sgml : 20261013
+<ACCEPTANCE-DATETIME>20261013161530
+ACCESSION NUMBER:		0001213900-26-109028
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261004
+FILED AS OF DATE:		20261013
+DATE AS OF CHANGE:		20261013
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Gelfer Liad
+		CENTRAL INDEX KEY:			0002116443
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-41427
+		FILM NUMBER:		261457060
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		1 RAKEFET STREET
+		STREET 2:		C/O MOBILICOM LTD.
+		CITY:			SHOHAM
+		PROVINCE COUNTRY:   	L3
+		ZIP:			6083705
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Mobilicom Ltd
+		CENTRAL INDEX KEY:			0001898643
+		STANDARD INDUSTRIAL CLASSIFICATION:	AIRCRAFT [3721]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				000000000
+		STATE OF INCORPORATION:			C3
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		459 COLLINS STREET
+		STREET 2:		LEVEL 21
+		CITY:			MELBOURNE
+		STATE:			C3
+		ZIP:			3000
+		BUSINESS PHONE:		61 413535222
+
+	MAIL ADDRESS:	
+		STREET 1:		459 COLLINS STREET
+		STREET 2:		LEVEL 21
+		CITY:			MELBOURNE
+		STATE:			C3
+		ZIP:			3000
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-04</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001898643</issuerCik>
+        <issuerName>Mobilicom Ltd</issuerName>
+        <issuerTradingSymbol>MOB</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002116443</rptOwnerCik>
+            <rptOwnerName>Gelfer Liad</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O MOBILICOM LTD.</rptOwnerStreet1>
+            <rptOwnerStreet2>1 RAKEFET STREET</rptOwnerStreet2>
+            <rptOwnerCity>SHOHAM</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory></rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>L3</rptOwnerCountry>
+            <rptOwnerZipCode>6083705</rptOwnerZipCode>
+            <rptOwnerStateDescription>ISRAEL</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>CAO &amp; Director of Finance</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Options to Purchase Ordinary Shares</value>
+                <footnoteId id="F1"/>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>4.99</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-04</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>30000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <value>2027-07-05</value>
+            </exerciseDate>
+            <expirationDate>
+                <value>2031-07-05</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Ordinary Shares</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>30000</value>
+                    <footnoteId id="F2"/>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>30000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">To qualify for certain tax benefits under Section 102 of the Israeli Tax Ordinance, securities issued to an employee in connection with the Mobilicom Limited Employee Security Incentive Plan must be registered in the name of a trustee.</footnote>
+        <footnote id="F2">These options (&quot;Options&quot;) vest as follows: (a) 10,000 Options vest on July 5, 2027, (b) 10,000 Options vest on July 5, 2028 and (c) 10,000 Options vest on July 5, 2029, in each case, subject to the Reporting Person's continued service.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Liad Gelfer</signatureName>
+        <signatureDate>2026-10-13</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

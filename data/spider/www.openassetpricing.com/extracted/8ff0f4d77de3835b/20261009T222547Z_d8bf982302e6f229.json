@@ -1,0 +1,94 @@
+{
+ "url": "https://www.openassetpricing.com/data/",
+ "final_url": "https://www.openassetpricing.com/data/",
+ "status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "kind": "html",
+ "retrieved_at": "2026-10-09T22:25:47+00:00",
+ "request_id": "d8bf982302e6f229",
+ "sha256": "7482ab7b7a3512067dd83a3f22b9fb72c71697cc5376119f3e6a16aed60e53fb",
+ "size": 37369,
+ "title": "Data (October 2025 Release) \u2013 Open Source Asset Pricing",
+ "headings": [
+  {
+   "level": "h1",
+   "text": "Data (October 2025 Release)"
+  },
+  {
+   "level": "h3",
+   "text": "To Download Data"
+  },
+  {
+   "level": "h3",
+   "text": "Authors"
+  },
+  {
+   "level": "h3",
+   "text": "News"
+  }
+ ],
+ "meta": {
+  "viewport": "width=device-width, initial-scale=1",
+  "robots": "max-image-preview:large",
+  "generator": "WordPress 7.1"
+ },
+ "canonical": "https://www.openassetpricing.com/data/",
+ "links": [
+  "#content",
+  "https://www.openassetpricing.com/",
+  "#",
+  "https://www.openassetpricing.com/data/",
+  "https://www.openassetpricing.com/code/",
+  "https://www.openassetpricing.com/faq/",
+  "https://openassetpricing.com/SignalDoc-Browser.html",
+  "#",
+  "https://drive.google.com/drive/folders/1qQDuTsnyvWfEJR6nPBQZ8xxlq6bkLG_y?usp=drive_link",
+  "https://pypi.org/project/openassetpricing/",
+  "https://github.com/tomz23/OpenSourceAP.DownloadR",
+  "https://github.com/OpenSourceAP/CrossSection/issues/156",
+  "https://github.com/OpenSourceAP/CrossSection/releases/tag/v2.0.0",
+  "https://github.com/OpenSourceAP/CrossSection/issues/174",
+  "https://docs.google.com/document/d/18b77C1ZfdTVvhOES0Pf45jx6lyeJNJ4l/edit?usp=drive_link&ouid=110114788929591396809&rtpof=true&sd=true",
+  "https://openassetpricing.com/SignalDoc-Browser.html",
+  "https://drive.google.com/file/d/1Sev9s6cPFUGgxp1pFiej0lGzpsMqJCI2/view?usp=drive_link",
+  "https://docs.google.com/document/d/18b77C1ZfdTVvhOES0Pf45jx6lyeJNJ4l/edit?usp=drive_link&ouid=110114788929591396809&rtpof=true&sd=true",
+  "https://drive.google.com/file/d/10sOryk_ddjkXagaajTKUk1nwJs2ZLRiI/view?usp=drive_link",
+  "https://drive.google.com/drive/folders/1-R-kWcr3DBnzVf3bpN9NbSDYpjJNwsoR?usp=drive_link",
+  "https://drive.google.com/file/d/1g7w-yQ6Cg2qbMEkER9Q3vgns4JszXQo6/view?usp=drive_link",
+  "https://drive.google.com/drive/folders/1ANhiAAgqdUoxGmrCOq-F1rCgBx32PEIH?usp=drive_link",
+  "https://drive.google.com/file/d/1avFIMjz_7LoF3p3nO26eqLW5KdRTOdhW/view?usp=drive_link",
+  "https://github.com/mk0417/open-asset-pricing-download",
+  "https://github.com/tomz23/OpenSourceAP.DownloadR",
+  "https://github.com/OpenSourceAP/CrossSectionDemos/blob/main/dl_signals_add_crsp.R",
+  "https://www.openassetpricing.com/october-2024-data-release/",
+  "https://www.openassetpricing.com/august-2024-data-release/",
+  "https://www.openassetpricing.com/august-2023-data-release/",
+  "https://www.openassetpricing.com/march-2022-data-release/",
+  "https://www.openassetpricing.com/april-2021-data-release/",
+  "https://www.openassetpricing.com/march-2021-data-release/",
+  "https://www.openassetpricing.com/july-2020-data-release/",
+  "https://www.openassetpricing.com/may-2020-data-release/",
+  "https://www.openassetpricing.com/data/",
+  "https://github.com/mk0417/open-asset-pricing-download",
+  "https://researchportal.bath.ac.uk/en/persons/peng-li",
+  "https://github.com/tomz23/OpenSourceAP.DownloadR",
+  "https://sites.google.com/site/chenandrewy/",
+  "http://www.tomzimmermann.net",
+  "https://www.openassetpricing.com/data/",
+  "https://github.com/OpenSourceAP/CrossSection/tree/v1.4.0",
+  "https://superbthemes.com/minimalistblogger/"
+ ],
+ "text": "Overview LINK TO DATA The data is also accessible programmatically via \u2018pip install openassetpricing\u2018 or \u2018install.packages(\u201cOpenSourceAP.DownloadR\u201d)\u2018 Note that most of the current data run through December 2024. Predictors based on option-implied volatility currently only run through December 2022 (and are taken from the 2023 release) due to revisions to the underlying data. See the Github issue. Documentation The current data release is version 2.0.0 (created with the latest code release) This release is the first to use the Python translation for all signals data. We painstakingly validated the translation such that all signals data are either nearly identical to the Stata outputs or are improvements. See Github issue 174. ChNAnalyst, PriceDelayTstat, and Recomm_ShortInterest have major revisions due to bug fixes. Other revisions are small. See release notes for details. Detailed info on the underlying papers and our implementations: Signal Browser or Signal Documentation csv file Includes acronyms, original paper (OP) references, and hand-collected results from the OPs New in 2025: Google Scholar Citation data (from Ivo Welch) Data release notes to help to get an overview of what is available Featured Portfolio Return Datasets Monthly portfolio returns Monthly long-short returns of 212 predictors following OPs (wide csv) 212 csvs, each has returns for a portfolio sort using a different predictor following OPs (Gdrive folder) Use this link to get, say, 5 long portfolios based on B/M (BM.csv) or the long- and short portfolios based on dividend seasonality (DivSeason.csv) All 212 predictor portfolio sort csvs in a single file (still following OPs) Daily portfolio returns Daily portfolio returns (Gdrive folder) Featured Stock-level Signal Datasets 209 predictive firm-level characteristics in wide format, signed so future mean returns increase in characteristics (1.6 GB zipped csv) Omits Price, Size, and STreversal, which can be downloaded from CRSP To automate the download of all 212 predictive firm-level characteristics, use the openassetpricing Python package, or the OpenSourceAP.DownloadR R Package, or this self-contained R script. Previous data releases See here for previous versions of our datasets (but you likely want to use the most recent one for your work) October 2024 Data Release (v1.4.1) August 2024 Data Release (v1.4.0). August 2023 Data Release (v1.3.0) March 2022 Data Release (v1.2.0) April 2021 Data Release (v1.1.0) March 2021 Data Release (v1.0.0) July 2020 Data Release (v0.1.2) May 2020 Data Release (v0.1.1)",
+ "main_text": "Overview LINK TO DATA The data is also accessible programmatically via \u2018pip install openassetpricing\u2018 or \u2018install.packages(\u201cOpenSourceAP.DownloadR\u201d)\u2018 Note that most of the current data run through December 2024. Predictors based on option-implied volatility currently only run through December 2022 (and are taken from the 2023 release) due to revisions to the underlying data. See the Github issue. Documentation The current data release is version 2.0.0 (created with the latest code release) This release is the first to use the Python translation for all signals data. We painstakingly validated the translation such that all signals data are either nearly identical to the Stata outputs or are improvements. See Github issue 174. ChNAnalyst, PriceDelayTstat, and Recomm_ShortInterest have major revisions due to bug fixes. Other revisions are small. See release notes for details. Detailed info on the underlying papers and our implementations: Signal Browser or Signal Documentation csv file Includes acronyms, original paper (OP) references, and hand-collected results from the OPs New in 2025: Google Scholar Citation data (from Ivo Welch) Data release notes to help to get an overview of what is available Featured Portfolio Return Datasets Monthly portfolio returns Monthly long-short returns of 212 predictors following OPs (wide csv) 212 csvs, each has returns for a portfolio sort using a different predictor following OPs (Gdrive folder) Use this link to get, say, 5 long portfolios based on B/M (BM.csv) or the long- and short portfolios based on dividend seasonality (DivSeason.csv) All 212 predictor portfolio sort csvs in a single file (still following OPs) Daily portfolio returns Daily portfolio returns (Gdrive folder) Featured Stock-level Signal Datasets 209 predictive firm-level characteristics in wide format, signed so future mean returns increase in characteristics (1.6 GB zipped csv) Omits Price, Size, and STreversal, which can be downloaded from CRSP To automate the download of all 212 predictive firm-level characteristics, use the openassetpricing Python package, or the OpenSourceAP.DownloadR R Package, or this self-contained R script. Previous data releases See here for previous versions of our datasets (but you likely want to use the most recent one for your work) October 2024 Data Release (v1.4.1) August 2024 Data Release (v1.4.0). August 2023 Data Release (v1.3.0) March 2022 Data Release (v1.2.0) April 2021 Data Release (v1.1.0) March 2021 Data Release (v1.0.0) July 2020 Data Release (v0.1.2) May 2020 Data Release (v0.1.1)",
+ "structured": {
+  "json_ld": [],
+  "open_graph": {},
+  "microdata": []
+ },
+ "tables": [],
+ "simhash": "be4ae3866e267e0b",
+ "pii": {},
+ "pii_redacted": false,
+ "near_duplicate_of": null,
+ "raw_file": "raw/8ff0f4d77de3835b/20261009T222547Z_7482ab7b7a35.html"
+}

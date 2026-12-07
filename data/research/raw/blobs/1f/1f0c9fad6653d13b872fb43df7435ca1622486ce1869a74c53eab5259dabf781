@@ -1,0 +1,220 @@
+<SEC-DOCUMENT>0001292814-26-005016.txt : 20261027
+<SEC-HEADER>0001292814-26-005016.hdr.sgml : 20261027
+<ACCEPTANCE-DATETIME>20261027171522
+ACCESSION NUMBER:		0001292814-26-005016
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261023
+FILED AS OF DATE:		20261027
+DATE AS OF CHANGE:		20261027
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Martins Marcelo Eduardo
+		CENTRAL INDEX KEY:			0001983639
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-40155
+		FILM NUMBER:		261491473
+
+	MAIL ADDRESS:	
+		STREET 1:		AV. BRIGADEIRO FARIA LIMA
+		STREET 2:		4,100 16TH FLOOR
+		CITY:			SAO PAULO
+		STATE:			D5
+		ZIP:			04538- 132
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Cosan S.A.
+		CENTRAL INDEX KEY:			0001430162
+		STANDARD INDUSTRIAL CLASSIFICATION:	RETAIL-AUTO DEALERS & GASOLINE STATIONS [5500]
+		ORGANIZATION NAME:           	07 Trade & Services
+		EIN:				000000000
+		STATE OF INCORPORATION:			D5
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		AV. BRIGADEIRO FARIA LIMA
+		STREET 2:		4100, 16TH FLOOR
+		CITY:			SAO PAULO, SP
+		STATE:			D5
+		ZIP:			04538-132
+		BUSINESS PHONE:		55-11-3897-9797
+
+	MAIL ADDRESS:	
+		STREET 1:		AV. BRIGADEIRO FARIA LIMA
+		STREET 2:		4100, 16TH FLOOR
+		CITY:			SAO PAULO, SP
+		STATE:			D5
+		ZIP:			04538-132
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Cosan S.A. Industria e Comercio
+		DATE OF NAME CHANGE:	20080319
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-23</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001430162</issuerCik>
+        <issuerName>Cosan S.A.</issuerName>
+        <issuerTradingSymbol>CSANY</issuerTradingSymbol>
+        <issuerForeignTradingSymbol>CSAN3</issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001983639</rptOwnerCik>
+            <rptOwnerName>Martins Marcelo Eduardo</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>AV. BRIGADEIRO FARIA LIMA</rptOwnerStreet1>
+            <rptOwnerStreet2>4,100 16TH FLOOR</rptOwnerStreet2>
+            <rptOwnerCity>SAO PAULO</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory></rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>D5</rptOwnerCountry>
+            <rptOwnerZipCode>04538- 132</rptOwnerZipCode>
+            <rptOwnerStateDescription>BRAZIL</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>Chief Executive Officer</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>COMMON STOCK (BVMF: CSAN3)</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-23</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>J</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>46298</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>5.40</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>5124299</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>LONG TERM INCENTIVE (BVMF: CSAN3)</value>
+                <footnoteId id="F2"/>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-23</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>J</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>46298</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>5.40</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>2028232</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>ADS CSAN</value>
+                <footnoteId id="F3"/>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>1613666</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Brazilian reais.</footnote>
+        <footnote id="F2">Right to receive shares resulting from Long-Term Incentive Programs - The Program designates eligible individuals of the Cosan Group who are granted shares, subject to continued service with the Group for a specified period (vesting), and which may also be linked to the achievement of certain performance targets. As of this date, the amount reported represents the number of shares granted to the reporting person. Such amount may increase or decrease as of the actual delivery date, depending on the level of achievement of the applicable targets and the applicable tax effects. All amounts are shown in gross terms.</footnote>
+        <footnote id="F3">Each American Depositary Shares represents four shares of Common Stock.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Marcelo Eduardo Martins</signatureName>
+        <signatureDate>2026-10-27</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

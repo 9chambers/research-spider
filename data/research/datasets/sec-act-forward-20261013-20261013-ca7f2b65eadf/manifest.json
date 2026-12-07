@@ -1,0 +1,104 @@
+{
+ "code": {
+  "commit": "986698714aed6268b1307fd07f673241802cbecc",
+  "dirty": false,
+  "spider_version": "3.0"
+ },
+ "created_at": "2026-10-14T04:56:18+00:00",
+ "dataset_id": "sec-act-forward-20261013-20261013-ca7f2b65eadf",
+ "documents": 24,
+ "duplicates_identical": 0,
+ "environment": "FORWARD",
+ "event_types": [
+  "ACT"
+ ],
+ "family": "ACT",
+ "files": {
+  "events.jsonl": {
+   "bytes": 37310,
+   "records": 22,
+   "sha256": "d5c5d814bf738a88d54de566f827cd04bc000af31cb4241098f1596484dedc93"
+  },
+  "quarantine.jsonl": {
+   "bytes": 0,
+   "records": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ },
+ "firewall": {
+  "calendar": [
+   "2026-10-06",
+   null
+  ],
+  "environment": "FORWARD",
+  "sealed": {
+   "HOLDOUT": [
+    "2021-01-01",
+    "2025-12-31"
+   ]
+  },
+  "sources": [
+   "INS docs/research_families/INS/preregistration_draft.md D29 (frozen): discovery 2006-2015, validation 2016-2020, holdout 2021-2025",
+   "ACT-13D docs/research_families/ACT-13D/preregistration_draft.md AD32 (frozen): same periods",
+   "FOMC-A proposal: nothing after 2020-12-31 while the INS holdout is sealed (cross-sectional equity firewall)",
+   "INS-FWD docs/research_families/INS-FWD/preregistration.md (frozen 2026-10-06): forward collection from 2026-10-06",
+   "13F has no lab family yet; the shared equity calendar applies because the INS holdout seal covers it",
+   "F144 (Form 144, RET-144 IDEA): researcher decision R-4 2026-10-09; forward collection only; 2023-2025 (first electronic Form 144s) lies in the sealed HOLDOUT"
+  ]
+ },
+ "index_dates": [
+  "2026-10-13"
+ ],
+ "job_id": "20261014T045611Z-www.sec.gov",
+ "manifest_version": 1,
+ "missing": [],
+ "parsed": {
+  "path": "jobs/20261014T045611Z-www.sec.gov/parsed.jsonl",
+  "sha256": "07b2fb27669eb09b10f66634b39fc71302eaeb1d723b6ae53cdc631492fc6945"
+ },
+ "parser_version": "sec-parser/2",
+ "quarantine_count": 0,
+ "quarantine_reasons": {},
+ "raw_hashes": [
+  "0f47c56f080d78a40cd1b90a6bf96ad597fae39835127dd0cb6b4019871eb89c",
+  "1c4c75bb2dbd4051706b8e9848662cf42b5a62688dbfe9e7431b8b2d7301b5db",
+  "30deb7add048da6ec19564a04f1fe4d1a6956b1ed20cefbad80d42f90fcc4d88",
+  "4ba8bc2fcec86442d31a5d7f1b6e576aec5bf361eb9711b1de795913bc907ed6",
+  "5bf7fb98cba7747d2c5ca4a44df162a2e3e2b9a944c5d5605ffb2b4b96a5924c",
+  "6caff2586d7fe712915af82121192fd88f30e17614250d8d19846893ed45941f",
+  "757647e7ff3e27ae84d2a70f27af85fd31a46682c19fee6a5a98a558f16ead9e",
+  "7e0602067160e5f26d9997d34fd655893812d1d48d9fe8075d04932794023eac",
+  "7e9a9028edb0750627479fe273ce860982543eb61a5265c92ccb7cd0c558f35d",
+  "801565d31117c9bcbf244618874ab0046575f07540b23699672b3b2febbd3283",
+  "9e2e4dc9915248587b87df531551ff7b9fc10998629372ff1ea83f80e8ea7052",
+  "9e5850fe06eed3dc98dc20c264898651860435b6fc134784f44da59ce7ef3e2c",
+  "a247f86f9398f5587cbe328fe7514ed500524eceebff9a02f2b158adc9ea5b5d",
+  "acd826407fd8d2c597d423a3d13cb9fbc516c5200e2ed5854292d5d1d0574859",
+  "b3a55762920632e7c43c1dfc8068185900be51fe08dab7b585318d8e4e1aeee7",
+  "b65a43a54625256433287fa8a5f167c4e9655733c197026a42e28a53b416650a",
+  "c9a54c48612ac4d266e6e9ced71b44bc46315657ac898db618d86f3635a90e5d",
+  "cb7210eed17d18977adc3a5e70769688ad0857004da7066fa6e07f8b828a8e5f",
+  "cc1f4b45b89b956582f65a2461ba241c6991cff005324ac877bd5a14211066d8",
+  "cc6314aa654e0123fd7219abf81ece8ad4642f1322bf83cd6b00e51a383b2f43",
+  "d1acb620eaf8fd8129254fabf6118029f381ad4363fd0574c556b5bead16f62e",
+  "dac5780996d1667494aa60499d877d5c05bd8eb4e605e5eeed869df211100dca",
+  "f2df2a8ee9595c4eca952cf4e95f5a882d901178ae3abfc9b217da34f4a96928",
+  "f3f8d2df5cc52644547d86f42c3bdf9df4056478a6e6a347c3dd8487cd53684e"
+ ],
+ "record_count": 22,
+ "retrieval_window": {
+  "first": "2026-10-14T04:56:11+00:00",
+  "last": "2026-10-14T04:56:18+00:00"
+ },
+ "schema_version": "sec-event/2",
+ "source": "sec",
+ "status": "COMPLETE",
+ "time_basis": "see each event's time_basis; null timestamps are unknown, never estimated",
+ "torn_parsed_lines": 0,
+ "window": {
+  "basis": "EDGAR filing date (daily form index date), inclusive",
+  "end": "2026-10-13",
+  "start": "2026-10-13"
+ },
+ "withheld_documents": 0
+}

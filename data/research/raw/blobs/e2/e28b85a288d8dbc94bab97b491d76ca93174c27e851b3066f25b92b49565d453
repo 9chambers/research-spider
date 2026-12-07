@@ -1,0 +1,179 @@
+<SEC-DOCUMENT>0001193125-26-428702.txt : 20261022
+<SEC-HEADER>0001193125-26-428702.hdr.sgml : 20261022
+<ACCEPTANCE-DATETIME>20261022133410
+ACCESSION NUMBER:		0001193125-26-428702
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261020
+FILED AS OF DATE:		20261022
+DATE AS OF CHANGE:		20261022
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Wherley Joel L
+		CENTRAL INDEX KEY:			0002083070
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-08351
+		FILM NUMBER:		261478349
+
+	MAIL ADDRESS:	
+		STREET 1:		255 EAST FIFTH STREET
+		STREET 2:		SUITE 1050
+		CITY:			CINCINNATI
+		STATE:			OH
+		ZIP:			45202
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			CHEMED CORP
+		CENTRAL INDEX KEY:			0000019584
+		STANDARD INDUSTRIAL CLASSIFICATION:	SERVICES-HOME HEALTH CARE SERVICES [8082]
+		ORGANIZATION NAME:           	08 Industrial Applications and Services
+		EIN:				310791746
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		SUITE 2600
+		STREET 2:		255 E FIFTH ST
+		CITY:			CINCINNATI
+		STATE:			OH
+		ZIP:			45202
+		BUSINESS PHONE:		(513)762-6690
+
+	MAIL ADDRESS:	
+		STREET 1:		SUITE 2600
+		STREET 2:		255 E FIFTH STREET
+		CITY:			CINCINNATI
+		STATE:			OH
+		ZIP:			45202-4726
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	ROTO-ROOTER INC
+		DATE OF NAME CHANGE:	20030613
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	CHEMED CORP
+		DATE OF NAME CHANGE:	19920703
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-20</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000019584</issuerCik>
+        <issuerName>CHEMED CORP</issuerName>
+        <issuerTradingSymbol>CHE</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002083070</rptOwnerCik>
+            <rptOwnerName>Wherley Joel L</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>255 EAST FIFTH STREET</rptOwnerStreet1>
+            <rptOwnerStreet2>SUITE 2600</rptOwnerStreet2>
+            <rptOwnerCity>CINCINNATI</rptOwnerCity>
+            <rptOwnerState>OH</rptOwnerState>
+            <rptOwnerZipCode>45202</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>CEO - Vitas Healthcare</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Stock Option (right to buy with tandem tax withholding)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>512.64</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-20</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>12686</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>512.64</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2031-10-20</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Capital Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>12686</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>42906</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Vesting in three equal annual installments commencing 10/20/2027</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>Joel L. Wherley</signatureName>
+        <signatureDate>2026-10-22</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

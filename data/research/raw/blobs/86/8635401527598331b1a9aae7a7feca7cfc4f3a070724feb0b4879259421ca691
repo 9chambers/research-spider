@@ -1,0 +1,263 @@
+<SEC-DOCUMENT>0001817646-26-000032.txt : 20261008
+<SEC-HEADER>0001817646-26-000032.hdr.sgml : 20261008
+<ACCEPTANCE-DATETIME>20261008191258
+ACCESSION NUMBER:		0001817646-26-000032
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261006
+FILED AS OF DATE:		20261008
+DATE AS OF CHANGE:		20261008
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			L1 Capital Pty Ltd
+		CENTRAL INDEX KEY:			0001817646
+		ORGANIZATION NAME:           	
+		STATE OF INCORPORATION:			C3
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-42437
+		FILM NUMBER:		261450858
+
+	BUSINESS ADDRESS:	
+		STREET 1:		LEVEL 45
+		STREET 2:		101 COLLINS STREET
+		CITY:			MELBOURNE VIC 3000
+		STATE:			C3
+		ZIP:			00000
+		BUSINESS PHONE:		61.3.9286.7015
+
+	MAIL ADDRESS:	
+		STREET 1:		LEVEL 45
+		STREET 2:		101 COLLINS STREET
+		CITY:			MELBOURNE VIC 3000
+		STATE:			C3
+		ZIP:			00000
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Anteris Technologies Global Corp.
+		CENTRAL INDEX KEY:			0002011514
+		STANDARD INDUSTRIAL CLASSIFICATION:	ORTHOPEDIC, PROSTHETIC & SURGICAL APPLIANCES & SUPPLIES [3842]
+		ORGANIZATION NAME:           	08 Industrial Applications and Services
+		EIN:				000000000
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		860 BLUE GENTIAN ROAD
+		STREET 2:		SUITE 340
+		CITY:			EAGAN
+		STATE:			MN
+		ZIP:			55121
+		BUSINESS PHONE:		651-493-0606
+
+	MAIL ADDRESS:	
+		STREET 1:		860 BLUE GENTIAN ROAD
+		STREET 2:		SUITE 340
+		CITY:			EAGAN
+		STATE:			MN
+		ZIP:			55121
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>primary_doc.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-06</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0002011514</issuerCik>
+        <issuerName>Anteris Technologies Global Corp.</issuerName>
+        <issuerTradingSymbol>AVR</issuerTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001817646</rptOwnerCik>
+            <rptOwnerName>L1 Capital Pty Ltd</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>LEVEL 45</rptOwnerStreet1>
+            <rptOwnerStreet2>101 COLLINS STREET</rptOwnerStreet2>
+            <rptOwnerCity>MELBOURNE VIC 3000</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory></rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>C3</rptOwnerCountry>
+            <rptOwnerZipCode>00000</rptOwnerZipCode>
+            <rptOwnerStateDescription>AUSTRALIA</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>1</isTenPercentOwner>
+            <isOther>0</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+                <footnoteId id="F1"/>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-06</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness>
+                <value></value>
+            </transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>272695</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>7.18</value>
+                    <footnoteId id="F2"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>6358271</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>See footnote</value>
+                    <footnoteId id="F3"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeHolding>
+            <securityTitle>
+                <value>CHESS Depository Interests</value>
+                <footnoteId id="F1"/>
+                <footnoteId id="F4"/>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F4"/>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <footnoteId id="F4"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F5"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>5359470</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>5359470</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>See footnote</value>
+                    <footnoteId id="F6"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+        <derivativeHolding>
+            <securityTitle>
+                <value>CHESS Depository Interest Warrants</value>
+                <footnoteId id="F1"/>
+                <footnoteId id="F7"/>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>11.5</value>
+                <footnoteId id="F8"/>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <value>2026-05-01</value>
+                <footnoteId id="F9"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2030-10-30</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>CHESS Depository Interests</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>1333334</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>1333334</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>See footnote</value>
+                    <footnoteId id="F6"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">In submitting this Form 4, the Reporting Person does not admit that it is obligated to file ownership reports under the Securities Exchange Act of 1934 since it is exempt under Rule 16a-2.</footnote>
+        <footnote id="F2">The shares were purchased in multiple transactions at prices ranging from $7.10 - $7.29. Upon request, full information regarding the number of shares purchased at each separate price can be provided.</footnote>
+        <footnote id="F3">The shares are owned by the L1 Long Short Fund Limited, the L1 Capital Long Short Fund and the L1 Capital Long Short (Master) Fund, all controlled and managed by L1 Capital Pty Ltd.</footnote>
+        <footnote id="F4">The CHESS Depository Interests represent one underlying share of the Issuers common stock and are exchangeable for shares of the Issuers common stock within 60 days.</footnote>
+        <footnote id="F5">No applicable</footnote>
+        <footnote id="F6">The shares are owned by the L1 Long Short Fund Limited, the L1 Capital Long Short Fund, the L1 Capital Long Short (Master) Fund, L1 Capital Global Long Short (Master) Fund, L1 Capital Global Long Short Fund, L1 Capital Global Long Short (AUD Offshore) Fund and L1 Global Long Short Fund Limited, all controlled and managed by L1 Capital Pty Ltd.</footnote>
+        <footnote id="F7">The CHESS Depository Interest Warrants represent one CHESS Depository Interest (which in turn represent one underlying share of the Issuers common stock) and are exercisable within 60 days subject to the exercise price and expiry date.</footnote>
+        <footnote id="F8">Australian Dollars (AUD)</footnote>
+        <footnote id="F9">Subject to exercise price</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Joel Arber, Director</signatureName>
+        <signatureDate>2026-10-08</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

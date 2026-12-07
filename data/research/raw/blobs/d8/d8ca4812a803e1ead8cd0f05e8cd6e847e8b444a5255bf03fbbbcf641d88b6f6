@@ -1,0 +1,163 @@
+<SEC-DOCUMENT>0001193125-26-455413.txt : 20261110
+<SEC-HEADER>0001193125-26-455413.hdr.sgml : 20261110
+<ACCEPTANCE-DATETIME>20261110160508
+ACCESSION NUMBER:		0001193125-26-455413
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261106
+FILED AS OF DATE:		20261110
+DATE AS OF CHANGE:		20261110
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Lotfy Bassem
+		CENTRAL INDEX KEY:			0002128694
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-43297
+		FILM NUMBER:		261540235
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		FESTIVAL OFFICE TOWER, 7TH FLOOR
+		STREET 2:		DUBAI FESTIVAL CITY, PO BOX 117613
+		CITY:			DUBAI
+		PROVINCE COUNTRY:   	C0
+		ZIP:			00000
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			AIR Global PLC
+		CENTRAL INDEX KEY:			0002097725
+		STANDARD INDUSTRIAL CLASSIFICATION:	TOBACCO PRODUCTS [2100]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				000000000
+		STATE OF INCORPORATION:			Y9
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		FESTIVAL OFFICE TWR, DUBAI FESTIVAL CITY
+		STREET 2:		7TH FLOOR, OFFICE NO. 700
+		CITY:			DUBAI (DIFC)
+		PROVINCE COUNTRY:   	C0
+		ZIP:			00000
+		BUSINESS PHONE:		971 42923000
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		C/O AIR LIMITED
+		STREET 2:		FESTIVAL OFFICE TOWER, PO BOX 117613
+		CITY:			DUBAI
+		PROVINCE COUNTRY:   	C0
+		ZIP:			00000
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	AIR Holdings Ltd
+		DATE OF NAME CHANGE:	20251120
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-06</periodOfReport>
+
+    <issuer>
+        <issuerCik>0002097725</issuerCik>
+        <issuerName>AIR Global PLC</issuerName>
+        <issuerTradingSymbol>AIIR</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002128694</rptOwnerCik>
+            <rptOwnerName>Lotfy Bassem</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O AIR GLOBAL PLC, FESTIVAL OFFICE</rptOwnerStreet1>
+            <rptOwnerStreet2>TOWER, DUBAI FESTIVAL CITY, 7TH FLOOR</rptOwnerStreet2>
+            <rptOwnerCity>DUBAI</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory>UNITED ARAB EMIRATES</rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>C0</rptOwnerCountry>
+            <rptOwnerZipCode></rptOwnerZipCode>
+            <rptOwnerStateDescription>UNITED ARAB EMIRATES</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>Chief Financial Officer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Ordinary Shares</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-06</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>4569</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>259258</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents an award of Restricted Stock Units (&quot;RSU&quot;), each of which represents a contingent right to receive one Ordinary Share. The RSUs will vest upon the earlier to occur of: (i) the closing price of the AIR Global PLC ordinary shares is at or above $12.50 for 20 trading days over a consecutive 30-day period during the Earnout Period, and (ii) certain early release events, including an AIR Global PLC merger, consolidation or reorganization in which the AIR Global PLC ordinary shares are converted or exchanged for the right to receive cash or registered publicly listed securities equal to or exceeding $12.50 per ordinary share, subject to the Reporting Person's continued employment through the vesting date. Any RSUs that have not vested by May 14, 2031 will be forfeited</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Mary-Ann Orr, as Attorney-in-Fact for Bassem Lotfy</signatureName>
+        <signatureDate>2026-11-10</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

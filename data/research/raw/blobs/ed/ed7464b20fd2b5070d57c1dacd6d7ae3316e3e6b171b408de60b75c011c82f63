@@ -1,0 +1,173 @@
+<SEC-DOCUMENT>0001193125-26-422985.txt : 20261015
+<SEC-HEADER>0001193125-26-422985.hdr.sgml : 20261015
+<ACCEPTANCE-DATETIME>20261015164809
+ACCESSION NUMBER:		0001193125-26-422985
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261013
+FILED AS OF DATE:		20261015
+DATE AS OF CHANGE:		20261015
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			NICOLAIS MICHAEL R
+		CENTRAL INDEX KEY:			0001140596
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-12984
+		FILM NUMBER:		261463534
+
+	MAIL ADDRESS:	
+		STREET 1:		5960 BERKSHIRE LN
+		STREET 2:		SUITE 900
+		CITY:			DALLAS
+		STATE:			TX
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			EAGLE MATERIALS INC
+		CENTRAL INDEX KEY:			0000918646
+		STANDARD INDUSTRIAL CLASSIFICATION:	CEMENT, HYDRAULIC [3241]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				752520779
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0331
+
+	BUSINESS ADDRESS:	
+		STREET 1:		5960 BERKSHIRE LANE
+		STREET 2:		SUITE 900
+		CITY:			DALLAS
+		STATE:			TX
+		ZIP:			75225
+		BUSINESS PHONE:		214-432-2000
+
+	MAIL ADDRESS:	
+		STREET 1:		5960 BERKSHIRE LANE
+		STREET 2:		SUITE 900
+		CITY:			DALLAS
+		STATE:			TX
+		ZIP:			75225
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	CENTEX CONSTRUCTION PRODUCTS INC
+		DATE OF NAME CHANGE:	19940204
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-13</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000918646</issuerCik>
+        <issuerName>EAGLE MATERIALS INC</issuerName>
+        <issuerTradingSymbol>EXP</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001140596</rptOwnerCik>
+            <rptOwnerName>NICOLAIS MICHAEL R</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>5960 BERKSHIRE LN, SUITE 900</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>DALLAS</rptOwnerCity>
+            <rptOwnerState>TX</rptOwnerState>
+            <rptOwnerZipCode>75225</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Restricted Stock Units</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-13</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>6.0961</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F1"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>6.0961</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>4006.6899</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents dividend equivalent Restricted Stock Units (DEUs) accrued in connection with a cash dividend paid by Issuer on its Common Stock.  The underlying RSU awards to which the DEUs relate were disclosed in Form 4s filed on July 28, 2004; August 9, 2005; and July 31, 2006.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Scott M. Wilson as Attorney-in-Fact for Michael R. Nicolais</signatureName>
+        <signatureDate>2026-10-15</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

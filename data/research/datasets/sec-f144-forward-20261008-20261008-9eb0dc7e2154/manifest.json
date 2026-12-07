@@ -1,0 +1,122 @@
+{
+ "code": {
+  "commit": "9b28ccfd90d7624a272071abaefaa0c12e5d1d8e",
+  "dirty": true,
+  "spider_version": "3.0"
+ },
+ "created_at": "2026-10-09T22:46:25+00:00",
+ "dataset_id": "sec-f144-forward-20261008-20261008-9eb0dc7e2154",
+ "documents": 42,
+ "duplicates_identical": 0,
+ "environment": "FORWARD",
+ "event_types": [
+  "F144"
+ ],
+ "family": "F144",
+ "files": {
+  "events.jsonl": {
+   "bytes": 118072,
+   "records": 40,
+   "sha256": "483fd9fc485858842a2df8f6c19f2b9111f6d9d498f383e3035daf928d9f378a"
+  },
+  "quarantine.jsonl": {
+   "bytes": 0,
+   "records": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ },
+ "firewall": {
+  "calendar": [
+   "2026-10-06",
+   null
+  ],
+  "environment": "FORWARD",
+  "sealed": {
+   "HOLDOUT": [
+    "2021-01-01",
+    "2025-12-31"
+   ]
+  },
+  "sources": [
+   "INS docs/research_families/INS/preregistration_draft.md D29 (frozen): discovery 2006-2015, validation 2016-2020, holdout 2021-2025",
+   "ACT-13D docs/research_families/ACT-13D/preregistration_draft.md AD32 (frozen): same periods",
+   "FOMC-A proposal: nothing after 2020-12-31 while the INS holdout is sealed (cross-sectional equity firewall)",
+   "INS-FWD docs/research_families/INS-FWD/preregistration.md (frozen 2026-10-06): forward collection from 2026-10-06",
+   "13F has no lab family yet; the shared equity calendar applies because the INS holdout seal covers it",
+   "F144 (Form 144, RET-144 IDEA): researcher decision R-4 2026-10-09; forward collection only; 2023-2025 (first electronic Form 144s) lies in the sealed HOLDOUT"
+  ]
+ },
+ "index_dates": [
+  "2026-10-08"
+ ],
+ "job_id": "20261009T224616Z-www.sec.gov",
+ "manifest_version": 1,
+ "missing": [],
+ "parsed": {
+  "path": "jobs/20261009T224616Z-www.sec.gov/parsed.jsonl",
+  "sha256": "9b60ef0803a957f6655d52263e9dbbca8902624eaf4aabd7ec2e52a756aeb8a6"
+ },
+ "parser_version": "sec-parser/2",
+ "quarantine_count": 0,
+ "quarantine_reasons": {},
+ "raw_hashes": [
+  "00aeec437bf426bafb05be82a36c9f2a5bbf98d9d334b7f2f9360f087f446bba",
+  "03e417c38440334cc14d35d5466c1507050ade5b781237b1a49f48075fea8a65",
+  "0ef290d0c6f0350608d8fec7f67dd96dbca5a2235482275e7562ca57d25ce243",
+  "159250648d7c09c4885a0f4c616ae5b0d9e966d6a54908e05413c3cd30110be8",
+  "17b2c22e8a3f33eb4fa2c84c248405c9384c6c2463284162e6a5cc007c6a9cbd",
+  "25978fd2c8cc61e989d20c4a062ea96441b3db9d0a58ed6e3c3efd957dc30378",
+  "2dcd251726e0b154af020b952f8d5774dff42bc0fd5f291219eed9f53cad03df",
+  "3c152f0441a44548d3841826821750d8b0818e943907fbd086cce3ca4242166d",
+  "4b25b5f148398f4a3e0169a351416c5b2f45dc8bee5f35624ddc896235fa89e0",
+  "4f4724d6f9145a95c508ad185cb8b893b83e904106e521f3fc4cc7dadfa8e09b",
+  "557135f13e1f982485295b5bfb2a767d44af685c248e08e2f766740cb5c5eb15",
+  "560e87541e94edc5bf56932f04b5f5ceeacd99226ec4acd51e67962987688fc2",
+  "5e220abea01ee9325eadb89adeb1798a517245d9751e722014f9c0fb9e94bd7b",
+  "6a09339dcc074636d5b9b4bf4823487d1002d7574697130503002c4db0710e51",
+  "6f4f5ea7e2c5ddb7dba9510571c441892a0cabf4806356359e3bd7d169f35a6a",
+  "7a0fd49fc046eec0021c1e49008f955b73f37977899ce1a20c0df1d386c187e2",
+  "7adfe0592ecdd52f64e2e6db3afd128ab8e67c40d75aa97653c33d9f70dffe89",
+  "7c3ca5c20e17d30882f981f8328f9301a4db91bd2cc2de659902e3ddd39ede27",
+  "83492b1b58ecbc4e79a898684b8663526aae9b7a3eb87fca2423a1be66703357",
+  "84fb22697e8d73cb3257d0908d64a8ad13070fcccec43b2c2452e48e829d8015",
+  "857f580c557fd337c2f99f91f615977cade57e0e61775678fd7b189f8c6bfd82",
+  "8585734a8b720e535177313bd3e6ed6994e0efe2b973be6f1e93e33ab999c7cb",
+  "87882913026ea5f6d0fd89b29f6e797cbfa4b895e033ab064fca56e088e83b2c",
+  "9adadbefff8bd87524590632266b3a191553cbf87c6e2bd97c5ac609929f5600",
+  "a12bf57917e657c86b6792cbd193ed2ad1fe6b84a8368a5a38180d6b77be1785",
+  "ab18830b272ced1fb93c70bac7044f65cd46871a6fc445ea519df3f3e74d2ed2",
+  "b2683f7afc3cda94c4ca2d84a130586a4be7cdba2b31572c3be5a7aad94258a2",
+  "bed931feac302d17aac19f40d2b20c34dca5388298f377d4800cb244d1e46b19",
+  "bff019aa7bc4696ff5cdb77001de2139325d0a1631893c704eadf2f71573aa8c",
+  "c13f3333ccc413fdc896ef7611d74628abbe36f6bedfb50f089030574ee40288",
+  "c9ea6a554869d6aa85112a071c86be907bcb8223341ba08a1b6ceea00837b745",
+  "cfb00a959ed925a9ae5e2f1f76eb39dc5f6050c030a87715892d0c47eed3eeb9",
+  "d28138c493cec9c60d9dcd0cfaf8f6d83eec7ffaafd01099d7650423c177b517",
+  "d2a72b2211fbe211c8ee0d3a83bcf9b4a7d9b259f2843dacc78e7935d2b8047c",
+  "d639f8f2b4b70355b55ab92f115af169a92171f854e107c7a4ea2b96d9a0f007",
+  "d9a582763042b80325a16e96150c2c550609eeae0f9701e5df5e1605f64cfe04",
+  "dc47d0f306851809140a1aabd2dfb662a2728c55fe318a56cfdcd1e747f35a5b",
+  "e2b374157d5090450fe0095265f54d4c1ba4eacad55d8f99e4c1ce7ebb3d2b61",
+  "e77b06adb17dfa79407e6c3a14034d800d92b7cb0f7084ee7f21ad20e9113b3e",
+  "f2493e594599dedf7be9b6dc29d3b59702fae4fe560fc50a0fa8e837f01dd36e",
+  "f3f97fad351b6baf0d3e0395ea23e79ca143d3156bfd4250e696f433073df64e",
+  "f8c63a333a1713da2e995b65466dca608e5a06c92305eb65c49c694e0294276f"
+ ],
+ "record_count": 40,
+ "retrieval_window": {
+  "first": "2026-10-09T22:46:17+00:00",
+  "last": "2026-10-09T22:46:25+00:00"
+ },
+ "schema_version": "sec-event/2",
+ "source": "sec",
+ "status": "COMPLETE",
+ "time_basis": "see each event's time_basis; null timestamps are unknown, never estimated",
+ "torn_parsed_lines": 0,
+ "window": {
+  "basis": "EDGAR filing date (daily form index date), inclusive",
+  "end": "2026-10-08",
+  "start": "2026-10-08"
+ },
+ "withheld_documents": 0
+}

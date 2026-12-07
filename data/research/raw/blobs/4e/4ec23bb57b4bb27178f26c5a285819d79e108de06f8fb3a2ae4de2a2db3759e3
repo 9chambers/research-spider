@@ -1,0 +1,173 @@
+<SEC-DOCUMENT>0000905148-26-004392.txt : 20261007
+<SEC-HEADER>0000905148-26-004392.hdr.sgml : 20261007
+<ACCEPTANCE-DATETIME>20261007160842
+ACCESSION NUMBER:		0000905148-26-004392
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261005
+FILED AS OF DATE:		20261007
+DATE AS OF CHANGE:		20261007
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Kini Vikram
+		CENTRAL INDEX KEY:			0001815604
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-42012
+		FILM NUMBER:		261447117
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O INGERSOLL RAND INC.
+		STREET 2:		525 HARBOUR PLACE DRIVE, SUITE 600
+		CITY:			DAVIDSON
+		STATE:			NC
+		ZIP:			28036
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			UL Solutions Inc.
+		CENTRAL INDEX KEY:			0001901440
+		STANDARD INDUSTRIAL CLASSIFICATION:	SERVICES-TESTING LABORATORIES [8734]
+		ORGANIZATION NAME:           	08 Industrial Applications and Services
+		EIN:				270913800
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		333 PFINGSTEN ROAD
+		CITY:			NORTHBROOK
+		STATE:			IL
+		ZIP:			60062
+		BUSINESS PHONE:		(847) 272-8800
+
+	MAIL ADDRESS:	
+		STREET 1:		333 PFINGSTEN ROAD
+		CITY:			NORTHBROOK
+		STATE:			IL
+		ZIP:			60062
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	UL Inc.
+		DATE OF NAME CHANGE:	20211227
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>form4.xml
+<DESCRIPTION>FORM 4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-05</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001901440</issuerCik>
+        <issuerName>UL Solutions Inc.</issuerName>
+        <issuerTradingSymbol>ULS</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001815604</rptOwnerCik>
+            <rptOwnerName>Kini Vikram</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O UL SOLUTIONS INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>333 PFINGSTEN ROAD</rptOwnerStreet2>
+            <rptOwnerCity>NORTHBROOK</rptOwnerCity>
+            <rptOwnerState>IL</rptOwnerState>
+            <rptOwnerZipCode>60062</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Deferred Stock Units</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-05</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>278</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F2"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>278</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>715</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Each deferred stock unit represents the right to receive one share of the Issuer's Class A Common Stock.</footnote>
+        <footnote id="F2">The deferred stock units are fully vested and will be settled in shares of the Issuer's Class A Common Stock either (i) on a date selected by the Reporting Person pursuant to the Issuer's Non-Employee Director Deferred Compensation Plan (the &quot;Plan&quot;), or (ii) as otherwise provided by the Plan.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Ryan Robinson, Attorney-in-Fact</signatureName>
+        <signatureDate>2026-10-07</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

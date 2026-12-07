@@ -1,0 +1,200 @@
+<SEC-DOCUMENT>0000905874-26-000003.txt : 20261029
+<SEC-HEADER>0000905874-26-000003.hdr.sgml : 20261029
+<ACCEPTANCE-DATETIME>20261029181932
+ACCESSION NUMBER:		0000905874-26-000003
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261027
+FILED AS OF DATE:		20261029
+DATE AS OF CHANGE:		20261029
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			LANGONE KENNETH G
+		CENTRAL INDEX KEY:			0000905874
+		ORGANIZATION NAME:           	
+		STATE OF INCORPORATION:			NY
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-10542
+		FILM NUMBER:		261503273
+
+	MAIL ADDRESS:	
+		STREET 1:		375 PARK AVENUE
+		STREET 2:		STE 2205
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10152
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			UNIFI INC
+		CENTRAL INDEX KEY:			0000100726
+		STANDARD INDUSTRIAL CLASSIFICATION:	TEXTILE MILL PRODUCTS [2200]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				112165495
+		STATE OF INCORPORATION:			NY
+		FISCAL YEAR END:			0703
+
+	BUSINESS ADDRESS:	
+		STREET 1:		7201 WEST FRIENDLY RD
+		STREET 2:		P O BOX 19109
+		CITY:			GREENSBORO
+		STATE:			NC
+		ZIP:			27419-9109
+		BUSINESS PHONE:		9192944410
+
+	MAIL ADDRESS:	
+		STREET 1:		7201 W FRIENDLY RD
+		STREET 2:		PO BOX 19109
+		CITY:			GREENSBORO
+		STATE:			NC
+		ZIP:			24719-9109
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	AUTOMATED ENVIRONMENTAL SYSTEMS INC
+		DATE OF NAME CHANGE:	19720906
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-27</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000100726</issuerCik>
+        <issuerName>UNIFI INC</issuerName>
+        <issuerTradingSymbol>UFI</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0000905874</rptOwnerCik>
+            <rptOwnerName>LANGONE KENNETH G</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>375 PARK AVE.</rptOwnerStreet1>
+            <rptOwnerStreet2>STE 2205</rptOwnerStreet2>
+            <rptOwnerCity>NEW YORK</rptOwnerCity>
+            <rptOwnerState>NY</rptOwnerState>
+            <rptOwnerZipCode>10152</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>true</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-27</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>17892</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>2509948</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>30000</value>
+                    <footnoteId id="F2"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By wife</value>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>130000</value>
+                    <footnoteId id="F3"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Invemed Associates LLC</value>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents a grant of restricted stock units from the issuer for service as a director of the issuer. The restricted stock units will vest over a one-year period coinciding with the reporting person's election to the Board of Directors until the 2027 annual shareholder meeting, with 25% vesting on January 27, 2027; 25% vesting on April 27, 2027; 25% vesting on July 27, 2027; and the final 25% vesting on the date of the 2027 annual shareholder meeting. The restricted stock units will be converted into an equivalent number of shares of the issuer's common stock following the reporting person's termination of service as a director of the issuer.</footnote>
+        <footnote id="F2">The reporting person disclaims beneficial ownership of these securities, and this Form 4 shall not be deemed an admission that the reporting person is the beneficial owner of the securities for purposes of Section 16 or for any other purpose.</footnote>
+        <footnote id="F3">The reporting person is the principal equity holder and previously served as Chairman and CEO of Invemed Associates LLC. Pursuant to Instruction (4)(b)(iv) of Form 4, the reporting person has elected to report as indirectly beneficially owned the entire number of securities beneficially owned by such entity. The reporting person disclaims beneficial ownership of any securities, and any proceeds thereof, that exceed his pecuniary interest therein and/or are not actually distributed to him.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>WESLEY M. SUTTLE, attorney-in-fact</signatureName>
+        <signatureDate>2026-10-29</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,229 @@
+<SEC-DOCUMENT>0001802241-26-000010.txt : 20261112
+<SEC-HEADER>0001802241-26-000010.hdr.sgml : 20261112
+<ACCEPTANCE-DATETIME>20261112150509
+ACCESSION NUMBER:		0001802241-26-000010
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261110
+FILED AS OF DATE:		20261112
+DATE AS OF CHANGE:		20261112
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Frederick Wayne A.I.
+		CENTRAL INDEX KEY:			0001802241
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-05975
+		FILM NUMBER:		261546180
+
+	MAIL ADDRESS:	
+		STREET 1:		500 W MAIN ST.
+		CITY:			LOUISVILLE
+		STATE:			KY
+		ZIP:			40202
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			HUMANA INC
+		CENTRAL INDEX KEY:			0000049071
+		STANDARD INDUSTRIAL CLASSIFICATION:	HOSPITAL & MEDICAL SERVICE PLANS [6324]
+		ORGANIZATION NAME:           	02 Finance
+		EIN:				610647538
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		101 E. MAIN STREET
+		CITY:			LOUISVILLE
+		STATE:			KY
+		BUSINESS PHONE:		5025801000
+
+	MAIL ADDRESS:	
+		STREET 1:		101 E. MAIN STREET
+		CITY:			LOUISVILLE
+		STATE:			KY
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	EXTENDICARE INC
+		DATE OF NAME CHANGE:	19740404
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	HERITAGE HOUSE OF AMERICA INC
+		DATE OF NAME CHANGE:	19671129
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>form4.xml
+<DESCRIPTION>STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-10</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000049071</issuerCik>
+        <issuerName>HUMANA INC</issuerName>
+        <issuerTradingSymbol>HUM</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001802241</rptOwnerCik>
+            <rptOwnerName>Frederick Wayne A.I.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>HUMANA INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>101 E. MAIN STREET</rptOwnerStreet2>
+            <rptOwnerCity>LOUISVILLE</rptOwnerCity>
+            <rptOwnerState>KY</rptOwnerState>
+            <rptOwnerZipCode>40202</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Humana Common</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-10</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>440</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>440.575</value>
+                    <footnoteId id="F3"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>0</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeHolding>
+            <securityTitle>
+                <value>Restricted Stock Units</value>
+                <footnoteId id="F1"/>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F1"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Humana Common</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>3174</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>3174</value>
+                    <footnoteId id="F1"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+        <derivativeHolding>
+            <securityTitle>
+                <value>Restricted Stock Units</value>
+                <footnoteId id="F2"/>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F2"/>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F2"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Humana Common</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>73</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>73</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Annual Director's fee payable in stock units which have been deferred at the election of the Reporting Person until his resignation of services as a director at which time the stock units will be payable in Humana Inc. common stock on a I-for-I basis, exempt pursuant to Rule 16(b)-3(d)(I). Includes 766 restricted stock units which represent a contingent right to receive one share of Humana Inc. common stock, exempt under Rule I 6b-3(d)(I )&amp;(3) under the Company's 2019 Amended &amp; Restated Plan.</footnote>
+        <footnote id="F2">Director's dividend payment reinvested into stock units on vested and deferred stock units, deferred in accordance with the Plan until his resignation of services as a director at which time the deferred dividend stock units will be payable in Humana Inc. common stock on a 1-for-1 basis, exempt pursuant to Rule16(b)-3(d).</footnote>
+        <footnote id="F3">All shares sold at reported price.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>Wayne A.I. Frederick</signatureName>
+        <signatureDate>2026-11-12</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,182 @@
+<SEC-DOCUMENT>0000919574-26-007776.txt : 20261113
+<SEC-HEADER>0000919574-26-007776.hdr.sgml : 20261113
+<ACCEPTANCE-DATETIME>20261113163159
+ACCESSION NUMBER:		0000919574-26-007776
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261109
+FILED AS OF DATE:		20261113
+DATE AS OF CHANGE:		20261113
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Ten31 LLC
+		CENTRAL INDEX KEY:			0002121678
+		ORGANIZATION NAME:           	
+		STATE OF INCORPORATION:			WY
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-41168
+		FILM NUMBER:		261553251
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1910 21ST AVE S
+		CITY:			NASHVILLE
+		STATE:			TN
+		ZIP:			37212
+		BUSINESS PHONE:		812-890-6451
+
+	MAIL ADDRESS:	
+		STREET 1:		1910 21ST AVE S
+		CITY:			NASHVILLE
+		STATE:			TN
+		ZIP:			37212
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Fold Holdings, Inc.
+		CENTRAL INDEX KEY:			0001889123
+		STANDARD INDUSTRIAL CLASSIFICATION:	FINANCE SERVICES [6199]
+		ORGANIZATION NAME:           	09 Crypto Assets
+		EIN:				862170416
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		2942 NORTH 24TH STREET SUITE 115, #42035
+		CITY:			PHOENIX
+		STATE:			AZ
+		ZIP:			85016
+		BUSINESS PHONE:		8663653277
+
+	MAIL ADDRESS:	
+		STREET 1:		2942 NORTH 24TH STREET SUITE 115, #42035
+		CITY:			PHOENIX
+		STATE:			AZ
+		ZIP:			85016
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	FTAC Emerald Acquisition Corp.
+		DATE OF NAME CHANGE:	20211116
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Emerald ESG Acquisition Corp
+		DATE OF NAME CHANGE:	20211019
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-09</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001889123</issuerCik>
+        <issuerName>Fold Holdings, Inc.</issuerName>
+        <issuerTradingSymbol>FLD</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002121678</rptOwnerCik>
+            <rptOwnerName>Ten31 LLC</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>1910 21ST AVE S</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>NASHVILLE</rptOwnerCity>
+            <rptOwnerState>TN</rptOwnerState>
+            <rptOwnerZipCode>37212</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>1</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-09</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>1500000</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <valueOwnedFollowingTransaction>
+                    <value>7060889</value>
+                    <footnoteId id="F2"/>
+                </valueOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>Through SATS Credit Fund LP</value>
+                    <footnoteId id="F2"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">SATS Credit Fund LP entered into a transaction with the Issuer on November 9, 2026 pursuant to which it amended and restated its Senior Unsecured Promissory Note (the &quot;A&amp;R Senior Unsecured Promissory Note&quot;) previously entered into with the Issuer on February 26, 2026. Pursuant to the A&amp;R Senior Unsecured Promissory Note, the Issuer is obligated to issue to SATS Credit Fund LP 1,500,000 shares of its Common Stock as fees for the facility under the A&amp;R Senior Unsecured Promissory Note within 15 days of the restatement date, as further discussed in Exhibit 10.5 to the Issuer's Form 10-Q filed on November 10, 2026, incorporated herein by reference.</footnote>
+        <footnote id="F2">The reported securities are owned directly by (i) SATS Credit Fund and (ii) Low Time Preference Fund II, LLC, which are private investment funds managed by Ten31 LLC (the &quot;Adviser&quot;), and may be deemed to be indirectly beneficially owned by the Adviser and Jonathan Kirkwood, the co-founder and managing member of the Adviser.</footnote>
+    </footnotes>
+
+    <remarks>The Reporting Person disclaims beneficial ownership in the securities reported on this Form 4 except to the extent of its pecuniary interest, if any, therein, and this report shall not be deemed to be an admission that such Reporting Person is the beneficial owner of such securities for purposes of Section 16 or for any other purpose.</remarks>
+
+    <ownerSignature>
+        <signatureName>Ten31 LLC, By: /s/ Jonathan Kirkwood, Jonathan Kirkwood, Co-Founder and Managing Member</signatureName>
+        <signatureDate>2026-11-13</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

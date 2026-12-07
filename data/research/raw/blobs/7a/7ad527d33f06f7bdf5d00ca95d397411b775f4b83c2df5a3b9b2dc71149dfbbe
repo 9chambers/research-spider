@@ -1,0 +1,164 @@
+<SEC-DOCUMENT>0001493152-26-047657.txt : 20261019
+<SEC-HEADER>0001493152-26-047657.hdr.sgml : 20261019
+<ACCEPTANCE-DATETIME>20261019210002
+ACCESSION NUMBER:		0001493152-26-047657
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261017
+FILED AS OF DATE:		20261019
+DATE AS OF CHANGE:		20261019
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Bernal Maya
+		CENTRAL INDEX KEY:			0002027960
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-39040
+		FILM NUMBER:		261470320
+
+	MAIL ADDRESS:	
+		STREET 1:		100 SE 2ND ST
+		STREET 2:		SUITE 3500
+		CITY:			MIAMI
+		STATE:			FL
+		ZIP:			33131
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			AST SpaceMobile, Inc.
+		CENTRAL INDEX KEY:			0001780312
+		STANDARD INDUSTRIAL CLASSIFICATION:	COMMUNICATION SERVICES, NEC [4899]
+		ORGANIZATION NAME:           	06 Technology
+		EIN:				000000000
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		MIDLAND INTL. AIR & SPACE PORT
+		STREET 2:		2901 ENTERPRISE LANE
+		CITY:			MIDLAND
+		STATE:			TX
+		ZIP:			79706
+		BUSINESS PHONE:		432-276-3966
+
+	MAIL ADDRESS:	
+		STREET 1:		MIDLAND INTL. AIR & SPACE PORT
+		STREET 2:		2901 ENTERPRISE LANE
+		CITY:			MIDLAND
+		STATE:			TX
+		ZIP:			79706
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	New Providence Acquisition Corp.
+		DATE OF NAME CHANGE:	20190620
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-17</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001780312</issuerCik>
+        <issuerName>AST SpaceMobile, Inc.</issuerName>
+        <issuerTradingSymbol>ASTS</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002027960</rptOwnerCik>
+            <rptOwnerName>Bernal Maya</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O AST SPACEMOBILE, INC., MIDLAND AIR &amp;</rptOwnerStreet1>
+            <rptOwnerStreet2>SPACE PORT, 2901 ENTERPRISE LANE</rptOwnerStreet2>
+            <rptOwnerCity>MIDLAND</rptOwnerCity>
+            <rptOwnerState>TX</rptOwnerState>
+            <rptOwnerZipCode>79706</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>Chief Accounting Officer</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Class A Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-17</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>F</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>3935</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>40.66</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>128514</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents a payment of tax liability by withholding securities incident to the vesting of Restricted Stock Units representing 10,000 shares of Class A Common Stock issued in accordance with Rule 16b-3, resulting in a net vested number of 6,065 shares.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Maya Bernal</signatureName>
+        <signatureDate>2026-10-19</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

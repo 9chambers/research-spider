@@ -1,0 +1,328 @@
+<SEC-DOCUMENT>0000897069-26-001915.txt : 20261110
+<SEC-HEADER>0000897069-26-001915.hdr.sgml : 20261110
+<ACCEPTANCE-DATETIME>20261110171954
+ACCESSION NUMBER:		0000897069-26-001915
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		2
+CONFORMED PERIOD OF REPORT:	20261110
+FILED AS OF DATE:		20261110
+DATE AS OF CHANGE:		20261110
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			BRODIN J PER
+		CENTRAL INDEX KEY:			0001184632
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-33887
+		FILM NUMBER:		261541585
+
+	MAIL ADDRESS:	
+		STREET 1:		2210 WOODLAND DRIVE
+		CITY:			MANITOWOC
+		STATE:			WI
+		ZIP:			54220
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			ORION ENERGY SYSTEMS, INC.
+		CENTRAL INDEX KEY:			0001409375
+		STANDARD INDUSTRIAL CLASSIFICATION:	ELECTRIC LIGHTING & WIRING EQUIPMENT [3640]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				391847269
+		STATE OF INCORPORATION:			WI
+		FISCAL YEAR END:			0331
+
+	BUSINESS ADDRESS:	
+		STREET 1:		2210 WOODLAND DRIVE
+		CITY:			MANITOWOC
+		STATE:			WI
+		ZIP:			54220
+		BUSINESS PHONE:		800-660-9340
+
+	MAIL ADDRESS:	
+		STREET 1:		2210 WOODLAND DRIVE
+		CITY:			MANITOWOC
+		STATE:			WI
+		ZIP:			54220
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>form4.xml
+<DESCRIPTION>FORM 4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-10</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001409375</issuerCik>
+        <issuerName>ORION ENERGY SYSTEMS, INC.</issuerName>
+        <issuerTradingSymbol>OESX</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001184632</rptOwnerCik>
+            <rptOwnerName>BRODIN J PER</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>2210 WOODLAND DRIVE</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>MANITOWOC</rptOwnerCity>
+            <rptOwnerState>WI</rptOwnerState>
+            <rptOwnerZipCode>54220</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>EVP, CFO, CAO &amp; Treasurer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-10</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>2000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>12.76</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>87263</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeHolding>
+            <securityTitle>
+                <value>Stock Options (right to buy)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>19.75</value>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2036-08-11</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>17500</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>17500</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+        <derivativeHolding>
+            <securityTitle>
+                <value>Stock Options (right to buy)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>6</value>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <footnoteId id="F3"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2035-07-17</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>12500</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>12500</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The price in Column 4 is a weighted average price. The prices actually received ranged from $12.50 to $13.25. The reporting person has provided to the issuer, and will provide to any security holder of the issuer, or the SEC staff, upon request, information regarding the number of shares sold at each price within the range for all transactions reported in this Form 4 utilizing an average weighted price.</footnote>
+        <footnote id="F2">Option to buy shares of common stock granted to the reporting person under the Orion Energy Systems, Inc. 2016 Omnibus Incentive Plan. This option was granted August 11, 2026 and becomes exercisable, if at all, in three equal increments if the average closing sale price of Orion Energy Systems, Inc.'s common stock, for five consecutive trading days during the three calendar years immediately following the date of the grant, equals or exceeds $30.00, $40.00 and $50.00, respectively, provided Mr. Brodin remains in Orion Energy Systems, Inc.'s employment until the applicable vesting date.</footnote>
+        <footnote id="F3">ption to buy shares of common stock granted to the reporting person under the Orion Energy Systems, Inc. 2016 Omnibus Incentive Plan. This option was granted July 18, 2025 and becomes exercisable, if at all, in three equal increments if the average closing sale price of Orion Energy Systems, Inc.'s common stock, for five consecutive trading days during the three calendar years immediately following the date of the grant, equals or exceeds $30.00, $40.00 and $50.00, respectively, provided Mr. Brodin remains in Orion Energy Systems, Inc.'s employment until the applicable vesting date.</footnote>
+    </footnotes>
+
+    <remarks>Exhibit 24 Power of Attorney</remarks>
+
+    <ownerSignature>
+        <signatureName>/s/ Garrett F. Bishop, Attorney-in-Fact for J. Per Brodin</signatureName>
+        <signatureDate>2026-11-10</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>EX-24
+<SEQUENCE>2
+<FILENAME>orionpoa.htm
+<DESCRIPTION>POWER OF ATTORNEY
+<TEXT>
+<!-- Created by CompSci Resources, LLC on Tue Nov 10 21:37:08 UTC 2026 --><html>
+ <head><meta content="text/html; charset=ASCII">
+  <title></title>
+ </head>
+ <body style="font-family: Times New Roman; font-size: 12pt;">
+  <div style="margin-bottom: 12pt; margin-top: 6pt; text-align: center; font-size: 11pt; font-weight: bold; text-transform: uppercase;">
+   <font>POWER OF ATTORNEY</font>
+  </div>
+  <div style="text-indent: 36pt; margin-bottom: 12pt; text-align: justify; font-size: 11pt;">
+   <font>Know all by these presents, that, for good and valuable consideration, the sufficiency and receipt of which are hereby acknowledged, the undersigned hereby constitutes and appoints Sally A. Washlow and Garrett F. Bishop, and any substitute, signing singly, the undersigned&#x2019;s true and lawful attorney-in-fact to:</font>
+  </div>
+  <div style="margin-bottom: 12pt; text-align: justify; margin-left: 36.05pt; font-size: 11pt;">
+    <div style="float: left; text-align: right;">
+     <font style="font-size: 12.0pt; min-width: -0.05pt; display: inline-block; text-align: left;">(1)</font>
+    </div>
+    <div style="margin-left: -0.05pt;">
+     <font>obtain credentials (including codes or passwords) to enable the undersigned to submit and file documents, forms and information required by Section 16(a) of the  Securities Exchange Act of 1934, as amended, and the rules thereunder (the &#x201c;Exchange Act&#x201d;) or any rule or regulation of the United States Securities and Exchange Commission (the &#x201c;SEC&#x201d;) via the Electronic Data Gathering and Retrieval (&#x201c;EDGAR&#x201d;) system, including: (i) preparing, executing in the undersigned&#x2019;s name and on the undersigned&#x2019;s behalf, and submitting to the SEC a Form ID, including amendments thereto, and any other documents necessary or appropriate to obtain such credentials and legally binding the undersigned for purpose of the Form ID or such other document; and (ii) enrolling the undersigned in EDGAR Next or any successor filing system;</font>
+    </div>
+  </div>
+  <div style="margin-bottom: 12pt; text-align: justify; margin-left: 36.05pt; font-size: 11pt; clear: both;">
+    <div style="float: left; text-align: right;">
+     <font style="font-size: 12.0pt; min-width: -0.05pt; display: inline-block; text-align: left;">(2)</font>
+    </div>
+    <div style="margin-left: -0.05pt;">
+     <font>act as an account administrator for the undersigned&#x2019;s EDGAR account, including: (i) appointing, removing and replacing account administrators, technical administrators, account users, and delegated entities&#x37e; (ii) maintaining the security of the undersigned&#x2019;s EDGAR account&#x37e; including modification of access codes&#x37e; (iii) maintaining, modifying and certifying the accuracy of information on the undersigned&#x2019;s EDGAR account dashboard&#x37e; and (iv) taking any other actions contemplated by Rule 10 of Regulation S-T&#x37e;</font>
+    </div>
+  </div>
+  <div style="margin-bottom: 12pt; text-align: justify; margin-left: 36.05pt; font-size: 11pt; clear: both;">
+    <div style="float: left; text-align: right;">
+     <font style="font-size: 12.0pt; min-width: -0.05pt; display: inline-block; text-align: left;">(3)</font>
+    </div>
+    <div style="margin-left: -0.05pt;">
+     <font>cause Orion Energy Systems, Inc., a Wisconsin corporation (the &#x201c;Company&#x201d;), to accept a delegation of authority from the undersigned&#x2019;s EDGAR account administrators and authorize the Company&#x2019;s EDGAR account administrators pursuant to that delegated entity designation to appoint, remove or replace users for the undersigned&#x2019;s EDGAR account&#x37e;</font>
+    </div>
+  </div>
+  <div style="margin-bottom: 12pt; text-align: justify; margin-left: 36.05pt; font-size: 11pt; clear: both;">
+    <div style="float: left; text-align: right;">
+     <font style="font-size: 12.0pt; min-width: -0.05pt; display: inline-block; text-align: left;">(4)</font>
+    </div>
+    <div style="margin-left: -0.05pt;">
+     <font>execute for and on behalf of the undersigned (in accordance with Section 16(a) of the Exchange Act), in the undersigned&#x2019;s capacity as an officer and/or director of the Company, any and all Forms 3, 4 and/or 5, and any amendments thereto, that are necessary or advisable for the undersigned to file under Section 16(a) (collectively, &#x201c;Documents&#x201d;);</font>
+    </div>
+  </div>
+  <div style="margin-bottom: 12pt; text-align: justify; margin-left: 36.05pt; font-size: 11pt; clear: both;">
+    <div style="float: left; text-align: right;">
+     <font style="font-size: 12.0pt; min-width: -0.05pt; display: inline-block; text-align: left;">(5)</font>
+    </div>
+    <div style="margin-left: -0.05pt;">
+     <font>do and perform any and all acts for and on behalf of the undersigned that may be necessary or desirable to complete and execute any such Documents and timely file such Documents with the United States Securities and Exchange Commission and any stock exchange or similar authority; and</font>
+    </div>
+  </div>
+  <div style="margin-bottom: 12pt; text-align: justify; margin-left: 36.05pt; font-size: 11pt; clear: both;">
+    <div style="float: left; text-align: right;">
+     <font style="font-size: 12.0pt; min-width: -0.05pt; display: inline-block; text-align: left;">(6)</font>
+    </div>
+    <div style="margin-left: -0.05pt;">
+     <font>take any other action of any type whatsoever in connection with the foregoing which, in the opinion of such attorney-in-fact, may be of benefit to, in the best interest of, or legally required by, the undersigned, it being understood that the documents executed by such attorney-in-fact on behalf of the undersigned pursuant to this Power of Attorney shall be in such form and shall contain such terms and conditions as such attorney-in-fact may approve in such attorney-in-fact&#x2019;s discretion.</font>
+    </div>
+  </div>
+  <div style="text-indent: 36pt; margin-bottom: 12pt; text-align: justify; font-size: 11pt; clear: both;">
+   <font>The undersigned hereby grants to each such attorney-in-fact full power and authority to do and perform any and every act and thing whatsoever requisite, necessary or proper to be done in the exercise of any of the rights and powers herein granted, as fully to all intents and purposes as the undersigned might or could do if personally present, with full power of substitution or revocation, hereby ratifying and confirming all that each such attorney-in-fact (or such attorney-in-fact&#x2019;s substitute or substitutes) shall lawfully do or cause to be done by virtue of this power of attorney and the rights and powers herein granted.&#xa0;&#xa0;The undersigned acknowledges that each attorney-in-fact, in serving in such capacity at the request of the undersigned, is not assuming, nor is such attorney-in-fact&#x2019;s substitute or substitutes or the Company assuming, any of the undersigned&#x2019;s responsibilities to comply with the Exchange Act.&#xa0;&#xa0;The undersigned agrees to defend and hold harmless each attorney-in-fact (and such attorney-in-fact&#x2019;s substitute or substitutes) from and against any and all loss, damage or liability that such attorney-in-fact may sustain as a result of any action taken in good faith hereunder.</font>
+  </div>
+  <div style="text-indent: 36pt; margin-bottom: 12pt; text-align: justify; font-size: 11pt;">
+   <font>This Power of Attorney revokes any power of attorney previously executed by the undersigned with respect to the foregoing subject matter.&#xa0;&#xa0;This Power of Attorney shall remain in full force and effect until the undersigned is no longer required to file Documents with respect to the undersigned&#x2019;s holdings of and transactions in securities issued by the Company, unless earlier revoked by the undersigned in a signed writing delivered to each of the foregoing attorneys-in-fact.</font>
+  </div>
+  <div class="footer" style="page-break-after: always;">
+    <div>&#xa0;
+    </div>
+    <div style="text-align: center;">
+     <font>1</font>
+    </div>
+    <div style="font-family: Arial; font-size: 8pt;">&#xa0;
+    </div>
+    <hr>
+
+  </div>
+  <div style="text-indent: 36pt; margin-bottom: 24pt; text-align: justify; font-size: 11pt;">
+   <font style="font-weight: bold;">IN WITNESS WHEREOF</font><font>, the undersigned has caused this Power of Attorney to be executed as of this 12</font><sup>th</sup><font>&#xa0;day of August, 2026.</font>
+  </div>
+  <div style="text-indent: 216pt;">
+   <font style="font-size: 11.0pt; text-decoration: underline;">/s/ J. Per Brodin</font>
+  </div>
+  <div style="text-indent: 216pt; margin-bottom: 12pt;">
+   <font style="font-size: 11.0pt;">J. Per Brodin</font>
+  </div>
+  <div style="margin-bottom: 12pt; font-size: 11pt;">&#xa0;
+  </div>
+  <div class="footer" style="page-break-after: always;">
+    <div>&#xa0;
+    </div>
+    <div style="text-align: center;">
+     <font>2</font>
+    </div>
+    <div style="font-family: Arial; font-size: 8pt;">&#xa0;
+    </div>
+  </div>
+ </body></html>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

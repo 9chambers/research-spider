@@ -1,0 +1,241 @@
+<SEC-DOCUMENT>0001757533-26-000018.txt : 20261028
+<SEC-HEADER>0001757533-26-000018.hdr.sgml : 20261028
+<ACCEPTANCE-DATETIME>20261028163014
+ACCESSION NUMBER:		0001757533-26-000018
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261026
+FILED AS OF DATE:		20261028
+DATE AS OF CHANGE:		20261028
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			REICIN ALISE
+		CENTRAL INDEX KEY:			0001757533
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-38537
+		FILM NUMBER:		261496170
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O TECTONIC THERAPEUTIC, INC.
+		STREET 2:		490 ARSENAL WAY, SUITE 200
+		CITY:			WATERTOWN
+		STATE:			MA
+		ZIP:			02472
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Tectonic Therapeutic, Inc.
+		CENTRAL INDEX KEY:			0001681087
+		STANDARD INDUSTRIAL CLASSIFICATION:	BIOLOGICAL PRODUCTS (NO DIAGNOSTIC SUBSTANCES) [2836]
+		ORGANIZATION NAME:           	03 Life Sciences
+		EIN:				810710585
+		STATE OF INCORPORATION:			NY
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		490 ARSENAL WAY
+		STREET 2:		SUITE 200
+		CITY:			WATERTOWN
+		STATE:			MA
+		BUSINESS PHONE:		(339) 666-3320
+
+	MAIL ADDRESS:	
+		STREET 1:		490 ARSENAL WAY
+		STREET 2:		SUITE 200
+		CITY:			WATERTOWN
+		STATE:			MA
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	AVROBIO, Inc.
+		DATE OF NAME CHANGE:	20180131
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	AvroBio, Inc.
+		DATE OF NAME CHANGE:	20160729
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>form4-10282026_041002.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-26</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001681087</issuerCik>
+        <issuerName>Tectonic Therapeutic, Inc.</issuerName>
+        <issuerTradingSymbol>TECX</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001757533</rptOwnerCik>
+            <rptOwnerName>REICIN ALISE</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O TECTONIC THERAPEUTIC, INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>490 ARSENAL WAY, SUITE 200</rptOwnerStreet2>
+            <rptOwnerCity>WATERTOWN</rptOwnerCity>
+            <rptOwnerState>MA</rptOwnerState>
+            <rptOwnerZipCode>02472</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>Chief Executive Officer</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-26</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>M</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>10000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>2.38</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>319078</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value></value>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>127030</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Trust</value>
+                    <footnoteId id="F1"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Employee Stock Option (Right to Buy)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>2.38</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-26</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>M</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>10000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <footnoteId id="F3"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2031-06-27</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>10000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>12957</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value></value>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">These shares are held by the Reicin-Boiarsky Family Trust (the &quot;Trust&quot;). The Reporting Person's spouse is a co-trustee of the Trust. Accordingly, the Reporting Person may be deemed to have shared voting and dispositive power over the securities held by the Trust. The Reporting Person disclaims beneficial ownership of the shares held by the Trust except to the extent of her pecuniary interest therein, and this report shall not be deemed an admission that the Reporting Person is the beneficial owner of these securities for purposes of Section 16 or for any other purpose.</footnote>
+        <footnote id="F2">The shares subject to the option vested as follows: (i) 4,079 shares on June 30, 2024; (ii) 4,078 shares on July 31, 2024, (iii) 4,078 shares on August 31, 2024, (iv) 4,079 shares on September 30, 2024, (v) 4,078 shares on October 31, 2024, (vi) 1,297 shares on November 30, 2024, (vii) 4,078 shares on January 31, 2025, (viii) 4,078 shares on February 28, 2025 and (iv) 4,078 shares on March 31, 2025, subject to the Reporting Person's continued service to the Issuer on each such vesting date.</footnote>
+        <footnote id="F3">Received in exchange for a stock option to acquire 63,478 shares of common stock pursuant to that certain merger, as more fully described on the Reporting Person's Form 4 filed with the Securities and Exchange Commission on June 24, 2024. https://www.sec.gov/Archives/edgar/data/1681087/000141588924017952/xslF345X05/form4-06242024_080648.xml</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Daniel Lochner, Attorney-in-Fact</signatureName>
+        <signatureDate>2026-10-28</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

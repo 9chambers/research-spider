@@ -1,0 +1,137 @@
+<SEC-DOCUMENT>0001969223-26-001180.txt : 20261112
+<SEC-HEADER>0001969223-26-001180.hdr.sgml : 20261112
+<ACCEPTANCE-DATETIME>20261112172128
+ACCESSION NUMBER:		0001969223-26-001180
+CONFORMED SUBMISSION TYPE:	144
+PUBLIC DOCUMENT COUNT:		1
+FILED AS OF DATE:		20261112
+DATE AS OF CHANGE:		20261112
+
+SUBJECT COMPANY:	
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			ACME UNITED CORP
+		CENTRAL INDEX KEY:			0000002098
+		STANDARD INDUSTRIAL CLASSIFICATION:	CUTLERY, HANDTOOLS & GENERAL HARDWARE [3420]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				060236700
+		STATE OF INCORPORATION:			CT
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		144
+		SEC ACT:		1933 Act
+		SEC FILE NUMBER:	001-07698
+		FILM NUMBER:		261548166
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1 WATERVIEW DRIVE
+		CITY:			SHELTON
+		STATE:			CT
+		ZIP:			06484
+		BUSINESS PHONE:		203-254-6060
+
+	MAIL ADDRESS:	
+		STREET 1:		1 WATERVIEW DRIVE
+		CITY:			SHELTON
+		STATE:			CT
+		ZIP:			06484
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	ACME SHEAR CO
+		DATE OF NAME CHANGE:	19710713
+
+REPORTING-OWNER:	
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Davidson Rex Lynn
+		CENTRAL INDEX KEY:			0001361783
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		144
+
+	MAIL ADDRESS:	
+		STREET 1:		70 BATTERY PLACE #620
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10280
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>144
+<SEQUENCE>1
+<FILENAME>primary_doc.xml
+<TEXT>
+<XML>
+<?xml version="1.0" encoding="UTF-8"?><edgarSubmission xmlns="http://www.sec.gov/edgar/ownership" xmlns:com="http://www.sec.gov/edgar/common">
+  <headerData>
+    <submissionType>144</submissionType>
+    <filerInfo>
+      <filer>
+        <filerCredentials>
+          <cik>0001361783</cik>
+          <ccc>XXXXXXXX</ccc>
+        </filerCredentials>
+      </filer>
+      <liveTestFlag>LIVE</liveTestFlag>
+
+
+
+    </filerInfo>
+  </headerData>
+  <formData>
+    <issuerInfo>
+      <issuerCik>0000002098</issuerCik>
+      <issuerName>Acme United Corporation</issuerName>
+      <secFileNumber>001-07698</secFileNumber>
+      <issuerAddress>
+        <com:street1>1 WATERVIEW DRIVE</com:street1>
+        <com:city>SHELTON</com:city>
+        <com:stateOrCountry>CT</com:stateOrCountry>
+        <com:zipCode>06484</com:zipCode>
+      </issuerAddress>
+      <issuerContactPhone>203-254-6060</issuerContactPhone>
+      <nameOfPersonForWhoseAccountTheSecuritiesAreToBeSold>Rex Davidson</nameOfPersonForWhoseAccountTheSecuritiesAreToBeSold>
+      <relationshipsToIssuer>
+        <relationshipToIssuer>Director</relationshipToIssuer>
+      </relationshipsToIssuer>
+    </issuerInfo>
+    <securitiesInformation>
+      <securitiesClassTitle>Common Stock</securitiesClassTitle>
+      <brokerOrMarketmakerDetails>
+        <name>UBS Financial Services Inc</name>
+        <address>
+          <com:street1>1000 Harbor Blvd</com:street1>
+          <com:street2>3rd Floor</com:street2>
+          <com:city>Weehawken</com:city>
+          <com:stateOrCountry>NJ</com:stateOrCountry>
+          <com:zipCode>07086</com:zipCode>
+        </address>
+      </brokerOrMarketmakerDetails>
+      <noOfUnitsSold>6199</noOfUnitsSold>
+      <aggregateMarketValue>435479.75</aggregateMarketValue>
+      <noOfUnitsOutstanding>3967745</noOfUnitsOutstanding>
+      <approxSaleDate>11/12/2026</approxSaleDate>
+      <securitiesExchangeName>NYSE</securitiesExchangeName>
+    </securitiesInformation>
+    <securitiesToBeSold>
+      <securitiesClassTitle>Common Stock</securitiesClassTitle>
+      <acquiredDate>11/04/2026</acquiredDate>
+      <natureOfAcquisitionTransaction>Stock Grant</natureOfAcquisitionTransaction>
+      <nameOfPersonfromWhomAcquired>Acme United Corporation</nameOfPersonfromWhomAcquired>
+      <isGiftTransaction>N</isGiftTransaction>
+      <amountOfSecuritiesAcquired>6199</amountOfSecuritiesAcquired>
+      <paymentDate>11/04/2026</paymentDate>
+      <natureOfPayment>Stock Grant</natureOfPayment>
+    </securitiesToBeSold>
+    <nothingToReportFlagOnSecuritiesSoldInPast3Months>Y</nothingToReportFlagOnSecuritiesSoldInPast3Months>
+    <noticeSignature>
+      <noticeDate>11/12/2026</noticeDate>
+      <signature>/s/JOSEPH  CASSIDY, for UBS Financial Services Inc, as attorney-in-fact for Rex Davidson</signature>
+    </noticeSignature>
+  </formData>
+</edgarSubmission>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

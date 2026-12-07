@@ -1,0 +1,173 @@
+<SEC-DOCUMENT>0001510281-26-000462.txt : 20261120
+<SEC-HEADER>0001510281-26-000462.hdr.sgml : 20261120
+<ACCEPTANCE-DATETIME>20261120171203
+ACCESSION NUMBER:		0001510281-26-000462
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261119
+FILED AS OF DATE:		20261120
+DATE AS OF CHANGE:		20261120
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Saba Capital Management, L.P.
+		CENTRAL INDEX KEY:			0001510281
+		ORGANIZATION NAME:           	
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	811-02409
+		FILM NUMBER:		261580151
+
+	BUSINESS ADDRESS:	
+		STREET 1:		405 LEXINGTON AVENUE
+		STREET 2:		58TH FLOOR
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10174
+		BUSINESS PHONE:		212-542-4635
+
+	MAIL ADDRESS:	
+		STREET 1:		405 LEXINGTON AVENUE
+		STREET 2:		58TH FLOOR
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10174
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			MEXICO FUND INC
+		CENTRAL INDEX KEY:			0000065433
+		ORGANIZATION NAME:           	
+		EIN:				133069854
+		STATE OF INCORPORATION:			MD
+		FISCAL YEAR END:			1031
+
+	BUSINESS ADDRESS:	
+		STREET 1:		6700 ALEXANDER BELL DRIVE, SUITE 200
+		CITY:			COLUMBIA
+		STATE:			MD
+		ZIP:			21046
+		BUSINESS PHONE:		202-261-7941
+
+	MAIL ADDRESS:	
+		STREET 1:		77 ARISTOTELES STREET 3RD FLOOR
+		CITY:			POLANCO D F
+		STATE:			O5
+		ZIP:			11560
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>primary_doc.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-19</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0000065433</issuerCik>
+        <issuerName>MEXICO FUND INC</issuerName>
+        <issuerTradingSymbol>MXF</issuerTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001510281</rptOwnerCik>
+            <rptOwnerName>Saba Capital Management, L.P.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>405 LEXINGTON AVENUE</rptOwnerStreet1>
+            <rptOwnerStreet2>58TH FLOOR</rptOwnerStreet2>
+            <rptOwnerCity>NEW YORK</rptOwnerCity>
+            <rptOwnerState>NY</rptOwnerState>
+            <rptOwnerZipCode>10174</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>1</isTenPercentOwner>
+            <isOther>0</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-19</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness>
+                <value></value>
+            </transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>12889</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>20.06</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>2637221</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>_</value>
+                    <footnoteId id="F1"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The securities reported herein are held by funds and/or accounts for which Saba Capital Management, L.P. serves as investment manager. Mr. Boaz R. Weinstein serves as the managing member of Saba Capital Management GP, LLC, the general partner of Saba Capital Management, L.P.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>Saba Capital Management, L.P. By: David Han</signatureName>
+        <signatureDate>2026-11-20</signatureDate>
+    </ownerSignature>
+
+    <ownerSignature>
+        <signatureName>Boaz Weinstein</signatureName>
+        <signatureDate>2026-11-20</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,166 @@
+<SEC-DOCUMENT>0001683168-26-008387.txt : 20261106
+<SEC-HEADER>0001683168-26-008387.hdr.sgml : 20261106
+<ACCEPTANCE-DATETIME>20261106170002
+ACCESSION NUMBER:		0001683168-26-008387
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261104
+FILED AS OF DATE:		20261106
+DATE AS OF CHANGE:		20261106
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Carter Peter W
+		CENTRAL INDEX KEY:			0001647706
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-05424
+		FILM NUMBER:		261532816
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O DELTA AIR LINES, INC.
+		STREET 2:		P.O. BOX 20574, DEPT. 981
+		CITY:			ATLANTA
+		STATE:			GA
+		ZIP:			30320
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			DELTA AIR LINES, INC.
+		CENTRAL INDEX KEY:			0000027904
+		STANDARD INDUSTRIAL CLASSIFICATION:	AIR TRANSPORTATION, SCHEDULED [4512]
+		ORGANIZATION NAME:           	01 Energy & Transportation
+		EIN:				580218548
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		HARTSFIELD-JACKSON ATLANTA INTL AIRPORT
+		STREET 2:		1030 DELTA BOULEVARD
+		CITY:			ATLANTA
+		STATE:			GA
+		ZIP:			30354-1989
+		BUSINESS PHONE:		4047152191
+
+	MAIL ADDRESS:	
+		STREET 1:		1030 DELTA BOULEVARD
+		CITY:			ATLANTA
+		STATE:			GA
+		ZIP:			30354-1989
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	DELTA AIR LINES INC /DE/
+		DATE OF NAME CHANGE:	19920703
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	DELTA AIR CORP
+		DATE OF NAME CHANGE:	19660908
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-04</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0000027904</issuerCik>
+        <issuerName>DELTA AIR LINES, INC.</issuerName>
+        <issuerTradingSymbol>DAL</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001647706</rptOwnerCik>
+            <rptOwnerName>Carter Peter W</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O DELTA AIR LINES, INC., DEPT. 981</rptOwnerStreet1>
+            <rptOwnerStreet2>1030 DELTA BLVD.</rptOwnerStreet2>
+            <rptOwnerCity>ATLANTA</rptOwnerCity>
+            <rptOwnerState>GA</rptOwnerState>
+            <rptOwnerZipCode>30354</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>President</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-04</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>44950</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>89.287</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>379754</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The price reported in column 4 is a weighted average price. The reported shares were sold in multiple transactions through a broker-dealer at prices ranging from $89.220 to $89.365 per share, inclusive. The Reporting Person undertakes to provide, upon request, details regarding the number of shares sold at each separate price to the Staff of the Securities and Exchange Commission, Delta Air Lines, Inc., or a security holder of Delta Air Lines, Inc.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Alan T. Rosselot, as attorney-in-fact for Peter W. Carter</signatureName>
+        <signatureDate>2026-11-06</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,178 @@
+<SEC-DOCUMENT>0002166516-26-000004.txt : 20261125
+<SEC-HEADER>0002166516-26-000004.hdr.sgml : 20261125
+<ACCEPTANCE-DATETIME>20261125173451
+ACCESSION NUMBER:		0002166516-26-000004
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261120
+FILED AS OF DATE:		20261125
+DATE AS OF CHANGE:		20261125
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Wilcoxen Lauren Michelle
+		CENTRAL INDEX KEY:			0002166516
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-49908
+		FILM NUMBER:		261602234
+
+	MAIL ADDRESS:	
+		STREET 1:		1034 SECRETARIAT CT
+		CITY:			CHAPEL HILL
+		STATE:			NC
+		ZIP:			27516
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			CytoDyn Inc.
+		CENTRAL INDEX KEY:			0001175680
+		STANDARD INDUSTRIAL CLASSIFICATION:	PHARMACEUTICAL PREPARATIONS [2834]
+		ORGANIZATION NAME:           	03 Life Sciences
+		EIN:				753056237
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0531
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1111 MAIN STREET, SUITE 660
+		CITY:			VANCOUVER
+		STATE:			WA
+		ZIP:			98660
+		BUSINESS PHONE:		360-980-8524
+
+	MAIL ADDRESS:	
+		STREET 1:		1111 MAIN STREET, SUITE 660
+		CITY:			VANCOUVER
+		STATE:			WA
+		ZIP:			98660
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	CYTODYN INC
+		DATE OF NAME CHANGE:	20031114
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	REXRAY CORP
+		DATE OF NAME CHANGE:	20020617
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-20</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001175680</issuerCik>
+        <issuerName>CytoDyn Inc.</issuerName>
+        <issuerTradingSymbol>CYDY</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002166516</rptOwnerCik>
+            <rptOwnerName>Wilcoxen Lauren Michelle</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>1111 MAIN STREET, SUITE 660</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>VANCOUVER</rptOwnerCity>
+            <rptOwnerState>WA</rptOwnerState>
+            <rptOwnerZipCode>98660</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>Chief Operating Officer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Non-qualified stock option (right to buy)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>0.22</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-20</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>4500000</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2036-11-20</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>4500000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>4500000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">This grant was approved by the Company's Compensation Committee effective November 20, 2026, pursuant to the Issuer's 2012 Equity Incentive Plan (the &quot;Plan&quot;).</footnote>
+        <footnote id="F2">1,125,000 shares will vest on November 20, 2027, and the balance will vest in equal monthly installments at the conclusion of each month of Continuous Service (as the term is defined in the Plan) from December 2027 through November 2030.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Tyler Blok, attorney-in-fact for Lauren Michelle Wilcoxen</signatureName>
+        <signatureDate>2026-11-25</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

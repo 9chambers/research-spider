@@ -1,0 +1,321 @@
+<SEC-DOCUMENT>0001437749-26-034861.txt : 20261104
+<SEC-HEADER>0001437749-26-034861.hdr.sgml : 20261104
+<ACCEPTANCE-DATETIME>20261104141240
+ACCESSION NUMBER:		0001437749-26-034861
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		2
+CONFORMED PERIOD OF REPORT:	20261102
+FILED AS OF DATE:		20261104
+DATE AS OF CHANGE:		20261104
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Oliver Lawrence T.
+		CENTRAL INDEX KEY:			0001801438
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-26591
+		FILM NUMBER:		261521381
+
+	MAIL ADDRESS:	
+		STREET 1:		P. O. BOX 13007
+		CITY:			ROANOKE
+		STATE:			VA
+		ZIP:			24030
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			RGC RESOURCES INC
+		CENTRAL INDEX KEY:			0001069533
+		STANDARD INDUSTRIAL CLASSIFICATION:	NATURAL GAS TRANSMISSION & DISTRIBUTION [4923]
+		ORGANIZATION NAME:           	01 Energy & Transportation
+		EIN:				541909697
+		STATE OF INCORPORATION:			VA
+		FISCAL YEAR END:			0930
+
+	BUSINESS ADDRESS:	
+		STREET 1:		519 KIMBALLAVENUE N.E.
+		CITY:			ROANOKE
+		STATE:			VA
+		ZIP:			24016
+		BUSINESS PHONE:		5407774427
+
+	MAIL ADDRESS:	
+		STREET 1:		519 KIMBALL AVENUE N.E.
+		CITY:			ROANOKE
+		STATE:			VA
+		ZIP:			24016
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>rdgdoc.xml
+<DESCRIPTION>FORM 4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-02</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001069533</issuerCik>
+        <issuerName>RGC RESOURCES INC</issuerName>
+        <issuerTradingSymbol>RGCO</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001801438</rptOwnerCik>
+            <rptOwnerName>Oliver Lawrence T.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>P. O. BOX 13007</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>ROANOKE</rptOwnerCity>
+            <rptOwnerState>VA</rptOwnerState>
+            <rptOwnerZipCode>24030</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isOfficer>1</isOfficer>
+            <officerTitle>Senior VP and Secretary</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-02</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>8.681</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>23.04</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>30252.245</value>
+                    <footnoteId id="F2"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeHolding>
+            <securityTitle>
+                <value>Employee Stock Options</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>27.8700</value>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <value>2020-10-01</value>
+            </exerciseDate>
+            <expirationDate>
+                <value>2030-04-01</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>0</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>5000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+        <derivativeHolding>
+            <securityTitle>
+                <value>Employee Stock Options</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>22.9300</value>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <value>2021-11-26</value>
+            </exerciseDate>
+            <expirationDate>
+                <value>2031-05-26</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>0</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>3000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+        <derivativeHolding>
+            <securityTitle>
+                <value>Employee Stock Options</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>19.9000</value>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <value>2023-01-25</value>
+            </exerciseDate>
+            <expirationDate>
+                <value>2032-07-25</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>0</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>1000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+        <derivativeHolding>
+            <securityTitle>
+                <value>Employee Stock Options</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>16.6200</value>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <value>2024-04-18</value>
+            </exerciseDate>
+            <expirationDate>
+                <value>2033-10-18</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>0</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>5000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Purchases made with optional cash contribution pursuant to the RGC Resources, Inc. Dividend Reinvestment and Stock Purchase Plan.</footnote>
+        <footnote id="F2">Includes 19.815 shares purchased 11/02/2026 through dividends reinvested in the RGC Resources, Inc. Dividend Reinvestment and Stock Purchase Plan and 58.298 restricted shares purchased 11/02/2026 through dividends reinvested in the RGC Resources, Inc. Restricted Stock Plan.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Lawrence T. Oliver by Timothy J. Mulvaney, POA dated 02/05/2024</signatureName>
+        <signatureDate>2026-11-04</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>EX-24
+<SEQUENCE>2
+<FILENAME>poa-oliver0224.txt
+<TEXT>
+RGC RESOURCES, INC
+
+POWER OF ATTORNEY
+
+THE UNDERSIGNED DIRECTOR of RGC Resources, Inc. hereby makes, constitutes
+and appoints Timothy J. Mulvaney, Paul W. Nester, C. Brooke Miles
+or any one of them, as his true and lawful attorney-in-fact to sign, for
+him or her and in his or her name, place and stead, and to cause to be
+filed with the Securities and Exchange Commission, any form, report, or
+other document and any amendment or supplement thereto, which is required
+to be filed or which such attorney-in-fact deems should be filed under Section
+16 of the Securities Exchange Act of 1934, as amended, and the regulations
+promulgated thereunder, as amended, and to do all other things necessary to
+accomplish the foregoing; and hereby grants to such attorney-in-fact full power
+of substitution and revocation and hereby confirmed and ratifying all that
+such attorney-in-fact or his or her substitute may do by virtue hereof.
+
+IN WITNESS WHEREOF, I have hereunto set my hand this 5th day of February, 2024.
+
+/s/Lawrence T. Oliver
+Lawrence T. Oliver
+
+Sworn to and subscribed in my presence by
+Lawrence T. Oliver this 5th day of February, 2024.
+
+/s/Mary E. Martin, REG #8002034
+Mary E. Martin
+Notary Public
+
+Commonwealth of Virginia, City of Roanoke
+My Commission Expires 02/28/2026
+
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

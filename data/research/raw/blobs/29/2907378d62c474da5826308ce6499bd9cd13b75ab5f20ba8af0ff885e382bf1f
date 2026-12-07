@@ -1,0 +1,164 @@
+<SEC-DOCUMENT>0001193125-26-455582.txt : 20261110
+<SEC-HEADER>0001193125-26-455582.hdr.sgml : 20261110
+<ACCEPTANCE-DATETIME>20261110163015
+ACCESSION NUMBER:		0001193125-26-455582
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261030
+FILED AS OF DATE:		20261110
+DATE AS OF CHANGE:		20261110
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			J.P. Morgan Investment Management Inc.
+		CENTRAL INDEX KEY:			0001363391
+		ORGANIZATION NAME:           	
+		STATE OF INCORPORATION:			NY
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	811-23832
+		FILM NUMBER:		261540906
+
+	BUSINESS ADDRESS:	
+		STREET 1:		270 PARK AVENUE
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10017
+		BUSINESS PHONE:		212-270-6000
+
+	MAIL ADDRESS:	
+		STREET 1:		270 PARK AVENUE
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10017
+
+	FORMER NAME:	
+		FORMER CONFORMED NAME:	J.P.Morgan Investment Management, Inc.
+		DATE OF NAME CHANGE:	20060518
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			JPMorgan Private Markets Fund
+		CENTRAL INDEX KEY:			0001940499
+		ORGANIZATION NAME:           	
+		EIN:				000000000
+
+	BUSINESS ADDRESS:	
+		STREET 1:		277 PARK AVE.
+		STREET 2:		21ST FLOOR
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10172
+		BUSINESS PHONE:		(212) 648-2828
+
+	MAIL ADDRESS:	
+		STREET 1:		277 PARK AVE.
+		STREET 2:		21ST FLOOR
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10172
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-30</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001940499</issuerCik>
+        <issuerName>JPMorgan Private Markets Fund</issuerName>
+        <issuerTradingSymbol>NONE</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001363391</rptOwnerCik>
+            <rptOwnerName>J.P. Morgan Investment Management Inc.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>390 MADISON AVENUE</rptOwnerStreet1>
+            <rptOwnerStreet2>FLOOR 31</rptOwnerStreet2>
+            <rptOwnerCity>NEW YORK</rptOwnerCity>
+            <rptOwnerState>NY</rptOwnerState>
+            <rptOwnerZipCode>10017</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>true</isOther>
+            <otherText>Investment Adviser</otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Class I Common Shares</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-30</value>
+                <footnoteId id="F1"/>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>592834.66</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>19.072</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>0</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">On September 14, 2026, Reporting Person's agreement to tender Class I Common Shares to the Issuer was accepted. On October 30, 2026, the number of shares being sold by the Reporting Person was fixed when the price per share was determined by the Issuer, following the determination of the Issuer's net asset value as of September 30, 2026.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Tyler Jayroe, Managing Director, on behalf of J.P. Morgan Investment Management Inc.</signatureName>
+        <signatureDate>2026-11-10</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

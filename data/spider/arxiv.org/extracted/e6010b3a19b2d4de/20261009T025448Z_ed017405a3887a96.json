@@ -1,0 +1,220 @@
+{
+ "url": "https://arxiv.org/abs/2610.04040",
+ "final_url": "https://arxiv.org/abs/2610.04040",
+ "status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "kind": "html",
+ "retrieved_at": "2026-10-09T02:54:48+00:00",
+ "request_id": "ed017405a3887a96",
+ "sha256": "3cbbe71afed9e45ed53c77f3710874cc4ad699ea2a5ce9a7a5c19bf1cb757a97",
+ "size": 42791,
+ "title": "[2610.04040] Agent Policy-Value Audit: Separating Transition Composition from Event Selection in Financial LLM Agents",
+ "headings": [
+  {
+   "level": "h1",
+   "text": "Computer Science > Artificial Intelligence"
+  },
+  {
+   "level": "h1",
+   "text": "Title:Agent Policy-Value Audit: Separating Transition Composition from Event Selection in Financial LLM Agents"
+  },
+  {
+   "level": "h2",
+   "text": "Submission history"
+  },
+  {
+   "level": "h2",
+   "text": "Access Paper:"
+  },
+  {
+   "level": "h3",
+   "text": "Current browse context:"
+  },
+  {
+   "level": "h3",
+   "text": "References & Citations"
+  },
+  {
+   "level": "h2",
+   "text": "BibTeX formatted citation"
+  },
+  {
+   "level": "h3",
+   "text": "Bookmark"
+  },
+  {
+   "level": "h1",
+   "text": "Bibliographic and Citation Tools"
+  },
+  {
+   "level": "h1",
+   "text": "Code, Data and Media Associated with this Article"
+  },
+  {
+   "level": "h1",
+   "text": "Demos"
+  },
+  {
+   "level": "h1",
+   "text": "Recommenders and Search Tools"
+  },
+  {
+   "level": "h1",
+   "text": "arXivLabs: experimental projects with community collaborators"
+  }
+ ],
+ "meta": {
+  "viewport": "width=device-width, initial-scale=1",
+  "msapplication-tilecolor": "#da532c",
+  "theme-color": "#ffffff",
+  "description": "Abstract page for arXiv paper 2610.04040: Agent Policy-Value Audit: Separating Transition Composition from Event Selection in Financial LLM Agents",
+  "og:type": "website",
+  "og:site_name": "arXiv.org",
+  "og:title": "Agent Policy-Value Audit: Separating Transition Composition from Event Selection in Financial LLM Agents",
+  "og:url": "https://arxiv.org/abs/2610.04040v1",
+  "og:image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+  "og:image:secure_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+  "og:image:width": "1200",
+  "og:image:height": "700",
+  "og:image:alt": "arXiv logo",
+  "og:description": "Financial LLM agents are often evaluated by comparing their end-to-end returns with those of a baseline and testing the paired difference against zero. This measures whether deploying the agent changes realized performance, but it does not isolate event-selection skill. An agent that frequently changes positions from flat to long can earn a positive paired return from an upward-drifting event pool even when it selects events at random. We propose the Agent Policy-Value Audit, which holds fixed the observed count of each ordered action-change type and randomly reassigns them across eligible events. The average payoff from these reassignments is the composition benchmark; the difference between observed deployment value and this benchmark is selection value. In semi-synthetic benchmarks based on real earnings-event returns, a zero-centered paired test falsely attributes passive exposure to selection skill in $11.6\\%$ of no-skill replications, while the transition-matched audit reduces th",
+  "twitter:site": "@arxiv",
+  "twitter:card": "summary",
+  "twitter:title": "Agent Policy-Value Audit: Separating Transition Composition from...",
+  "twitter:description": "Financial LLM agents are often evaluated by comparing their end-to-end returns with those of a baseline and testing the paired difference against zero. This measures whether deploying the agent...",
+  "twitter:image": "https://static.arxiv.org/icons/twitter/arxiv-logo-twitter-square.png",
+  "twitter:image:alt": "arXiv logo",
+  "citation_title": "Agent Policy-Value Audit: Separating Transition Composition from Event Selection in Financial LLM Agents",
+  "citation_author": "Jin, Wei",
+  "citation_date": "2026/10/02",
+  "citation_online_date": "2026/10/02",
+  "citation_pdf_url": "https://arxiv.org/pdf/2610.04040",
+  "citation_arxiv_id": "2610.04040",
+  "citation_abstract": "Financial LLM agents are often evaluated by comparing their end-to-end returns with those of a baseline and testing the paired difference against zero. This measures whether deploying the agent changes realized performance, but it does not isolate event-selection skill. An agent that frequently changes positions from flat to long can earn a positive paired return from an upward-drifting event pool even when it selects events at random. We propose the Agent Policy-Value Audit, which holds fixed the observed count of each ordered action-change type and randomly reassigns them across eligible events. The average payoff from these reassignments is the composition benchmark; the difference between observed deployment value and this benchmark is selection value. In semi-synthetic benchmarks based on real earnings-event returns, a zero-centered paired test falsely attributes passive exposure to selection skill in $11.6\\%$ of no-skill replications, while the transition-matched audit reduces th"
+ },
+ "canonical": "https://arxiv.org/abs/2610.04040",
+ "links": [
+  "#content",
+  "https://arxiv.org/IgnoreMe",
+  "https://arxiv.org/",
+  "https://arxiv.org/search",
+  "https://arxiv.org/user/create",
+  "https://info.arxiv.org/about/donate.html",
+  "https://arxiv.org/login",
+  "https://arxiv.org/search/advanced",
+  "https://arxiv.org/search/cs?searchtype=author&query=Mingyang",
+  "https://arxiv.org/search/cs?searchtype=author&query=Chen",
+  "https://arxiv.org/search/cs?searchtype=author&query=Yida",
+  "https://arxiv.org/search/cs?searchtype=author&query=Huiwen",
+  "https://arxiv.org/search/cs?searchtype=author&query=Chen",
+  "https://arxiv.org/search/cs?searchtype=author&query=Lu,+Y",
+  "https://arxiv.org/search/cs?searchtype=author&query=Jin,+W",
+  "/pdf/2610.04040",
+  "https://arxiv.org/html/2610.04040v1",
+  "https://arxiv.org/abs/2610.04040",
+  "https://arxiv.org/abs/2610.04040v1",
+  "https://doi.org/10.48550/arXiv.2610.04040",
+  "/show-email/5f73d4d8/2610.04040",
+  "/pdf/2610.04040",
+  "https://arxiv.org/html/2610.04040v1",
+  "/src/2610.04040",
+  "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "/prevnext?id=2610.04040&function=prev&context=cs.AI",
+  "/prevnext?id=2610.04040&function=next&context=cs.AI",
+  "/list/cs.AI/new",
+  "/list/cs.AI/recent",
+  "/list/cs.AI/2026-10",
+  "/abs/2610.04040?context=cs",
+  "/abs/2610.04040?context=q-fin",
+  "/abs/2610.04040?context=q-fin.TR",
+  "https://ui.adsabs.harvard.edu/abs/arXiv:2610.04040",
+  "https://scholar.google.com/scholar_lookup?arxiv_id=2610.04040",
+  "https://api.semanticscholar.org/arXiv:2610.04040",
+  "http://www.bibsonomy.org/BibtexHandler?requTask=upload&url=https://arxiv.org/abs/2610.04040&description=Agent Policy-Value Audit: Separating Transition Composition from Event Selection in Financial LLM Agents",
+  "https://reddit.com/submit?url=https://arxiv.org/abs/2610.04040&title=Agent Policy-Value Audit: Separating Transition Composition from Event Selection in Financial LLM Agents",
+  "https://info.arxiv.org/labs/showcase.html#arxiv-bibliographic-explorer",
+  "https://www.connectedpapers.com/about",
+  "https://www.litmaps.co/",
+  "https://www.scite.ai/",
+  "https://alphaxiv.org/",
+  "https://www.catalyzex.com",
+  "https://dagshub.com/",
+  "http://gotit.pub/faq",
+  "https://huggingface.co/huggingface",
+  "https://sciencecast.org/welcome",
+  "https://replicate.com/docs/arxiv/about",
+  "https://huggingface.co/docs/hub/spaces",
+  "https://txyz.ai",
+  "https://influencemap.cmlab.dev/",
+  "https://core.ac.uk/services/recommender",
+  "https://info.arxiv.org/labs/index.html",
+  "/auth/show-endorsers/2610.04040",
+  "javascript:setMathjaxCookie()",
+  "https://info.arxiv.org/help/mathjax.html",
+  "https://info.arxiv.org/about/ourmembers.html",
+  "https://info.arxiv.org/about",
+  "https://info.arxiv.org/help",
+  "https://info.arxiv.org/help/contact.html",
+  "https://info.arxiv.org/help/subscribe",
+  "https://info.arxiv.org/help/license/index.html",
+  "https://info.arxiv.org/help/policies/privacy_policy.html",
+  "https://info.arxiv.org/help/web_accessibility.html",
+  "https://status.arxiv.org",
+  "https://www.simonsfoundation.org/",
+  "https://www.sfi.org.bm/",
+  "https://www.schmidtsciences.org/"
+ ],
+ "text": "Computer Science > Artificial Intelligence [Submitted on 2 Oct 2026] Title:Agent Policy-Value Audit: Separating Transition Composition from Event Selection in Financial LLM Agents Authors:Mingyang (Alex)Chen, Yida (Andrew)Xu, Huiwen (Aurora)Chen, Yiming Lu, Wei Jin View a PDF of the paper titled Agent Policy-Value Audit: Separating Transition Composition from Event Selection in Financial LLM Agents, by Mingyang (Alex) Chen and 4 other authors View PDF HTML (experimental) Abstract:Financial LLM agents are often evaluated by comparing their end-to-end returns with those of a baseline and testing the paired difference against zero. This measures whether deploying the agent changes realized performance, but it does not isolate event-selection skill. An agent that frequently changes positions from flat to long can earn a positive paired return from an upward-drifting event pool even when it selects events at random. We propose the Agent Policy-Value Audit, which holds fixed the observed count of each ordered action-change type and randomly reassigns them across eligible events. The average payoff from these reassignments is the composition benchmark; the difference between observed deployment value and this benchmark is selection value. In semi-synthetic benchmarks based on real earnings-event returns, a zero-centered paired test falsely attributes passive exposure to selection skill in $11.6\\%$ of no-skill replications, while the transition-matched audit reduces this rate to $5.3\\%$. Applied retrospectively to 723 earnings events at 44 U.S. consumer-facing firms, the audit decomposes the agent's gross deployment value of $+15.2$ bps/event into a $+25.8$ composition benchmark and a $-10.6$ selection value. The agent does not detectably outperform matched random assignments. Financial-agent evaluations should report deployment value separately from event-selection value. Subjects: Artificial Intelligence (cs.AI); Trading and Market Microstructure (q-fin.TR) Cite as: arXiv:2610.04040 [cs.AI] (or arXiv:2610.04040v1 [cs.AI] for this version) https://doi.org/10.48550/arXiv.2610.04040 arXiv-issued DOI via DataCite (pending registration) Submission history From: Yiming Lu [view email] [v1] Fri, 2 Oct 2026 20:46:34 UTC (123 KB) Full-text links: Access Paper: View a PDF of the paper titled Agent Policy-Value Audit: Separating Transition Composition from Event Selection in Financial LLM Agents, by Mingyang (Alex) Chen and 4 other authors View PDF HTML (experimental) TeX Source view license Current browse context: cs.AI < prev | next > new | recent | 2026-10 Change to browse by: cs q-fin q-fin.TR References & Citations Google Scholar Semantic Scholar Loading... Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer (What is the Explorer?) Connected Papers Toggle Connected Papers (What is Connected Papers?) Litmaps Toggle Litmaps (What is Litmaps?) scite.ai Toggle scite Smart Citations (What are Smart Citations?) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv (What is alphaXiv?) Links to Code Toggle CatalyzeX Code Finder for Papers (What is CatalyzeX?) DagsHub Toggle DagsHub (What is DagsHub?) GotitPub Toggle Gotit.pub (What is GotitPub?) Huggingface Toggle Hugging Face (What is Huggingface?) ScienceCast Toggle ScienceCast (What is ScienceCast?) Demos Demos Replicate Toggle Replicate (What is Replicate?) Spaces Toggle Hugging Face Spaces (What is Spaces?) Spaces Toggle TXYZ.AI (What is TXYZ.AI?) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower (What are Influence Flowers?) Core recommender toggle CORE Recommender (What is CORE?) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs. Which authors of this paper are endorsers? | Disable MathJax (What is MathJax?)",
+ "main_text": "Computer Science > Artificial Intelligence [Submitted on 2 Oct 2026] Title:Agent Policy-Value Audit: Separating Transition Composition from Event Selection in Financial LLM Agents Authors:Mingyang (Alex)Chen, Yida (Andrew)Xu, Huiwen (Aurora)Chen, Yiming Lu, Wei Jin View a PDF of the paper titled Agent Policy-Value Audit: Separating Transition Composition from Event Selection in Financial LLM Agents, by Mingyang (Alex) Chen and 4 other authors View PDF HTML (experimental) Abstract:Financial LLM agents are often evaluated by comparing their end-to-end returns with those of a baseline and testing the paired difference against zero. This measures whether deploying the agent changes realized performance, but it does not isolate event-selection skill. An agent that frequently changes positions from flat to long can earn a positive paired return from an upward-drifting event pool even when it selects events at random. We propose the Agent Policy-Value Audit, which holds fixed the observed count of each ordered action-change type and randomly reassigns them across eligible events. The average payoff from these reassignments is the composition benchmark; the difference between observed deployment value and this benchmark is selection value. In semi-synthetic benchmarks based on real earnings-event returns, a zero-centered paired test falsely attributes passive exposure to selection skill in $11.6\\%$ of no-skill replications, while the transition-matched audit reduces this rate to $5.3\\%$. Applied retrospectively to 723 earnings events at 44 U.S. consumer-facing firms, the audit decomposes the agent's gross deployment value of $+15.2$ bps/event into a $+25.8$ composition benchmark and a $-10.6$ selection value. The agent does not detectably outperform matched random assignments. Financial-agent evaluations should report deployment value separately from event-selection value. Subjects: Artificial Intelligence (cs.AI); Trading and Market Microstructure (q-fin.TR) Cite as: arXiv:2610.04040 [cs.AI] (or arXiv:2610.04040v1 [cs.AI] for this version) https://doi.org/10.48550/arXiv.2610.04040 arXiv-issued DOI via DataCite (pending registration) Submission history From: Yiming Lu [view email] [v1] Fri, 2 Oct 2026 20:46:34 UTC (123 KB) Full-text links: Access Paper: View a PDF of the paper titled Agent Policy-Value Audit: Separating Transition Composition from Event Selection in Financial LLM Agents, by Mingyang (Alex) Chen and 4 other authors View PDF HTML (experimental) TeX Source view license Current browse context: cs.AI < prev | next > new | recent | 2026-10 Change to browse by: cs q-fin q-fin.TR References & Citations Google Scholar Semantic Scholar Loading... Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer (What is the Explorer?) Connected Papers Toggle Connected Papers (What is Connected Papers?) Litmaps Toggle Litmaps (What is Litmaps?) scite.ai Toggle scite Smart Citations (What are Smart Citations?) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv (What is alphaXiv?) Links to Code Toggle CatalyzeX Code Finder for Papers (What is CatalyzeX?) DagsHub Toggle DagsHub (What is DagsHub?) GotitPub Toggle Gotit.pub (What is GotitPub?) Huggingface Toggle Hugging Face (What is Huggingface?) ScienceCast Toggle ScienceCast (What is ScienceCast?) Demos Demos Replicate Toggle Replicate (What is Replicate?) Spaces Toggle Hugging Face Spaces (What is Spaces?) Spaces Toggle TXYZ.AI (What is TXYZ.AI?) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower (What are Influence Flowers?) Core recommender toggle CORE Recommender (What is CORE?) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs. Which authors of this paper are endorsers? | Disable MathJax (What is MathJax?)",
+ "structured": {
+  "json_ld": [],
+  "open_graph": {
+   "og:type": "website",
+   "og:site_name": "arXiv.org",
+   "og:title": "Agent Policy-Value Audit: Separating Transition Composition from Event Selection in Financial LLM Agents",
+   "og:url": "https://arxiv.org/abs/2610.04040v1",
+   "og:image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "og:image:secure_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "og:image:width": "1200",
+   "og:image:height": "700",
+   "og:image:alt": "arXiv logo",
+   "og:description": "Financial LLM agents are often evaluated by comparing their end-to-end returns with those of a baseline and testing the paired difference against zero. This measures whether deploying the agent changes realized performance, but it does not isolate event-selection skill. An agent that frequently changes positions from flat to long can earn a positive paired return from an upward-drifting event pool even when it selects events at random. We propose the Agent Policy-Value Audit, which holds fixed the observed count of each ordered action-change type and randomly reassigns them across eligible events. The average payoff from these reassignments is the composition benchmark; the difference between observed deployment value and this benchmark is selection value. In semi-synthetic benchmarks based on real earnings-event returns, a zero-centered paired test falsely attributes passive exposure to selection skill in $11.6\\%$ of no-skill replications, while the transition-matched audit reduces th",
+   "twitter:site": "@arxiv",
+   "twitter:card": "summary",
+   "twitter:title": "Agent Policy-Value Audit: Separating Transition Composition from...",
+   "twitter:description": "Financial LLM agents are often evaluated by comparing their end-to-end returns with those of a baseline and testing the paired difference against zero. This measures whether deploying the agent...",
+   "twitter:image": "https://static.arxiv.org/icons/twitter/arxiv-logo-twitter-square.png",
+   "twitter:image:alt": "arXiv logo"
+  },
+  "microdata": []
+ },
+ "tables": [
+  {
+   "caption": null,
+   "header": null,
+   "rows": [
+    [
+     "Subjects:",
+     "Artificial Intelligence (cs.AI); Trading and Market Microstructure (q-fin.TR)"
+    ],
+    [
+     "Cite as:",
+     "arXiv:2610.04040 [cs.AI]"
+    ],
+    [
+     null,
+     "(or arXiv:2610.04040v1 [cs.AI] for this version)"
+    ],
+    [
+     null,
+     "https://doi.org/10.48550/arXiv.2610.04040 Focus to learn more arXiv-issued DOI via DataCite (pending registration)"
+    ]
+   ]
+  }
+ ],
+ "simhash": "3e7d64b58854ed9e",
+ "pii": {},
+ "pii_redacted": false,
+ "near_duplicate_of": null,
+ "raw_file": "raw/e6010b3a19b2d4de/20261009T025448Z_3cbbe71afed9.html"
+}

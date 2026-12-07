@@ -1,0 +1,225 @@
+<SEC-DOCUMENT>0001213900-26-121280.txt : 20261117
+<SEC-HEADER>0001213900-26-121280.hdr.sgml : 20261117
+<ACCEPTANCE-DATETIME>20261117135920
+ACCESSION NUMBER:		0001213900-26-121280
+CONFORMED SUBMISSION TYPE:	4/A
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20260929
+FILED AS OF DATE:		20261117
+DATE AS OF CHANGE:		20261117
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Airhart Steven
+		CENTRAL INDEX KEY:			0002080750
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4/A
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-56406
+		FILM NUMBER:		261565261
+
+	MAIL ADDRESS:	
+		STREET 1:		2001 ADDISON STREET
+		STREET 2:		SUITE 300
+		CITY:			BERKELEY
+		STATE:			CA
+		ZIP:			94704
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Deep Isolation Nuclear, Inc.
+		CENTRAL INDEX KEY:			0001918080
+		STANDARD INDUSTRIAL CLASSIFICATION:	REFUSE SYSTEMS [4953]
+		ORGANIZATION NAME:           	01 Energy & Transportation
+		EIN:				874225965
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		5717 LEGACY DRIVE, SUITE 250
+		STREET 2:		OFFICE 2079
+		CITY:			PIANO
+		STATE:			TX
+		ZIP:			75024
+		BUSINESS PHONE:		561 464 2841
+
+	MAIL ADDRESS:	
+		STREET 1:		1761 GEORGE WASHINGTON WAY
+		STREET 2:		#362
+		CITY:			RICHLAND
+		STATE:			WA
+		ZIP:			99354
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Aspen-1 Acquisition Inc.
+		DATE OF NAME CHANGE:	20220317
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4/A
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4/A</documentType>
+
+    <periodOfReport>2026-09-29</periodOfReport>
+
+    <dateOfOriginalSubmission>2026-10-08</dateOfOriginalSubmission>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001918080</issuerCik>
+        <issuerName>Deep Isolation Nuclear, Inc.</issuerName>
+        <issuerTradingSymbol>DBHL</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002080750</rptOwnerCik>
+            <rptOwnerName>Airhart Steven</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O DEEP ISOLATION NUCLEAR, INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>5717 LEGACY DRIVE, STE 250, OFFICE 2079</rptOwnerStreet2>
+            <rptOwnerCity>PLANO</rptOwnerCity>
+            <rptOwnerState>TX</rptOwnerState>
+            <rptOwnerZipCode>75024</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>President-FES</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+                <footnoteId id="F1"/>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-09-29</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>20000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>412200</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Stock Option (right to buy)</value>
+                <footnoteId id="F2"/>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>3.5</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-09-29</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>32110</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2036-09-29</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>32110</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>32110</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents a grant of restricted stock units (&quot;RSUs&quot;) to the Reporting Person pursuant to the Deep Isolation Nuclear, Inc. 2025 Equity Incentive Plan. Each RSU represents a contingent right to receive one share of common stock upon vesting. The RSUs shall vest as follows: 5,000 RSUs on each of September 29, 2027, September 29, 2028, September 29, 2029 and September 29, 2030, subject to the Reporting Person's continued service through each vesting date.</footnote>
+        <footnote id="F2">Represents a grant of incentive stock option pursuant to the Deep Isolation Nuclear, Inc. 2025 Equity Incentive Plan. The option shall vest as follows: 8,028 option shares on September 29, 2027 and the remaining option shares equally in 36 monthly installments thereafter through September 29, 2030, in each case subject to the Reporting Person's continued service through each vesting date.</footnote>
+    </footnotes>
+
+    <remarks>1. The original Form 4, filed on October 8, 2026 (the &quot;Original Form 4&quot;), inadvertently listed the incorrect date of the Earliest Transaction and the Transaction Dates in Table I and II of the Original Form 4. This amendment to the Original Form 4 is being filed solely to correct those dates. All other information reported in the Original Form 4 remains the same.</remarks>
+
+    <ownerSignature>
+        <signatureName>/s/ Steven Airhart</signatureName>
+        <signatureDate>2026-11-17</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

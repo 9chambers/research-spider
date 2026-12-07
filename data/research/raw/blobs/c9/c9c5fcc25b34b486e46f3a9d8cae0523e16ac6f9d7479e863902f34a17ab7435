@@ -1,0 +1,167 @@
+<SEC-DOCUMENT>0001213900-26-115335.txt : 20261103
+<SEC-HEADER>0001213900-26-115335.hdr.sgml : 20261103
+<ACCEPTANCE-DATETIME>20261103125301
+ACCESSION NUMBER:		0001213900-26-115335
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20260415
+FILED AS OF DATE:		20261103
+DATE AS OF CHANGE:		20261103
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Yates Clayton Clopton
+		CENTRAL INDEX KEY:			0002000242
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-56589
+		FILM NUMBER:		261515803
+
+	MAIL ADDRESS:	
+		STREET 1:		1550 OPELIKA RD UNIT 6
+		CITY:			AUBURN
+		STATE:			AL
+		ZIP:			36830
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Genvor Inc
+		CENTRAL INDEX KEY:			0001792941
+		STANDARD INDUSTRIAL CLASSIFICATION:	AGRICULTURE PRODUCTION - CROPS [0100]
+		ORGANIZATION NAME:           	08 Industrial Applications and Services
+		EIN:				832054746
+		STATE OF INCORPORATION:			NV
+		FISCAL YEAR END:			0930
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1550 W HORIZON RIDGE PKWY
+		STREET 2:		STE R #3040
+		CITY:			HENDERSON
+		STATE:			NV
+		ZIP:			89012
+		BUSINESS PHONE:		715.903.6473
+
+	MAIL ADDRESS:	
+		STREET 1:		1550 W HORIZON RIDGE PKWY
+		STREET 2:		STE R #3040
+		CITY:			HENDERSON
+		STATE:			NV
+		ZIP:			89012
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Allure Worldwide, Inc.
+		DATE OF NAME CHANGE:	20191031
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-04-15</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001792941</issuerCik>
+        <issuerName>Genvor Inc</issuerName>
+        <issuerTradingSymbol>GNVR</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002000242</rptOwnerCik>
+            <rptOwnerName>Yates Clayton Clopton</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>1550 W HORIZON RIDGE PKWY</rptOwnerStreet1>
+            <rptOwnerStreet2>STE R #3040</rptOwnerStreet2>
+            <rptOwnerCity>HENDERSON</rptOwnerCity>
+            <rptOwnerState>NV</rptOwnerState>
+            <rptOwnerZipCode>89012</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>1</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-04-15</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>200000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.50</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>600000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>ACT Holdings, LLC</value>
+                    <footnoteId id="F2"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Shares issued upon Dr. Yates' conversion of $100,000 in outstanding payables owed by the Company to Dr. Yates, pursuant to his scientific advisor agreement with the Company and the Company's restructured compensation package previously approved by the Company, which permits Dr. Yates to convert amounts due to him into Company common stock.</footnote>
+        <footnote id="F2">Dr. Yates has voting and dispositive power with respect to shares held in the name of ACT Holdings, LLC, and is therefore deemed to be beneficial owner of shares held in its name.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Dr. Clayton Yates</signatureName>
+        <signatureDate>2026-11-03</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

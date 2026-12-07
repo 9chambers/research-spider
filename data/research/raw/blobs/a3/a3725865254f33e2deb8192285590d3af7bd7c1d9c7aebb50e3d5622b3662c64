@@ -1,0 +1,164 @@
+<SEC-DOCUMENT>0001995565-26-000004.txt : 20261125
+<SEC-HEADER>0001995565-26-000004.hdr.sgml : 20261125
+<ACCEPTANCE-DATETIME>20261125114227
+ACCESSION NUMBER:		0001995565-26-000004
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261120
+FILED AS OF DATE:		20261125
+DATE AS OF CHANGE:		20261125
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Capralos Spyridon
+		CENTRAL INDEX KEY:			0001995565
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-33869
+		FILM NUMBER:		261597121
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O STAR BULK MANAGEMENT INC
+		STREET 2:		40 AG KONSTANTINOU STR
+		CITY:			MAROUSI
+		STATE:			J3
+		ZIP:			15124
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Star Bulk Carriers Corp.
+		CENTRAL INDEX KEY:			0001386716
+		STANDARD INDUSTRIAL CLASSIFICATION:	DEEP SEA FOREIGN TRANSPORTATION OF FREIGHT [4412]
+		ORGANIZATION NAME:           	01 Energy & Transportation
+		EIN:				000000000
+		STATE OF INCORPORATION:			1T
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		C/O STAR BULK MANAGEMENT INC.
+		STREET 2:		40 AGIOU KONSTANTINOU STR, MAROUSSI
+		CITY:			ATHENS
+		PROVINCE COUNTRY:   	J3
+		ZIP:			14124
+		BUSINESS PHONE:		011-30-210-617-8400
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		C/O STAR BULK MANAGEMENT INC.
+		STREET 2:		40 AGIOU KONSTANTINOU STR, MAROUSSI
+		CITY:			ATHENS
+		PROVINCE COUNTRY:   	J3
+		ZIP:			14124
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>primary_doc.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-20</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001386716</issuerCik>
+        <issuerName>Star Bulk Carriers Corp.</issuerName>
+        <issuerTradingSymbol>SBLK</issuerTradingSymbol>
+        <issuerForeignTradingSymbol>SBLK</issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001995565</rptOwnerCik>
+            <rptOwnerName>Capralos Spyridon</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O STAR BULK MANAGEMENT INC</rptOwnerStreet1>
+            <rptOwnerStreet2>40 AG KONSTANTINOU STR</rptOwnerStreet2>
+            <rptOwnerCity>MAROUSI</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory></rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>J3</rptOwnerCountry>
+            <rptOwnerZipCode>15124</rptOwnerZipCode>
+            <rptOwnerStateDescription>GREECE</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common shares, par value $0.01 per share</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-20</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness>
+                <value></value>
+            </transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>1000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>25.59</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>246456</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Acquired 1,000 shares through EURONEXT ATHENS  at a purchase price of 23.48 EURO per share or at the  equivalent  USD price of $25.59 per share</footnote>
+    </footnotes>
+
+    <remarks>Acquisition of 1,000 SBLK shares on 11/20/2026 - through EURONEXT ATHENS- at a purchase price of 23.48 EURO per share or, converted in USD, $25.59 per share</remarks>
+
+    <ownerSignature>
+        <signatureName>Spyridon Capralos</signatureName>
+        <signatureDate>2026-11-25</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

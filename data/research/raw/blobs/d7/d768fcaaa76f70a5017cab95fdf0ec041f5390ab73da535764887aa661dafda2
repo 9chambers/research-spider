@@ -1,0 +1,180 @@
+<SEC-DOCUMENT>0001140536-26-000270.txt : 20261119
+<SEC-HEADER>0001140536-26-000270.hdr.sgml : 20261119
+<ACCEPTANCE-DATETIME>20261119160401
+ACCESSION NUMBER:		0001140536-26-000270
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261117
+FILED AS OF DATE:		20261119
+DATE AS OF CHANGE:		20261119
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Krasner Andrew Jay
+		CENTRAL INDEX KEY:			0001881781
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-16503
+		FILM NUMBER:		261574758
+
+	MAIL ADDRESS:	
+		STREET 1:		1450 BRICKELL AVENUE
+		STREET 2:		SUITE 1600
+		CITY:			MIAMI
+		STATE:			FL
+		ZIP:			33131
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			WILLIS TOWERS WATSON PLC
+		CENTRAL INDEX KEY:			0001140536
+		STANDARD INDUSTRIAL CLASSIFICATION:	INSURANCE AGENTS BROKERS & SERVICES [6411]
+		ORGANIZATION NAME:           	02 Finance
+		EIN:				000000000
+		STATE OF INCORPORATION:			L2
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		C/O WILLIS GROUP LIMITED
+		STREET 2:		51 LIME STREET
+		CITY:			LONDON ENGLAND
+		STATE:			X0
+		ZIP:			EC3M 7DQ
+		BUSINESS PHONE:		44-20-3124-6000
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O WILLIS GROUP LIMITED
+		STREET 2:		51 LIME STREET
+		CITY:			LONDON ENGLAND
+		STATE:			X0
+		ZIP:			EC3M 7DQ
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	WILLIS GROUP HOLDINGS PLC
+		DATE OF NAME CHANGE:	20100104
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	WILLIS GROUP HOLDINGS LTD
+		DATE OF NAME CHANGE:	20010514
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>form4.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-17</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001140536</issuerCik>
+        <issuerName>WILLIS TOWERS WATSON PLC</issuerName>
+        <issuerTradingSymbol>WTW</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001881781</rptOwnerCik>
+            <rptOwnerName>Krasner Andrew Jay</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O WILLIS GROUP LIMITED</rptOwnerStreet1>
+            <rptOwnerStreet2>51 LIME STREET</rptOwnerStreet2>
+            <rptOwnerCity>LONDON</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory></rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>X0</rptOwnerCountry>
+            <rptOwnerZipCode>EC3M 7DQ</rptOwnerZipCode>
+            <rptOwnerStateDescription>UNITED KINGDOM</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isOfficer>1</isOfficer>
+            <officerTitle>Chief Financial Officer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Restricted Share Unit</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-17</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>21.5973</value>
+                    <footnoteId id="F2"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F1"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Ordinary Shares, nominal value $0.000304635 per share</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>21.5973</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>795.9154</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Vested shares under the Willis Towers Watson Non-Qualified Stable Value Excess Plan for U.S. Employees settle for Ordinary Shares, nominal value $0.000304635 per share, on a 1:1 basis on the first business day of the month on which the NASDAQ Stock Market is open for business following the earlier of (i) the date that is 6 months after the reporting person's separation from service and (ii) the date that is 30 days after the reporting person's death.</footnote>
+        <footnote id="F2">Includes restricted share units credited to the participant's account by the Company pursuant to the Willis Towers Watson Non-Qualified Stable Value Excess Plan for U.S. Employees (the &quot;Plan&quot;) accrual formula, net of the units acquired pursuant to the participant's contribution under the Plan.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Andrew Krasner by Gary Pang, Attorney-in-Fact (power of attorney previously filed)</signatureName>
+        <signatureDate>2026-11-19</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

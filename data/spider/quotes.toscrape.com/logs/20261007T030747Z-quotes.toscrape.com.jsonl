@@ -1,0 +1,10 @@
+{"t": "2026-10-07T03:07:47+00:00", "kind": "START", "url": "https://quotes.toscrape.com/", "detail": "crawl 20261007T030747Z-quotes.toscrape.com depth=1 max_pages=6"}
+{"t": "2026-10-07T03:07:47+00:00", "kind": "ROBOTS", "url": "https://quotes.toscrape.com/robots.txt", "detail": "missing (404): allow all"}
+{"t": "2026-10-07T03:07:48+00:00", "kind": "SAVED", "url": "https://quotes.toscrape.com/", "detail": "200 11KB UNCHANGED \"Quotes to Scrape\""}
+{"t": "2026-10-07T03:07:49+00:00", "kind": "SAVED", "url": "https://quotes.toscrape.com/login", "detail": "200 2KB CHANGED \"Quotes to Scrape\""}
+{"t": "2026-10-07T03:07:50+00:00", "kind": "REDIRECT", "url": "https://quotes.toscrape.com/author/Albert-Einstein", "detail": "308 -> http://quotes.toscrape.com/author/Albert-Einstein/"}
+{"t": "2026-10-07T03:07:51+00:00", "kind": "SAVED", "url": "https://quotes.toscrape.com/author/Albert-Einstein", "detail": "200 5KB UNCHANGED \"Quotes to Scrape\""}
+{"t": "2026-10-07T03:07:52+00:00", "kind": "SAVED", "url": "https://quotes.toscrape.com/tag/change/page/1/", "detail": "200 4KB UNCHANGED \"Quotes to Scrape\""}
+{"t": "2026-10-07T03:07:53+00:00", "kind": "SAVED", "url": "https://quotes.toscrape.com/tag/deep-thoughts/page/1/", "detail": "200 4KB UNCHANGED \"Quotes to Scrape\""}
+{"t": "2026-10-07T03:07:54+00:00", "kind": "SAVED", "url": "https://quotes.toscrape.com/tag/thinking/page/1/", "detail": "200 5KB UNCHANGED \"Quotes to Scrape\""}
+{"t": "2026-10-07T03:07:54+00:00", "kind": "END", "url": "https://quotes.toscrape.com/", "detail": "limit-reached: limit: max pages"}

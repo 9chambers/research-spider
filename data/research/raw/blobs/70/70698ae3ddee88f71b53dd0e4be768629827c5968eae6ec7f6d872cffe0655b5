@@ -1,0 +1,164 @@
+<SEC-DOCUMENT>0001193125-26-469371.txt : 20261120
+<SEC-HEADER>0001193125-26-469371.hdr.sgml : 20261120
+<ACCEPTANCE-DATETIME>20261120083950
+ACCESSION NUMBER:		0001193125-26-469371
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261118
+FILED AS OF DATE:		20261120
+DATE AS OF CHANGE:		20261120
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Oaksmith Scott E
+		CENTRAL INDEX KEY:			0001375380
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-13393
+		FILM NUMBER:		261576757
+
+	MAIL ADDRESS:	
+		STREET 1:		1 CHOICE HOTELS CIRCLE
+		CITY:			ROCKVILLE
+		STATE:			MD
+		ZIP:			20850
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			CHOICE HOTELS INTERNATIONAL INC /DE
+		CENTRAL INDEX KEY:			0001046311
+		STANDARD INDUSTRIAL CLASSIFICATION:	HOTELS & MOTELS [7011]
+		ORGANIZATION NAME:           	05 Real Estate & Construction
+		EIN:				521209792
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		915 MEETING STREET
+		STREET 2:		SUITE 600
+		CITY:			NORTH BETHESDA
+		STATE:			MD
+		ZIP:			20852
+		BUSINESS PHONE:		3015925000
+
+	MAIL ADDRESS:	
+		STREET 1:		915 MEETING STREET
+		STREET 2:		SUITE 600
+		CITY:			NORTH BETHESDA
+		STATE:			MD
+		ZIP:			20852
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	CHOICE HOTELS FRANCHISING INC
+		DATE OF NAME CHANGE:	19971118
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	CHOICE HOTELS INTERNATIONAL INC/
+		DATE OF NAME CHANGE:	19971022
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-18</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001046311</issuerCik>
+        <issuerName>CHOICE HOTELS INTERNATIONAL INC /DE</issuerName>
+        <issuerTradingSymbol>CHH</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001375380</rptOwnerCik>
+            <rptOwnerName>Oaksmith Scott E</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>915 MEETING STREET</rptOwnerStreet1>
+            <rptOwnerStreet2>SUITE 600</rptOwnerStreet2>
+            <rptOwnerCity>NORTH BETHESDA</rptOwnerCity>
+            <rptOwnerState>MD</rptOwnerState>
+            <rptOwnerZipCode>20852</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>SVP, Chief Financial Officer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>true</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-18</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>3547</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>125.18</value>
+                    <footnoteId id="F2"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>27625</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">This transaction was made pursuant to a 10b5-1 trading plan adopted by the Reporting Person on March 12, 2026.</footnote>
+        <footnote id="F2">Weighted average price, as these shares were sold in multiple transactions at prices ranging from $125.00 to $125.29, inclusive. The reporting person undertakes to provide to the issuer, any security holder of the issuer, or the staff of the Securities and Exchange Commission, upon request, additional information regarding the number of shares sold at each separate price within the range set forth in this footnote.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>Sharon Houle Randall, Attorney In Fact</signatureName>
+        <signatureDate>2026-11-20</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

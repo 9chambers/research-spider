@@ -1,0 +1,185 @@
+<SEC-DOCUMENT>0001193125-26-453796.txt : 20261109
+<SEC-HEADER>0001193125-26-453796.hdr.sgml : 20261109
+<ACCEPTANCE-DATETIME>20261109170003
+ACCESSION NUMBER:		0001193125-26-453796
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261105
+FILED AS OF DATE:		20261109
+DATE AS OF CHANGE:		20261109
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Dayton Judd
+		CENTRAL INDEX KEY:			0001643192
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-35647
+		FILM NUMBER:		261536808
+
+	MAIL ADDRESS:	
+		STREET 1:		878 S. DENTON TAP RD.
+		STREET 2:		SUITE 220
+		CITY:			COPPELL
+		STATE:			TX
+		ZIP:			75019
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Lifevantage Corp
+		CENTRAL INDEX KEY:			0000849146
+		STANDARD INDUSTRIAL CLASSIFICATION:	PHARMACEUTICAL PREPARATIONS [2834]
+		ORGANIZATION NAME:           	03 Life Sciences
+		EIN:				900224471
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		3300 TRIUMPH BLVD
+		STREET 2:		SUITE 700
+		CITY:			LEHI
+		STATE:			UT
+		ZIP:			84043
+		BUSINESS PHONE:		801-432-9000
+
+	MAIL ADDRESS:	
+		STREET 1:		3300 TRIUMPH BLVD
+		STREET 2:		SUITE 700
+		CITY:			LEHI
+		STATE:			UT
+		ZIP:			84043
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	LIFELINE THERAPEUTICS, INC.
+		DATE OF NAME CHANGE:	20041019
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	YAAK RIVER RESOURCES INC
+		DATE OF NAME CHANGE:	19920703
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	ANDRAPLEX CORP
+		DATE OF NAME CHANGE:	19920406
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-05</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000849146</issuerCik>
+        <issuerName>Lifevantage Corp</issuerName>
+        <issuerTradingSymbol>LFVN</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001643192</rptOwnerCik>
+            <rptOwnerName>Dayton Judd</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>3300 TRIUMPH BLVD, SUITE 700</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>LEHI</rptOwnerCity>
+            <rptOwnerState>UT</rptOwnerState>
+            <rptOwnerZipCode>84043</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-05</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>17888</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>5.87</value>
+                    <footnoteId id="F2"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>98247</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>749325</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>by Sudbury Capital Fund, LP</value>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">These shares were granted to the reporting person pursuant to the issuer's outside director compensation program and will vest in a single installment on November 5, 2027, subject to the reporting person's continuous service to the issuer through such date.</footnote>
+        <footnote id="F2">The price reported in Column 4 is equal to the weighted average closing price of the issuer's common stock for the ten trading days ending the day before the date of the grant.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Dayton Judd</signatureName>
+        <signatureDate>2026-11-09</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,207 @@
+<SEC-DOCUMENT>0001493152-26-052313.txt : 20261116
+<SEC-HEADER>0001493152-26-052313.hdr.sgml : 20261116
+<ACCEPTANCE-DATETIME>20261116160022
+ACCESSION NUMBER:		0001493152-26-052313
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261113
+FILED AS OF DATE:		20261116
+DATE AS OF CHANGE:		20261116
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Rivard Bill John
+		CENTRAL INDEX KEY:			0001980183
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-38834
+		FILM NUMBER:		261560180
+
+	MAIL ADDRESS:	
+		STREET 1:		3401 NORTH THANKSGIVING WAY,
+		STREET 2:		SUITE 240
+		CITY:			LEHI
+		STATE:			UT
+		ZIP:			84043
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			TON Strategy Co
+		CENTRAL INDEX KEY:			0001566610
+		STANDARD INDUSTRIAL CLASSIFICATION:	FINANCE SERVICES [6199]
+		ORGANIZATION NAME:           	09 Crypto Assets
+		EIN:				461669753
+		STATE OF INCORPORATION:			NV
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		2300 WEST SAHARA AVENUE
+		STREET 2:		SUITE 800
+		CITY:			LAS VEGAS
+		STATE:			NV
+		ZIP:			89102
+		BUSINESS PHONE:		855-250-2300
+
+	MAIL ADDRESS:	
+		STREET 1:		2300 WEST SAHARA AVENUE
+		STREET 2:		SUITE 800
+		CITY:			LAS VEGAS
+		STATE:			NV
+		ZIP:			89102
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Verb Technology Company, Inc.
+		DATE OF NAME CHANGE:	20190204
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	nFusz, Inc.
+		DATE OF NAME CHANGE:	20170425
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	BBOOTH, INC.
+		DATE OF NAME CHANGE:	20141022
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-13</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001566610</issuerCik>
+        <issuerName>TON Strategy Co</issuerName>
+        <issuerTradingSymbol>TONX</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001980183</rptOwnerCik>
+            <rptOwnerName>Rivard Bill John</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O TON STRATEGY CO</rptOwnerStreet1>
+            <rptOwnerStreet2>2300 W. SAHARA AVENUE, SUITE 800</rptOwnerStreet2>
+            <rptOwnerCity>LAS VEGAS</rptOwnerCity>
+            <rptOwnerState>NV</rptOwnerState>
+            <rptOwnerZipCode>89102</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>Chief Accounting Officer</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-13</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>187000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>3.20</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>232331</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeHolding>
+            <securityTitle>
+                <value>Stock Option</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>14400</value>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <value>2021-11-17</value>
+            </exerciseDate>
+            <expirationDate>
+                <value>2026-11-16</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>19</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>19</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The restricted stock units (the &quot;RSUs&quot;) were granted to the Reporting Person on November 13, 2026, pursuant to the TON Strategy Company 2026 Equity Incentive Plan. Twenty-five percent of the RSUs will vest on November 13, 2027, and one twelfth of the remaining RSUs will vest on each subsequent quarterly anniversary thereafter, subject to the Reporting Person's continued employment with the Issuer.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Bill John Rivard</signatureName>
+        <signatureDate>2026-11-16</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,1755 @@
+{
+ "started_at": "2026-10-09T22:45:48+00:00",
+ "finished_at": "2026-10-09T23:04:52+00:00",
+ "minutes": 20.0,
+ "families": [
+  "F144"
+ ],
+ "jobs": [
+  {
+   "family": "F144",
+   "day": "2026-10-06",
+   "job": "20261009T224548Z-www.sec.gov",
+   "status": "completed",
+   "seconds": 19,
+   "documents": 87,
+   "dataset": "sec-f144-forward-20261006-20261006-c6e4309815a4",
+   "dataset_status": "COMPLETE",
+   "events": 85,
+   "quarantined": 0,
+   "published": true
+  },
+  {
+   "family": "F144",
+   "day": "2026-10-07",
+   "job": "20261009T224608Z-www.sec.gov",
+   "status": "completed",
+   "seconds": 9,
+   "documents": 41,
+   "dataset": "sec-f144-forward-20261007-20261007-fedd7d9230f0",
+   "dataset_status": "COMPLETE",
+   "events": 39,
+   "quarantined": 0,
+   "published": true
+  },
+  {
+   "family": "F144",
+   "day": "2026-10-08",
+   "job": "20261009T224616Z-www.sec.gov",
+   "status": "completed",
+   "seconds": 9,
+   "documents": 42,
+   "dataset": "sec-f144-forward-20261008-20261008-9eb0dc7e2154",
+   "dataset_status": "COMPLETE",
+   "events": 40,
+   "quarantined": 0,
+   "published": true
+  },
+  {
+   "family": "F144",
+   "day": "2026-10-09",
+   "job": "20261009T224625Z-www.sec.gov",
+   "status": "completed",
+   "seconds": 0,
+   "documents": 1,
+   "dataset": "sec-f144-forward-20261009-20261009-16894899c74e",
+   "dataset_status": "INCOMPLETE",
+   "events": 0,
+   "quarantined": 0,
+   "published": false
+  },
+  {
+   "family": "F144",
+   "day": "2026-10-09",
+   "job": "20261009T225625Z-www.sec.gov",
+   "status": "completed",
+   "seconds": 1,
+   "documents": 1,
+   "dataset": "sec-f144-forward-20261009-20261009-16894899c74e",
+   "dataset_status": "INCOMPLETE",
+   "events": 0,
+   "quarantined": 0,
+   "published": false
+  }
+ ],
+ "collected": [
+  {
+   "family": "F144",
+   "day": "2026-10-06",
+   "dataset": "sec-f144-forward-20261006-20261006-c6e4309815a4",
+   "events": 85,
+   "quarantined": 0
+  },
+  {
+   "family": "F144",
+   "day": "2026-10-07",
+   "dataset": "sec-f144-forward-20261007-20261007-fedd7d9230f0",
+   "events": 39,
+   "quarantined": 0
+  },
+  {
+   "family": "F144",
+   "day": "2026-10-08",
+   "dataset": "sec-f144-forward-20261008-20261008-9eb0dc7e2154",
+   "events": 40,
+   "quarantined": 0
+  }
+ ],
+ "pending_days": {
+  "F144": [
+   "2026-10-09"
+  ]
+ },
+ "findings": {
+  "INS": {
+   "purchases": [],
+   "sales": [],
+   "filings": 0
+  },
+  "ACT": [],
+  "13F": [],
+  "F144": [
+   {
+    "issuer": "BRADY CORP",
+    "person": "Wilms Brett",
+    "relationship": "Officer",
+    "units": "2405",
+    "value": "204881.95",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T14:45:35Z",
+    "event_id": "sec:0001959173-26-007278"
+   },
+   {
+    "issuer": "Oklo Inc.",
+    "person": "Narayanadas Vivek",
+    "relationship": "Officer",
+    "units": "288",
+    "value": "10739.52",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T14:47:48Z",
+    "event_id": "sec:0001959173-26-007279"
+   },
+   {
+    "issuer": "VERIZON COMMUNICATIONS INC",
+    "person": "Malady Kyle",
+    "relationship": "Officer",
+    "units": "1100",
+    "value": "50325.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T14:50:37Z",
+    "event_id": "sec:0001959173-26-007280"
+   },
+   {
+    "issuer": "RECURSION PHARMACEUTICALS, INC.",
+    "person": "HERSHBERG ROBERT",
+    "relationship": "Director",
+    "units": "25000",
+    "value": "125000.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T15:09:17Z",
+    "event_id": "sec:0001959173-26-007281"
+   },
+   {
+    "issuer": "RECURSION PHARMACEUTICALS, INC.",
+    "person": "Borgeson Blake",
+    "relationship": "Director",
+    "units": "50000",
+    "value": "242000.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T15:48:18Z",
+    "event_id": "sec:0001959173-26-007282"
+   },
+   {
+    "issuer": "AMERICAN EAGLE OUTFITTERS INC",
+    "person": "MCMILLAN CARY D",
+    "relationship": "Director",
+    "units": "3617",
+    "value": "65829.40",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T16:17:44Z",
+    "event_id": "sec:0001959173-26-007283"
+   },
+   {
+    "issuer": "GENERAC HOLDINGS INC.",
+    "person": "Taffe Norman P",
+    "relationship": "Officer",
+    "units": "150",
+    "value": "33000.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T18:10:59Z",
+    "event_id": "sec:0001959173-26-007284"
+   },
+   {
+    "issuer": "FUELCELL ENERGY INC",
+    "person": "Achanta Shankar",
+    "relationship": "Officer",
+    "units": "2500",
+    "value": "46250.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T18:12:14Z",
+    "event_id": "sec:0001959173-26-007285"
+   },
+   {
+    "issuer": "BRADY CORP",
+    "person": "DeBruine Thomas F",
+    "relationship": "Officer",
+    "units": "1569",
+    "value": "133365.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T18:24:20Z",
+    "event_id": "sec:0001959173-26-007286"
+   },
+   {
+    "issuer": "ANALOG DEVICES INC",
+    "person": "Puccio Richard C Jr",
+    "relationship": "Officer",
+    "units": "1500",
+    "value": "631620.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T18:28:15Z",
+    "event_id": "sec:0001959173-26-007287"
+   },
+   {
+    "issuer": "Butterfly Network, Inc.",
+    "person": "DEVIVO JOSEPH",
+    "relationship": "Officer, Director",
+    "units": "35790",
+    "value": "358614.85",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T18:39:21Z",
+    "event_id": "sec:0001959173-26-007288"
+   },
+   {
+    "issuer": "Credit Acceptance Corp",
+    "person": "Eidolon Corvid 2024 Trust",
+    "relationship": "Member of immediate family of any of the foregoing",
+    "units": "15000",
+    "value": "8025000",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T18:50:34Z",
+    "event_id": "sec:0001969223-26-001064"
+   },
+   {
+    "issuer": "OpenWorld, Inc.",
+    "person": "GOLDBERG HOWARD",
+    "relationship": "Director",
+    "units": "37366",
+    "value": "198787.12",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T19:01:35Z",
+    "event_id": "sec:0001965301-26-000154"
+   },
+   {
+    "issuer": "Arqit Quantum Inc.",
+    "person": "Feenan Paul",
+    "relationship": "Officer",
+    "units": "504",
+    "value": "12192.51",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T19:14:08Z",
+    "event_id": "sec:0001959173-26-007289"
+   },
+   {
+    "issuer": "Arqit Quantum Inc.",
+    "person": "Leaver Andrew",
+    "relationship": "Officer, Director",
+    "units": "2398",
+    "value": "58011.22",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T19:16:49Z",
+    "event_id": "sec:0001959173-26-007290"
+   },
+   {
+    "issuer": "Arqit Quantum Inc.",
+    "person": "Wilder Ben Simon",
+    "relationship": "Officer",
+    "units": "218",
+    "value": "5273.75",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T19:18:32Z",
+    "event_id": "sec:0001959173-26-007291"
+   },
+   {
+    "issuer": "Arqit Quantum Inc.",
+    "person": "Ritchie Garth",
+    "relationship": "Director",
+    "units": "118",
+    "value": "2854.60",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T19:18:37Z",
+    "event_id": "sec:0001959173-26-007292"
+   },
+   {
+    "issuer": "Arqit Quantum Inc.",
+    "person": "Nilan Nicholas William",
+    "relationship": "Officer",
+    "units": "493",
+    "value": "11926.41",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T19:28:13Z",
+    "event_id": "sec:0001959173-26-007293"
+   },
+   {
+    "issuer": "Arqit Quantum Inc.",
+    "person": "Willcocks Patrick",
+    "relationship": "Officer",
+    "units": "555",
+    "value": "13426.28",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T19:49:03Z",
+    "event_id": "sec:0001959173-26-007294"
+   },
+   {
+    "issuer": "HORACE MANN EDUCATORS CORP /DE/",
+    "person": "ZURAITIS MARITA",
+    "relationship": "Officer, Director",
+    "units": "100",
+    "value": "4600.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T19:53:17Z",
+    "event_id": "sec:0001959173-26-007295"
+   },
+   {
+    "issuer": "Bumble Inc.",
+    "person": "Hsiao Sissie L.",
+    "relationship": "Director",
+    "units": "2707",
+    "value": "6957.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:00:19Z",
+    "event_id": "sec:0001921094-26-001072"
+   },
+   {
+    "issuer": "Liberty Energy Inc.",
+    "person": "Stock Michael",
+    "relationship": "Officer",
+    "units": "3333",
+    "value": "66660.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:01:06Z",
+    "event_id": "sec:0001921094-26-001073"
+   },
+   {
+    "issuer": "SYNOPSYS, INC.",
+    "person": "SUDHINDRA KANKANWADI",
+    "relationship": "Officer",
+    "units": "9170",
+    "value": "4585000.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:01:22Z",
+    "event_id": "sec:0001950047-26-010063"
+   },
+   {
+    "issuer": "PINTEREST, INC.",
+    "person": "Rajaram Gokul",
+    "relationship": "Director",
+    "units": "1050",
+    "value": "21000.00",
+    "approx_sale_date": "10/05/2026",
+    "accepted_at": "2026-10-06T20:01:52Z",
+    "event_id": "sec:0001921094-26-001074"
+   },
+   {
+    "issuer": "PINTEREST, INC.",
+    "person": "Silbermann Benjamin",
+    "relationship": "Director, 10% Stockholder",
+    "units": "46875",
+    "value": "921599.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:02:30Z",
+    "event_id": "sec:0001921094-26-001075"
+   },
+   {
+    "issuer": "Trane Technologies plc",
+    "person": "Regnery David S",
+    "relationship": "Officer, Director",
+    "units": "48091",
+    "value": "23083680.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:02:44Z",
+    "event_id": "sec:0001969223-26-001065"
+   },
+   {
+    "issuer": "BLOCK, INC.",
+    "person": "ANTHONY M EISEN",
+    "relationship": "Director",
+    "units": "6000",
+    "value": "460080.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:02:54Z",
+    "event_id": "sec:0001950047-26-010064"
+   },
+   {
+    "issuer": "Sunrun Inc.",
+    "person": "Abajian Danny",
+    "relationship": "Officer",
+    "units": "16734",
+    "value": "129930.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:03:20Z",
+    "event_id": "sec:0001921094-26-001076"
+   },
+   {
+    "issuer": "Sunrun Inc.",
+    "person": "Barak Maria",
+    "relationship": "Officer",
+    "units": "1771",
+    "value": "13753.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:03:55Z",
+    "event_id": "sec:0001921094-26-001077"
+   },
+   {
+    "issuer": "Sunrun Inc.",
+    "person": "Dickson Paul S.",
+    "relationship": "Officer",
+    "units": "15837",
+    "value": "122971.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:04:38Z",
+    "event_id": "sec:0001921094-26-001078"
+   },
+   {
+    "issuer": "Sunrun Inc.",
+    "person": "Powell Mary",
+    "relationship": "Officer, Director",
+    "units": "24335",
+    "value": "188940.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:05:19Z",
+    "event_id": "sec:0001921094-26-001079"
+   },
+   {
+    "issuer": "Eton Pharmaceuticals, Inc.",
+    "person": "Krempa David",
+    "relationship": "Officer",
+    "units": "4166",
+    "value": "229406.21",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:05:23Z",
+    "event_id": "sec:0001974078-26-000377"
+   },
+   {
+    "issuer": "Sunrun Inc.",
+    "person": "STEELE JEANNA",
+    "relationship": "Officer",
+    "units": "10042",
+    "value": "77967.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:05:56Z",
+    "event_id": "sec:0001921094-26-001080"
+   },
+   {
+    "issuer": "DARDEN RESTAURANTS, INC.",
+    "person": "M JOHN MARTIN",
+    "relationship": "Officer",
+    "units": "2209",
+    "value": "447565.49",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:06:04Z",
+    "event_id": "sec:0001950047-26-010065"
+   },
+   {
+    "issuer": "Life360, Inc.",
+    "person": "Haro Alex",
+    "relationship": "Director",
+    "units": "50000",
+    "value": "2072045.58",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:07:02Z",
+    "event_id": "sec:0001959173-26-007296"
+   },
+   {
+    "issuer": "PTC THERAPEUTICS, INC.",
+    "person": "Boulding Mark Elliott",
+    "relationship": "Officer",
+    "units": "435",
+    "value": "27907.59",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:07:43Z",
+    "event_id": "sec:0001959173-26-007297"
+   },
+   {
+    "issuer": "METLIFE INC",
+    "person": "MetLife Separate Account SPI",
+    "relationship": "Affiliate",
+    "units": "160",
+    "value": "15500.8",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:08:02Z",
+    "event_id": "sec:0001628280-26-065234"
+   },
+   {
+    "issuer": "BETA Technologies, Inc.",
+    "person": "Clark Kyle",
+    "relationship": "Officer",
+    "units": "10000",
+    "value": "208979.09",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:08:22Z",
+    "event_id": "sec:0001959173-26-007298"
+   },
+   {
+    "issuer": "Arista Networks, Inc.",
+    "person": "Ullal Jayshree",
+    "relationship": "Officer, Director",
+    "units": "460374",
+    "value": "97642609.19",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:11:11Z",
+    "event_id": "sec:0001959173-26-007299"
+   },
+   {
+    "issuer": "IDEAYA Biosciences, Inc.",
+    "person": "YUJIRO HATA",
+    "relationship": "CEO",
+    "units": "230316",
+    "value": "8804981",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:13:05Z",
+    "event_id": "sec:0001968582-26-001043"
+   },
+   {
+    "issuer": "CAPITAL ONE FINANCIAL CORPORATION",
+    "person": "MATTHEW COOPER",
+    "relationship": "Officer",
+    "units": "3500",
+    "value": "686770.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:19:29Z",
+    "event_id": "sec:0001950047-26-010066"
+   },
+   {
+    "issuer": "MeiraGTx Holdings plc",
+    "person": "Naylor Stuart",
+    "relationship": "Officer",
+    "units": "27659",
+    "value": "294320.64",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:20:33Z",
+    "event_id": "sec:0001959173-26-007300"
+   },
+   {
+    "issuer": "JAZZ PHARMACEUTICALS PUBLIC LIMITED COMPANY",
+    "person": "RENEE D GALA",
+    "relationship": "Officer",
+    "units": "2000",
+    "value": "472800.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:20:43Z",
+    "event_id": "sec:0001950047-26-010067"
+   },
+   {
+    "issuer": "Porch Group, Inc.",
+    "person": "AMANDA REIERSON",
+    "relationship": "Director",
+    "units": "20919",
+    "value": "362944.65",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:20:52Z",
+    "event_id": "sec:0001950047-26-010068"
+   },
+   {
+    "issuer": "MONGODB, INC.",
+    "person": "CHARLES M HAZARD JR.",
+    "relationship": "Director",
+    "units": "2382",
+    "value": "855685.86",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:21:08Z",
+    "event_id": "sec:0001950047-26-010069"
+   },
+   {
+    "issuer": "WORTHINGTON STEEL INC",
+    "person": "CLIFFORD LARIVEY",
+    "relationship": "Officer",
+    "units": "26838",
+    "value": "1049902.56",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:21:24Z",
+    "event_id": "sec:0001950047-26-010070"
+   },
+   {
+    "issuer": "RELAY THERAPEUTICS INC",
+    "person": "THOMAS CATINAZZO",
+    "relationship": "Officer",
+    "units": "93153",
+    "value": "1806236.67",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:21:40Z",
+    "event_id": "sec:0001950047-26-010071"
+   },
+   {
+    "issuer": "ARTIVA BIOTHERAPEUTICS INC",
+    "person": "FRED ASLAN",
+    "relationship": "Director, Officer",
+    "units": "34465",
+    "value": "245735.45",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:21:54Z",
+    "event_id": "sec:0001950047-26-010072"
+   },
+   {
+    "issuer": "Remitly Global, Inc.",
+    "person": "JOSHUA D. HUG",
+    "relationship": "Director",
+    "units": "5500",
+    "value": "126005.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:22:10Z",
+    "event_id": "sec:0001950047-26-010073"
+   },
+   {
+    "issuer": "Waystar Holding Corp.",
+    "person": "MATTHEW HAWKINS",
+    "relationship": "Director, Officer",
+    "units": "82500",
+    "value": "2184600.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:22:25Z",
+    "event_id": "sec:0001950047-26-010074"
+   },
+   {
+    "issuer": "ADAPTIVE BIOTECHNOLOGIES CORPORATION",
+    "person": "SUSAN BOBULSKY",
+    "relationship": "Officer",
+    "units": "6444",
+    "value": "192288.96",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:22:46Z",
+    "event_id": "sec:0001950047-26-010075"
+   },
+   {
+    "issuer": "EverQuote, Inc.",
+    "person": "JON AYOTTE",
+    "relationship": "Officer",
+    "units": "441",
+    "value": "8559.81",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:23:04Z",
+    "event_id": "sec:0001950047-26-010076"
+   },
+   {
+    "issuer": "WORKDAY, INC.",
+    "person": "DAVID A. DUFFIELD TRUST U/T/A 7/14/88",
+    "relationship": "10% Stockholder",
+    "units": "99228",
+    "value": "18750122.88",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:23:20Z",
+    "event_id": "sec:0001950047-26-010077"
+   },
+   {
+    "issuer": "Pacific Biosciences of California, Inc.",
+    "person": "Jim Gibson",
+    "relationship": "Officer",
+    "units": "661815",
+    "value": "1899409.05",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:23:49Z",
+    "event_id": "sec:0001950047-26-010078"
+   },
+   {
+    "issuer": "Everpure, Inc.",
+    "person": "MALLUN YEN",
+    "relationship": "Director",
+    "units": "11942",
+    "value": "1718214.96",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:24:02Z",
+    "event_id": "sec:0001950047-26-010079"
+   },
+   {
+    "issuer": "EverQuote, Inc.",
+    "person": "DAVID BRAINARD",
+    "relationship": "Officer",
+    "units": "2334",
+    "value": "45302.94",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:24:25Z",
+    "event_id": "sec:0001950047-26-010080"
+   },
+   {
+    "issuer": "CoreWeave, Inc.",
+    "person": "NITIN AGRAWAL",
+    "relationship": "Officer",
+    "units": "3",
+    "value": "262.17",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:24:43Z",
+    "event_id": "sec:0001950047-26-010081"
+   },
+   {
+    "issuer": "908 DEVICES INC.",
+    "person": "Joseph Griffith",
+    "relationship": "Officer",
+    "units": "5000",
+    "value": "64000.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:25:01Z",
+    "event_id": "sec:0001950047-26-010082"
+   },
+   {
+    "issuer": "WORKDAY, INC.",
+    "person": "GERRIT KAZMAIER",
+    "relationship": "Officer",
+    "units": "2729",
+    "value": "515671.84",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:25:17Z",
+    "event_id": "sec:0001950047-26-010083"
+   },
+   {
+    "issuer": "Arista Networks, Inc.",
+    "person": "CHANTELLE BREITHAUPT",
+    "relationship": "Officer",
+    "units": "1224",
+    "value": "253245.60",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:25:34Z",
+    "event_id": "sec:0001950047-26-010084"
+   },
+   {
+    "issuer": "AvePoint, Inc.",
+    "person": "Brown Brian Michael",
+    "relationship": "Officer",
+    "units": "28894",
+    "value": "437738.32",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:27:21Z",
+    "event_id": "sec:0001965301-26-000155"
+   },
+   {
+    "issuer": "Seaport Entertainment Group Inc.",
+    "person": "Fato Luciana",
+    "relationship": "Former Officer",
+    "units": "12534",
+    "value": "281792.65",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:28:23Z",
+    "event_id": "sec:0001959173-26-007301"
+   },
+   {
+    "issuer": "Hinge Health, Inc.",
+    "person": "DANIEL PEREZ",
+    "relationship": "Director, Officer, 10% Stockholder",
+    "units": "4100",
+    "value": "403235.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:31:55Z",
+    "event_id": "sec:0001950047-26-010085"
+   },
+   {
+    "issuer": "LuxExperience B.V.",
+    "person": "MICHAEL KLIGER",
+    "relationship": "Officer",
+    "units": "1734206",
+    "value": "16908508.50",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:35:36Z",
+    "event_id": "sec:0001950047-26-010086"
+   },
+   {
+    "issuer": "CRISPR THERAPEUTICS AG",
+    "person": "JAMES KASINGER",
+    "relationship": "Officer",
+    "units": "1990",
+    "value": "119481.19",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T20:47:28Z",
+    "event_id": "sec:0001950047-26-010087"
+   },
+   {
+    "issuer": "WORTHINGTON ENTERPRISES, INC.",
+    "person": "MICHAEL ENDRES",
+    "relationship": "Director",
+    "units": "1331",
+    "value": "82236.77",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T21:00:21Z",
+    "event_id": "sec:0001950047-26-010088"
+   },
+   {
+    "issuer": "NUTANIX, INC.",
+    "person": "RAJIV RAMASWAMI",
+    "relationship": "Officer, Director",
+    "units": "324955",
+    "value": "23907100.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T21:10:56Z",
+    "event_id": "sec:0001950047-26-010090"
+   },
+   {
+    "issuer": "Kinetik Holdings Inc.",
+    "person": "ISQ Global Fund II GP LLC",
+    "relationship": "10% Stockholder",
+    "units": "94570",
+    "value": "5102051.50",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T21:15:50Z",
+    "event_id": "sec:0000905148-26-004379"
+   },
+   {
+    "issuer": "SYNOPSYS, INC.",
+    "person": "JANET LEE",
+    "relationship": "Officer",
+    "units": "1144",
+    "value": "574882.90",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T21:21:56Z",
+    "event_id": "sec:0001950047-26-010091"
+   },
+   {
+    "issuer": "SailPoint, Inc.",
+    "person": "Christopher Schmitt",
+    "relationship": "Officer",
+    "units": "21043",
+    "value": "428330",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T21:49:45Z",
+    "event_id": "sec:0001820482-26-000029"
+   },
+   {
+    "issuer": "Vistra Corp.",
+    "person": "Scott A Hudson",
+    "relationship": "Officer",
+    "units": "22222",
+    "value": "3566631",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T21:59:44Z",
+    "event_id": "sec:0001958244-26-000648"
+   },
+   {
+    "issuer": "SailPoint, Inc.",
+    "person": "Matt Mills",
+    "relationship": "Officer",
+    "units": "38223",
+    "value": "778029",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T22:00:17Z",
+    "event_id": "sec:0001786883-26-000029"
+   },
+   {
+    "issuer": "SailPoint, Inc.",
+    "person": "Chandrasekar Gnanasambandam",
+    "relationship": "Officer",
+    "units": "13078",
+    "value": "266203",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T22:04:39Z",
+    "event_id": "sec:0002058357-26-000029"
+   },
+   {
+    "issuer": "SailPoint, Inc.",
+    "person": "Abby Payne",
+    "relationship": "Officer",
+    "units": "18936",
+    "value": "385442",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T22:10:41Z",
+    "event_id": "sec:0002052444-26-000030"
+   },
+   {
+    "issuer": "SailPoint, Inc.",
+    "person": "Brian Carolan",
+    "relationship": "Officer",
+    "units": "28539",
+    "value": "580911",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T22:15:30Z",
+    "event_id": "sec:0001279714-26-000026"
+   },
+   {
+    "issuer": "CBL & Associates Properties, Inc.",
+    "person": "Canyon Capital Advisors LLC",
+    "relationship": "IA to Funds Owning > 20% of Stock",
+    "units": "1307500",
+    "value": "68238425.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T22:15:46Z",
+    "event_id": "sec:0001193125-26-415871"
+   },
+   {
+    "issuer": "RAPPORT THERAPEUTICS, INC.",
+    "person": "Abraham N. Ceesay",
+    "relationship": "Officer",
+    "units": "39470",
+    "value": "1229490.5",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T22:18:59Z",
+    "event_id": "sec:0001958244-26-000649"
+   },
+   {
+    "issuer": "SailPoint, Inc.",
+    "person": "Mark McClain",
+    "relationship": "Director, Officer",
+    "units": "103893",
+    "value": "2114742",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T22:19:24Z",
+    "event_id": "sec:0001722498-26-000030"
+   },
+   {
+    "issuer": "THE GAP, INC.",
+    "person": "William S. Fisher",
+    "relationship": "Director, 10% Stockholder",
+    "units": "500000",
+    "value": "11944890",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-06T22:40:47Z",
+    "event_id": "sec:0001217081-26-000013"
+   },
+   {
+    "issuer": "Dell Technologies Inc.",
+    "person": "SL SPV-2, L.P.",
+    "relationship": "See Remarks",
+    "units": "46322",
+    "value": "25583177.38",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-07T00:22:18Z",
+    "event_id": "sec:0001193125-26-415991"
+   },
+   {
+    "issuer": "Dell Technologies Inc.",
+    "person": "Silver Lake Technology Investors IV, L.P.",
+    "relationship": "See Remarks",
+    "units": "1036",
+    "value": "572172.44",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-07T00:23:10Z",
+    "event_id": "sec:0001193125-26-415992"
+   },
+   {
+    "issuer": "Dell Technologies Inc.",
+    "person": "Silver Lake Technology Investors V, L.P.",
+    "relationship": "See Remarks",
+    "units": "467",
+    "value": "257919.43",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-07T00:24:12Z",
+    "event_id": "sec:0001193125-26-415994"
+   },
+   {
+    "issuer": "Dell Technologies Inc.",
+    "person": "Silver Lake Partners IV, L.P.",
+    "relationship": "See Remarks",
+    "units": "50636",
+    "value": "27965756.44",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-07T00:26:32Z",
+    "event_id": "sec:0001193125-26-415995"
+   },
+   {
+    "issuer": "Dell Technologies Inc.",
+    "person": "Silver Lake Partners V DE (AIV), L.P.",
+    "relationship": "See Remarks",
+    "units": "26539",
+    "value": "14657224.31",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-07T00:27:50Z",
+    "event_id": "sec:0001193125-26-415996"
+   },
+   {
+    "issuer": "Dell Technologies Inc.",
+    "person": "Egon Durban",
+    "relationship": "See Remarks",
+    "units": "3600",
+    "value": "1988244.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-07T00:53:42Z",
+    "event_id": "sec:0001193125-26-416015"
+   },
+   {
+    "issuer": "Cellebrite DI Ltd.",
+    "person": "David Barter",
+    "relationship": "Chief Financial Officer",
+    "units": "23497",
+    "value": "267160.89",
+    "approx_sale_date": "10/16/2026",
+    "accepted_at": "2026-10-07T10:58:07Z",
+    "event_id": "sec:0001628280-26-065286"
+   },
+   {
+    "issuer": "DELL TECHNOLOGIES INC",
+    "person": "The Dorman Family Foundation",
+    "relationship": "Director",
+    "units": "9214",
+    "value": "5159932.14",
+    "approx_sale_date": "10/02/2026",
+    "accepted_at": "2026-10-07T13:39:26Z",
+    "event_id": "sec:0001628280-26-065304"
+   },
+   {
+    "issuer": "Snowflake Inc.",
+    "person": "Dageville Benoit",
+    "relationship": "Officer, Director",
+    "units": "50000",
+    "value": "16671000.00",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T14:27:28Z",
+    "event_id": "sec:0001959173-26-007302"
+   },
+   {
+    "issuer": "Warner Music Group Corp.",
+    "person": "ZERZA ARMIN",
+    "relationship": "Former Officer",
+    "units": "20245",
+    "value": "552480.47",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T16:17:36Z",
+    "event_id": "sec:0001959173-26-007303"
+   },
+   {
+    "issuer": "SEMTECH CORP",
+    "person": "Green Jason Elliot",
+    "relationship": "Officer",
+    "units": "2766",
+    "value": "526508.10",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T16:59:49Z",
+    "event_id": "sec:0001959173-26-007304"
+   },
+   {
+    "issuer": "ELI LILLY AND COMPANY",
+    "person": "LILLY ENDOWMENT, INC.",
+    "relationship": "Shareholder",
+    "units": "300000",
+    "value": "347247000",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T19:24:10Z",
+    "event_id": "sec:0000316011-26-000031"
+   },
+   {
+    "issuer": "PINTEREST, INC.",
+    "person": "Silbermann Benjamin",
+    "relationship": "Director, 10% Stockholder",
+    "units": "46875",
+    "value": "940792.00",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:00:26Z",
+    "event_id": "sec:0001921094-26-001081"
+   },
+   {
+    "issuer": "Super Micro Computer, Inc.",
+    "person": "Liu Liang Chiu-Chu Sara",
+    "relationship": "Director",
+    "units": "100000",
+    "value": "4501590.00",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:00:55Z",
+    "event_id": "sec:0001969223-26-001066"
+   },
+   {
+    "issuer": "Stitch Fix, Inc.",
+    "person": "Bacos Anthony",
+    "relationship": "Former Affiliate",
+    "units": "50000",
+    "value": "132650.00",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:01:25Z",
+    "event_id": "sec:0001921094-26-001082"
+   },
+   {
+    "issuer": "WORTHINGTON ENTERPRISES, INC.",
+    "person": "MICHAEL ENDRES",
+    "relationship": "Director",
+    "units": "11369",
+    "value": "685041.37",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:01:53Z",
+    "event_id": "sec:0001950047-26-010096"
+   },
+   {
+    "issuer": "Vistra Corp.",
+    "person": "Moldovan Kristopher E.",
+    "relationship": "Officer",
+    "units": "20000",
+    "value": "3095400.00",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:02:14Z",
+    "event_id": "sec:0001969223-26-001067"
+   },
+   {
+    "issuer": "BETA Technologies, Inc.",
+    "person": "Clark Kyle",
+    "relationship": "Officer",
+    "units": "10000",
+    "value": "201889.49",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:03:32Z",
+    "event_id": "sec:0001959173-26-007305"
+   },
+   {
+    "issuer": "EMERGENT BIOSOLUTIONS INC.",
+    "person": "DONALD DEGOLYER",
+    "relationship": "Director",
+    "units": "17800",
+    "value": "126120.12",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:03:52Z",
+    "event_id": "sec:0001950047-26-010097"
+   },
+   {
+    "issuer": "IDT CORPORATION",
+    "person": "JONATHAN MASON",
+    "relationship": "Spouse of Affiliate",
+    "units": "1150",
+    "value": "92570.29",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:05:11Z",
+    "event_id": "sec:0001950047-26-010098"
+   },
+   {
+    "issuer": "Arista Networks, Inc.",
+    "person": "Ullal Jayshree",
+    "relationship": "Officer, Director",
+    "units": "96992",
+    "value": "21060920.47",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:09:02Z",
+    "event_id": "sec:0001959173-26-007306"
+   },
+   {
+    "issuer": "Klaviyo, Inc.",
+    "person": "Hallen Ed",
+    "relationship": "Officer, Director",
+    "units": "97482",
+    "value": "1696066.56",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:12:38Z",
+    "event_id": "sec:0001959173-26-007307"
+   },
+   {
+    "issuer": "LANDS' END, INC.",
+    "person": "Maas Kym",
+    "relationship": "Officer",
+    "units": "10000",
+    "value": "105864.60",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:14:48Z",
+    "event_id": "sec:0001959173-26-007308"
+   },
+   {
+    "issuer": "NUTANIX, INC.",
+    "person": "RAJIV RAMASWAMI",
+    "relationship": "Officer, Director",
+    "units": "75045",
+    "value": "5553330.00",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:15:53Z",
+    "event_id": "sec:0001950047-26-010099"
+   },
+   {
+    "issuer": "BLOCK, INC.",
+    "person": "ANTHONY M EISEN",
+    "relationship": "Director",
+    "units": "6000",
+    "value": "452100.00",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:16:32Z",
+    "event_id": "sec:0001950047-26-010100"
+   },
+   {
+    "issuer": "ANALOG DEVICES INC",
+    "person": "Jain Vivek",
+    "relationship": "Officer",
+    "units": "2000",
+    "value": "819577.00",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:17:13Z",
+    "event_id": "sec:0001959173-26-007309"
+   },
+   {
+    "issuer": "RESMED INC",
+    "person": "Farrell Michael J.",
+    "relationship": "Officer, Director",
+    "units": "4991",
+    "value": "1129637.70",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:22:59Z",
+    "event_id": "sec:0001959173-26-007310"
+   },
+   {
+    "issuer": "Duolingo, Inc.",
+    "person": "LUIS VON AHN ARELLANO",
+    "relationship": "Director, Officer, 10% Stockholder",
+    "units": "110046",
+    "value": "16301113.98",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:31:17Z",
+    "event_id": "sec:0001950047-26-010101"
+   },
+   {
+    "issuer": "Clover Health Investments, Corp.",
+    "person": "JAMIE REYNOSO",
+    "relationship": "Officer",
+    "units": "2006",
+    "value": "9227.60",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:31:54Z",
+    "event_id": "sec:0001950047-26-010102"
+   },
+   {
+    "issuer": "SENTINELONE, INC.",
+    "person": "SONALEE PAREKH",
+    "relationship": "Officer",
+    "units": "16304",
+    "value": "420643.20",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:32:13Z",
+    "event_id": "sec:0001950047-26-010103"
+   },
+   {
+    "issuer": "Okta, Inc.",
+    "person": "SHIBU NINAN",
+    "relationship": "Officer",
+    "units": "14677",
+    "value": "3209419.59",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:32:28Z",
+    "event_id": "sec:0001950047-26-010104"
+   },
+   {
+    "issuer": "Datadog, Inc.",
+    "person": "ALEXIS T LEQUOC",
+    "relationship": "Director, Officer",
+    "units": "53912",
+    "value": "15000474.88",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:32:43Z",
+    "event_id": "sec:0001950047-26-010105"
+   },
+   {
+    "issuer": "Appian Corporation",
+    "person": "Matthew W. Calkins",
+    "relationship": "CEO and President, 10% Owner",
+    "units": "45000",
+    "value": "1676250",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:33:40Z",
+    "event_id": "sec:0001968582-26-001045"
+   },
+   {
+    "issuer": "Remitly Global, Inc.",
+    "person": "JOSHUA D. HUG",
+    "relationship": "Director",
+    "units": "5500",
+    "value": "127600.00",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:35:12Z",
+    "event_id": "sec:0001950047-26-010106"
+   },
+   {
+    "issuer": "RELAY THERAPEUTICS, INC.",
+    "person": "SANJIV PATEL",
+    "relationship": "Director, Officer",
+    "units": "96401",
+    "value": "1806554.74",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:35:26Z",
+    "event_id": "sec:0001950047-26-010107"
+   },
+   {
+    "issuer": "PTC THERAPEUTICS, INC.",
+    "person": "Section Six Partners, L.P.",
+    "relationship": "Affiliate of Director",
+    "units": "10000",
+    "value": "643500",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:37:52Z",
+    "event_id": "sec:0001628280-26-065336"
+   },
+   {
+    "issuer": "Astera Labs, Inc.",
+    "person": "Dyckerhoff Stefan A",
+    "relationship": "Affiliate",
+    "units": "12499",
+    "value": "4700373.00",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T20:47:40Z",
+    "event_id": "sec:0001973251-26-000040"
+   },
+   {
+    "issuer": "PagSeguro Digital Ltd.",
+    "person": "Magnani Alexandre Mr",
+    "relationship": "Director",
+    "units": "100000",
+    "value": "1060500.00",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T21:44:22Z",
+    "event_id": "sec:0001554855-26-002077"
+   },
+   {
+    "issuer": "Kinetik Holdings Inc.",
+    "person": "ISQ Global Fund II GP LLC",
+    "relationship": "10% Stockholder",
+    "units": "58464",
+    "value": "3140686.08",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T21:53:03Z",
+    "event_id": "sec:0000905148-26-004400"
+   },
+   {
+    "issuer": "SailPoint, Inc.",
+    "person": "Christopher Schmitt",
+    "relationship": "Officer",
+    "units": "23367",
+    "value": "460624",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T22:54:43Z",
+    "event_id": "sec:0001820482-26-000031"
+   },
+   {
+    "issuer": "SailPoint, Inc.",
+    "person": "Abby Payne",
+    "relationship": "Officer",
+    "units": "21027",
+    "value": "414497",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T22:58:24Z",
+    "event_id": "sec:0002052444-26-000032"
+   },
+   {
+    "issuer": "SailPoint, Inc.",
+    "person": "Chandrasekar Gnanasambandam",
+    "relationship": "Officer",
+    "units": "22609",
+    "value": "445682",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T23:03:22Z",
+    "event_id": "sec:0002058357-26-000031"
+   },
+   {
+    "issuer": "SailPoint, Inc.",
+    "person": "Matt Mills",
+    "relationship": "Officer",
+    "units": "42442",
+    "value": "836642",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T23:07:28Z",
+    "event_id": "sec:0001786883-26-000031"
+   },
+   {
+    "issuer": "SailPoint, Inc.",
+    "person": "Brian Carolan",
+    "relationship": "Officer",
+    "units": "52822",
+    "value": "1041259",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T23:12:32Z",
+    "event_id": "sec:0001279714-26-000029"
+   },
+   {
+    "issuer": "SailPoint, Inc.",
+    "person": "Mark McClain",
+    "relationship": "Officer, Director",
+    "units": "115356",
+    "value": "2273967",
+    "approx_sale_date": "10/07/2026",
+    "accepted_at": "2026-10-07T23:15:46Z",
+    "event_id": "sec:0001722498-26-000032"
+   },
+   {
+    "issuer": "Circle Internet Group, Inc.",
+    "person": "Chandhok Nikhil",
+    "relationship": "Officer",
+    "units": "26668",
+    "value": "2122506.12",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T13:55:30Z",
+    "event_id": "sec:0001959173-26-007311"
+   },
+   {
+    "issuer": "Pacira BioSciences, Inc.",
+    "person": "RIKER LAUREN",
+    "relationship": "Officer",
+    "units": "6000",
+    "value": "217920.00",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T14:02:07Z",
+    "event_id": "sec:0001959173-26-007312"
+   },
+   {
+    "issuer": "enCore Energy Corp.",
+    "person": "Hoxie-Key Susan",
+    "relationship": "DIRECTOR",
+    "units": "30648",
+    "value": "33099.84",
+    "approx_sale_date": "10/09/2026",
+    "accepted_at": "2026-10-08T14:34:34Z",
+    "event_id": "sec:0001654954-26-008848"
+   },
+   {
+    "issuer": "Voip-pal.com Inc",
+    "person": "WILLIAMS KEVIN BRYAN",
+    "relationship": "Director",
+    "units": "4421885",
+    "value": "10104.00",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-08T15:13:10Z",
+    "event_id": "sec:0000107476-26-000015"
+   },
+   {
+    "issuer": "Zoom Communications, Inc.",
+    "person": "McMaster Herbert Raymond",
+    "relationship": "Director",
+    "units": "6500",
+    "value": "654120.00",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T15:25:49Z",
+    "event_id": "sec:0001949846-26-000609"
+   },
+   {
+    "issuer": "Mobix Labs, Inc.",
+    "person": "Philip Sansone",
+    "relationship": "Affiliate",
+    "units": "2614",
+    "value": "2933.7",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T17:24:44Z",
+    "event_id": "sec:0001974494-26-000312"
+   },
+   {
+    "issuer": "Strategy Inc",
+    "person": "Patten Jarrod M",
+    "relationship": "Director",
+    "units": "1400",
+    "value": "211413.00",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T19:50:08Z",
+    "event_id": "sec:0001959173-26-007313"
+   },
+   {
+    "issuer": "MediaAlpha, Inc.",
+    "person": "Yi Steven",
+    "relationship": "Officer, Director",
+    "units": "48000",
+    "value": "481886.00",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T20:00:55Z",
+    "event_id": "sec:0001921094-26-001083"
+   },
+   {
+    "issuer": "Accenture plc",
+    "person": "Hogan Catherine Kiernan",
+    "relationship": "Officer",
+    "units": "1320",
+    "value": "261003.60",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T20:01:46Z",
+    "event_id": "sec:0001969223-26-001068"
+   },
+   {
+    "issuer": "ETSY INC",
+    "person": "Silverman Josh",
+    "relationship": "Officer, Director",
+    "units": "383",
+    "value": "28342.00",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T20:02:22Z",
+    "event_id": "sec:0001969223-26-001069"
+   },
+   {
+    "issuer": "VERISIGN, INC.",
+    "person": "THOMAS C INDELICARTO",
+    "relationship": "Officer",
+    "units": "500",
+    "value": "146570.00",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T20:02:24Z",
+    "event_id": "sec:0001950047-26-010113"
+   },
+   {
+    "issuer": "BETA Technologies, Inc.",
+    "person": "Clark Kyle",
+    "relationship": "Officer",
+    "units": "27990",
+    "value": "203720.08",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T20:02:43Z",
+    "event_id": "sec:0001959173-26-007314"
+   },
+   {
+    "issuer": "THE HONEST COMPANY, INC.",
+    "person": "THOMAS J STERNWEIS",
+    "relationship": "Officer",
+    "units": "25000",
+    "value": "122445.00",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T20:02:46Z",
+    "event_id": "sec:0001950047-26-010114"
+   },
+   {
+    "issuer": "BLOCK, INC.",
+    "person": "ANTHONY M EISEN",
+    "relationship": "Director",
+    "units": "6000",
+    "value": "451020.00",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T20:03:28Z",
+    "event_id": "sec:0001950047-26-010115"
+   },
+   {
+    "issuer": "JAZZ PHARMACEUTICALS PUBLIC LIMITED COMPANY",
+    "person": "ANNE O'RIORDAN",
+    "relationship": "Director",
+    "units": "14687",
+    "value": "3356713.85",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T20:04:13Z",
+    "event_id": "sec:0001950047-26-010116"
+   },
+   {
+    "issuer": "Arista Networks, Inc.",
+    "person": "Ullal Jayshree",
+    "relationship": "Officer, Director",
+    "units": "27990",
+    "value": "203720.08",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T20:09:15Z",
+    "event_id": "sec:0001959173-26-007315"
+   },
+   {
+    "issuer": "ANALOG DEVICES INC",
+    "person": "Jain Vivek",
+    "relationship": "Officer",
+    "units": "3306",
+    "value": "1343788.64",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T20:11:48Z",
+    "event_id": "sec:0001959173-26-007316"
+   },
+   {
+    "issuer": "MARVELL TECHNOLOGY, INC.",
+    "person": "JUSTIN SCARPULLA",
+    "relationship": "Officer",
+    "units": "1100",
+    "value": "300949.00",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T20:12:37Z",
+    "event_id": "sec:0001950047-26-010117"
+   },
+   {
+    "issuer": "MongoDB, Inc.",
+    "person": "MERRIMAN DWIGHT A",
+    "relationship": "Director",
+    "units": "10000",
+    "value": "3598428.05",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T20:19:25Z",
+    "event_id": "sec:0001957799-26-000181"
+   },
+   {
+    "issuer": "FLOWERS FOODS INC",
+    "person": "Cox Cindy",
+    "relationship": "Officer",
+    "units": "4400",
+    "value": "25936.50",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T20:20:07Z",
+    "event_id": "sec:0001959173-26-007317"
+   },
+   {
+    "issuer": "HORACE MANN EDUCATORS CORP /DE/",
+    "person": "ZURAITIS MARITA",
+    "relationship": "Officer, Director",
+    "units": "550",
+    "value": "25307.42",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T20:21:17Z",
+    "event_id": "sec:0001959173-26-007318"
+   },
+   {
+    "issuer": "PALANTIR TECHNOLOGIES INC",
+    "person": "LAUREN STAT",
+    "relationship": "Director",
+    "units": "5026",
+    "value": "975647.12",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T20:24:17Z",
+    "event_id": "sec:0001950047-26-010118"
+   },
+   {
+    "issuer": "Palantir Technologies Inc.",
+    "person": "RYAN TAYLOR",
+    "relationship": "Officer",
+    "units": "18000",
+    "value": "3494160.00",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T20:24:41Z",
+    "event_id": "sec:0001950047-26-010119"
+   },
+   {
+    "issuer": "SailPoint, Inc.",
+    "person": "MITRA REZVAN",
+    "relationship": "Officer",
+    "units": "1168",
+    "value": "22869.44",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T20:24:56Z",
+    "event_id": "sec:0001950047-26-010120"
+   },
+   {
+    "issuer": "EverQuote, Inc.",
+    "person": "DAVID BRAINARD",
+    "relationship": "Officer",
+    "units": "2626",
+    "value": "50918.14",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T20:25:30Z",
+    "event_id": "sec:0001950047-26-010121"
+   },
+   {
+    "issuer": "UL Solutions Inc.",
+    "person": "JENNIFER SCANLON",
+    "relationship": "Director, Officer",
+    "units": "35000",
+    "value": "2349550.00",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T20:27:17Z",
+    "event_id": "sec:0001950047-26-010122"
+   },
+   {
+    "issuer": "OCULAR THERAPEUTIX, INC.",
+    "person": "TODD ANDERMAN",
+    "relationship": "Officer",
+    "units": "11984",
+    "value": "87315.42",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T20:28:12Z",
+    "event_id": "sec:0001950047-26-010123"
+   },
+   {
+    "issuer": "BETA Technologies, Inc.",
+    "person": "Clark Kyle",
+    "relationship": "Officer",
+    "units": "10000",
+    "value": "203720.08",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T20:33:26Z",
+    "event_id": "sec:0001959173-26-007319"
+   },
+   {
+    "issuer": "EVERPURE, INC.",
+    "person": "ANDREW W BROWN",
+    "relationship": "Director",
+    "units": "4268",
+    "value": "665936.04",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T20:55:48Z",
+    "event_id": "sec:0001950047-26-010124"
+   },
+   {
+    "issuer": "GRID DYNAMICS HOLDINGS, INC.",
+    "person": "YURY GRYZLOV",
+    "relationship": "Officer",
+    "units": "4849",
+    "value": "38792.00",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T21:35:22Z",
+    "event_id": "sec:0001950047-26-010126"
+   },
+   {
+    "issuer": "HEALTHEQUITY, INC.",
+    "person": "Scott  Cutler",
+    "relationship": "Officer, Director",
+    "units": "1230",
+    "value": "112121.02",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-08T21:46:42Z",
+    "event_id": "sec:0001715537-26-000016"
+   },
+   {
+    "issuer": "Covista Inc.",
+    "person": "Stephen Beard",
+    "relationship": "Director",
+    "units": "3639",
+    "value": "474125.31",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T21:47:40Z",
+    "event_id": "sec:0001958244-26-000650"
+   },
+   {
+    "issuer": "Credo Technology Group Holding Ltd",
+    "person": "Daniel Fleming",
+    "relationship": "Officer",
+    "units": "7580",
+    "value": "1605898.8",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T21:48:06Z",
+    "event_id": "sec:0001958244-26-000651"
+   },
+   {
+    "issuer": "Palo Alto Networks, Inc.",
+    "person": "Lee Klarich",
+    "relationship": "Officer",
+    "units": "60000",
+    "value": "23910000",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T21:48:27Z",
+    "event_id": "sec:0001958244-26-000652"
+   },
+   {
+    "issuer": "HEALTHEQUITY, INC.",
+    "person": "James M. Lucania",
+    "relationship": "Officer",
+    "units": "2822",
+    "value": "257240.29",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-08T21:55:07Z",
+    "event_id": "sec:0001638683-26-000018"
+   },
+   {
+    "issuer": "HEALTHEQUITY, INC.",
+    "person": "Michael  Gathright",
+    "relationship": "Officer",
+    "units": "662",
+    "value": "60344.82",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-08T22:01:26Z",
+    "event_id": "sec:0002076763-26-000009"
+   },
+   {
+    "issuer": "HEALTHEQUITY, INC.",
+    "person": "Stephen Neeleman",
+    "relationship": "Officer, Director",
+    "units": "1095",
+    "value": "99815.07",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-08T22:06:18Z",
+    "event_id": "sec:0001614838-26-000022"
+   },
+   {
+    "issuer": "Kinetik Holdings Inc.",
+    "person": "ISQ Global Fund II GP LLC",
+    "relationship": "10% Stockholder",
+    "units": "119203",
+    "value": "6485835.23",
+    "approx_sale_date": "10/08/2026",
+    "accepted_at": "2026-10-08T22:11:54Z",
+    "event_id": "sec:0000905148-26-004407"
+   },
+   {
+    "issuer": "HEALTHEQUITY, INC.",
+    "person": "Michael Henry Fiore",
+    "relationship": "Former EVP, CCO",
+    "units": "2032",
+    "value": "185227.59",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-08T23:47:45Z",
+    "event_id": "sec:0002016116-26-000022"
+   },
+   {
+    "issuer": "HEALTHEQUITY, INC.",
+    "person": "Delano Ladd",
+    "relationship": "Officer",
+    "units": "1080",
+    "value": "98447.74",
+    "approx_sale_date": "10/06/2026",
+    "accepted_at": "2026-10-08T23:53:55Z",
+    "event_id": "sec:0001683056-26-000022"
+   }
+  ]
+ },
+ "rules": "FORWARD window only; holdout sealed; values are as filed (shares x price), not returns"
+}

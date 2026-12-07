@@ -1,0 +1,158 @@
+<SEC-DOCUMENT>0001193125-26-467374.txt : 20261118
+<SEC-HEADER>0001193125-26-467374.hdr.sgml : 20261118
+<ACCEPTANCE-DATETIME>20261118183004
+ACCESSION NUMBER:		0001193125-26-467374
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261116
+FILED AS OF DATE:		20261118
+DATE AS OF CHANGE:		20261118
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Reddout Mark
+		CENTRAL INDEX KEY:			0002025761
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-13439
+		FILM NUMBER:		261571856
+
+	MAIL ADDRESS:	
+		STREET 1:		19120 KENSWICK DRIVE
+		CITY:			HUMBLE
+		STATE:			TX
+		ZIP:			77338
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Innovex International, Inc.
+		CENTRAL INDEX KEY:			0001042893
+		STANDARD INDUSTRIAL CLASSIFICATION:	OIL & GAS FILED MACHINERY & EQUIPMENT [3533]
+		ORGANIZATION NAME:           	01 Energy & Transportation
+		EIN:				742162088
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		19120 KENSWICK DRIVE
+		CITY:			HUMBLE
+		STATE:			TX
+		ZIP:			77338
+		BUSINESS PHONE:		3463980000
+
+	MAIL ADDRESS:	
+		STREET 1:		19120 KENSWICK DRIVE
+		CITY:			HUMBLE
+		STATE:			TX
+		ZIP:			77338
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	DRIL-QUIP INC
+		DATE OF NAME CHANGE:	19970723
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-16</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001042893</issuerCik>
+        <issuerName>Innovex International, Inc.</issuerName>
+        <issuerTradingSymbol>INVX</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002025761</rptOwnerCik>
+            <rptOwnerName>Reddout Mark</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O INNOVEX INTERNATIONAL, INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>19120 KENSWICK DRIVE</rptOwnerStreet2>
+            <rptOwnerCity>HUMBLE</rptOwnerCity>
+            <rptOwnerState>TX</rptOwnerState>
+            <rptOwnerZipCode>77338</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>President of North America</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>true</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-16</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>6</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>25.00</value>
+                    <footnoteId id="F2"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>119257</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Sales pursuant to a Rule 10b5-1 plan adopted on August 17, 2026.  Partial execution; additional transactions may occur per the plan's terms.</footnote>
+        <footnote id="F2">All shares were sold at the price in column 4.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Matt Steinheider, Attorney-in-Fact for Mark Reddout</signatureName>
+        <signatureDate>2026-11-18</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

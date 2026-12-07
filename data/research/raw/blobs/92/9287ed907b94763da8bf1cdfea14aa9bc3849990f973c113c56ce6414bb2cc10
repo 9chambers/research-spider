@@ -1,0 +1,163 @@
+<SEC-DOCUMENT>0001193125-26-430610.txt : 20261023
+<SEC-HEADER>0001193125-26-430610.hdr.sgml : 20261023
+<ACCEPTANCE-DATETIME>20261023170003
+ACCESSION NUMBER:		0001193125-26-430610
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261022
+FILED AS OF DATE:		20261023
+DATE AS OF CHANGE:		20261023
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			McManus Matt
+		CENTRAL INDEX KEY:			0002067206
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-41168
+		FILM NUMBER:		261482884
+
+	MAIL ADDRESS:	
+		STREET 1:		2942 NORTH 24TH STREET
+		STREET 2:		SUITE 115, #42035
+		CITY:			PHOENIX
+		STATE:			AZ
+		ZIP:			85016
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Fold Holdings, Inc.
+		CENTRAL INDEX KEY:			0001889123
+		STANDARD INDUSTRIAL CLASSIFICATION:	FINANCE SERVICES [6199]
+		ORGANIZATION NAME:           	09 Crypto Assets
+		EIN:				862170416
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		2942 NORTH 24TH STREET SUITE 115, #42035
+		CITY:			PHOENIX
+		STATE:			AZ
+		ZIP:			85016
+		BUSINESS PHONE:		8663653277
+
+	MAIL ADDRESS:	
+		STREET 1:		2942 NORTH 24TH STREET SUITE 115, #42035
+		CITY:			PHOENIX
+		STATE:			AZ
+		ZIP:			85016
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	FTAC Emerald Acquisition Corp.
+		DATE OF NAME CHANGE:	20211116
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Emerald ESG Acquisition Corp
+		DATE OF NAME CHANGE:	20211019
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-22</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001889123</issuerCik>
+        <issuerName>Fold Holdings, Inc.</issuerName>
+        <issuerTradingSymbol>FLD</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002067206</rptOwnerCik>
+            <rptOwnerName>McManus Matt</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>2942 NORTH 24TH ST, SUITE 115, #42035</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>PHOENIX</rptOwnerCity>
+            <rptOwnerState>AZ</rptOwnerState>
+            <rptOwnerZipCode>85016</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>Chief Operating Officer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-22</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>2347</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.510</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>380532</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The sale reported on this Form 4 represents shares sold by Mr. McManus to cover tax withholding obligations in connection with the vesting and settlement of restricted stock units. The sale is mandated by the Issuer's election to require the satisfaction of tax withholding obligations to be funded by a &quot;sell to cover&quot; transaction and does not represent a discretionary transaction by Mr. McManus.</footnote>
+    </footnotes>
+
+    <remarks>Exhibit 24 - Power of Attorney (incorporated by reference to the Power of Attorney filed as Exhibit 24 to the Form 4 filed by Mr. McManus on April 14 2026).</remarks>
+
+    <ownerSignature>
+        <signatureName>/s/ Audrey Bartosh, Attorney-in-Fact</signatureName>
+        <signatureDate>2026-10-23</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

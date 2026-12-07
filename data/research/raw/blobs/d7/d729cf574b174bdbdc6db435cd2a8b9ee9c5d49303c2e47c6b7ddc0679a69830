@@ -1,0 +1,234 @@
+<SEC-DOCUMENT>0001334945-26-000005.txt : 20261022
+<SEC-HEADER>0001334945-26-000005.hdr.sgml : 20261022
+<ACCEPTANCE-DATETIME>20261022172758
+ACCESSION NUMBER:		0001334945-26-000005
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261021
+FILED AS OF DATE:		20261022
+DATE AS OF CHANGE:		20261022
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Tabor A Wellford
+		CENTRAL INDEX KEY:			0001334945
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-41485
+		FILM NUMBER:		261479534
+
+	MAIL ADDRESS:	
+		STREET 1:		2820 SELWYN AVE.
+		STREET 2:		SUITE 550
+		CITY:			CHARLOTTE
+		STATE:			NC
+		ZIP:			28209
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Westrock Coffee Co
+		CENTRAL INDEX KEY:			0001806347
+		STANDARD INDUSTRIAL CLASSIFICATION:	BEVERAGES [2080]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				264767812
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		4009 N. RODNEY PARHAM RD.
+		STREET 2:		3RD FLOOR
+		CITY:			LITTLE ROCK
+		STATE:			AR
+		ZIP:			72212
+		BUSINESS PHONE:		(501) 320-4880
+
+	MAIL ADDRESS:	
+		STREET 1:		4009 N. RODNEY PARHAM RD.
+		STREET 2:		3RD FLOOR
+		CITY:			LITTLE ROCK
+		STATE:			AR
+		ZIP:			72212
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Westrock Coffee Holdings, LLC
+		DATE OF NAME CHANGE:	20200311
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>primary_doc.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-21</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001806347</issuerCik>
+        <issuerName>Westrock Coffee Co</issuerName>
+        <issuerTradingSymbol>WEST</issuerTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001334945</rptOwnerCik>
+            <rptOwnerName>Tabor A Wellford</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>4009 N. RODNEY PARHAM RD., 4TH FLOOR</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>LITTLE ROCK</rptOwnerCity>
+            <rptOwnerState>AR</rptOwnerState>
+            <rptOwnerZipCode>72212</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>5% Convertible Notes due 2029</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>12.84</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-21</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>J</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionTimeliness>
+                <value></value>
+            </transactionTimeliness>
+            <transactionAmounts>
+                <transactionTotalValue>
+                    <value>2000000</value>
+                </transactionTotalValue>
+                <transactionPricePerShare>
+                    <value>2000000</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2029-02-15</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityValue>
+                    <value>2000000</value>
+                </underlyingSecurityValue>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <valueOwnedFollowingTransaction>
+                    <value>0</value>
+                </valueOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>6% Convertible Notes due 2032</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>9.5</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-21</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>J</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionTimeliness>
+                <value></value>
+            </transactionTimeliness>
+            <transactionAmounts>
+                <transactionTotalValue>
+                    <value>2000000</value>
+                </transactionTotalValue>
+                <transactionPricePerShare>
+                    <value>2000000</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2032-01-31</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityValue>
+                    <value>2000000</value>
+                </underlyingSecurityValue>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <valueOwnedFollowingTransaction>
+                    <value>2000000</value>
+                </valueOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">On October 21, 2026, Westrock Coffee Company (the &quot;Issuer&quot;) and the Reporting Person amended and restated the terms of the 5.00% convertible senior notes due 2029 held by the Reporting Person, to, among other things, reduce the conversion price from $12.84 per share to $9.50 per share, extend the maturity date from February 15, 2029 to January 31, 2032, increase the interest rate from 5% to 6% and provide for a cash redemption right of $14.25 per share on an as-converted basis if the closing price of the Issuer's common stock for more than 120 consecutive trading days is equal to or greater than $14.25.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ BY: BLAKE SCHUHMACHER AS ATTORNEY-IN-FACT FOR  A. WELLFORD TABOR</signatureName>
+        <signatureDate>2026-10-22</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

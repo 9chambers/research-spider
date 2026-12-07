@@ -1,0 +1,171 @@
+<SEC-DOCUMENT>0000950103-26-016640.txt : 20261102
+<SEC-HEADER>0000950103-26-016640.hdr.sgml : 20261102
+<ACCEPTANCE-DATETIME>20261102163404
+ACCESSION NUMBER:		0000950103-26-016640
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261101
+FILED AS OF DATE:		20261102
+DATE AS OF CHANGE:		20261102
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Slusser Sarah A
+		CENTRAL INDEX KEY:			0002056951
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-41617
+		FILM NUMBER:		261512922
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O PROLOGIS, INC.
+		STREET 2:		PIER 1, BAY 1
+		CITY:			SAN FRANCISCO
+		STATE:			CA
+		ZIP:			94111
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Nextpower Inc.
+		CENTRAL INDEX KEY:			0001852131
+		STANDARD INDUSTRIAL CLASSIFICATION:	SEMICONDUCTORS & RELATED DEVICES [3674]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				000000000
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0331
+
+	BUSINESS ADDRESS:	
+		STREET 1:		6200 PASEO PADRE PARKWAY
+		CITY:			FREMONT
+		STATE:			CA
+		ZIP:			94555
+		BUSINESS PHONE:		510-270-2500
+
+	MAIL ADDRESS:	
+		STREET 1:		6200 PASEO PADRE PARKWAY
+		CITY:			FREMONT
+		STATE:			CA
+		ZIP:			94555
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Nextracker Inc.
+		DATE OF NAME CHANGE:	20221116
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Nextracker LLC
+		DATE OF NAME CHANGE:	20220215
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Nextracker Inc.
+		DATE OF NAME CHANGE:	20210318
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>FORM 4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-01</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001852131</issuerCik>
+        <issuerName>Nextpower Inc.</issuerName>
+        <issuerTradingSymbol>NXT</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002056951</rptOwnerCik>
+            <rptOwnerName>Slusser Sarah A</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O NEXTPOWER INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>6200 PASEO PADRE PARKWAY</rptOwnerStreet2>
+            <rptOwnerCity>FREMONT</rptOwnerCity>
+            <rptOwnerState>CA</rptOwnerState>
+            <rptOwnerZipCode>94555</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-01</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>2547</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>2547</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Each restricted stock unit (&quot;RSU&quot;) represents a contingent right to receive one share of the Issuer's common stock (&quot;Common Stock&quot;). The RSUs vest 100% as of the last business day preceding the date of the Issuer's next scheduled annual meeting of stockholders, subject to the Reporting Person's continued service to the Issuer through the relevant vesting date and acceleration in certain circumstances.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Philip Reuther, as attorney-in-fact for Sarah Slusser</signatureName>
+        <signatureDate>2026-11-02</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

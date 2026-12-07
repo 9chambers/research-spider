@@ -1,0 +1,186 @@
+<SEC-DOCUMENT>0001174947-26-000940.txt : 20261027
+<SEC-HEADER>0001174947-26-000940.hdr.sgml : 20261027
+<ACCEPTANCE-DATETIME>20261027180413
+ACCESSION NUMBER:		0001174947-26-000940
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261023
+FILED AS OF DATE:		20261027
+DATE AS OF CHANGE:		20261027
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Purkayastha Subrata
+		CENTRAL INDEX KEY:			0001979978
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-05278
+		FILM NUMBER:		261491966
+
+	MAIL ADDRESS:	
+		STREET 1:		140 58TH STREET
+		STREET 2:		BUILDING B SUITE 8E
+		CITY:			BROOKLYN
+		STATE:			NY
+		ZIP:			11220
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			IEH Corp
+		CENTRAL INDEX KEY:			0000050292
+		STANDARD INDUSTRIAL CLASSIFICATION:	ELECTRONIC CONNECTORS [3678]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				135549345
+		STATE OF INCORPORATION:			NY
+		FISCAL YEAR END:			0331
+
+	BUSINESS ADDRESS:	
+		STREET 1:		140 58TH ST BLDG B UNIT 8E
+		CITY:			BROOKLYN
+		STATE:			NY
+		ZIP:			11220
+		BUSINESS PHONE:		7184924440
+
+	MAIL ADDRESS:	
+		STREET 1:		140 58TH STREET BUILDING B SUITE 8E
+		CITY:			BROOKLYN
+		STATE:			NY
+		ZIP:			11220
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	IEH CORPORATION
+		DATE OF NAME CHANGE:	19920703
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	INDUSTRIAL ELECTRONIC HARDWARE CORP
+		DATE OF NAME CHANGE:	19890123
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	INDUSTRIAL HEAT TREATING CO INC
+		DATE OF NAME CHANGE:	19670926
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-23</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0000050292</issuerCik>
+        <issuerName>IEH Corp</issuerName>
+        <issuerTradingSymbol>IEHC</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001979978</rptOwnerCik>
+            <rptOwnerName>Purkayastha Subrata</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>140 58TH STREET</rptOwnerStreet1>
+            <rptOwnerStreet2>SUITE 8E</rptOwnerStreet2>
+            <rptOwnerCity>BROOKLYN</rptOwnerCity>
+            <rptOwnerState>NY</rptOwnerState>
+            <rptOwnerZipCode>11220</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>Chief Financial Officer</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Non-qualified stock options</value>
+                <footnoteId id="F1"/>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>29.60</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-23</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>M</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>35000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.00</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <value>2026-10-23</value>
+            </exerciseDate>
+            <expirationDate>
+                <value>2036-10-23</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>common stock, par value $0.01 per share</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>35000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>70000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Non-qualified stock options to purchase common stock, par value $0.01 per share</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Steven Glauberman, as attorney-in-fact for Subrata Purkayastha</signatureName>
+        <signatureDate>2026-10-27</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,178 @@
+<SEC-DOCUMENT>0000043920-26-000150.txt : 20261104
+<SEC-HEADER>0000043920-26-000150.hdr.sgml : 20261104
+<ACCEPTANCE-DATETIME>20261104163941
+ACCESSION NUMBER:		0000043920-26-000150
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261102
+FILED AS OF DATE:		20261104
+DATE AS OF CHANGE:		20261104
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Hoffman Leonard Dennis Jr
+		CENTRAL INDEX KEY:			0002089686
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-00566
+		FILM NUMBER:		261523255
+
+	MAIL ADDRESS:	
+		STREET 1:		425 WINTER ROAD
+		CITY:			DELAWARE
+		STATE:			OH
+		ZIP:			43015
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			GREIF, INC
+		CENTRAL INDEX KEY:			0000043920
+		STANDARD INDUSTRIAL CLASSIFICATION:	METAL SHIPPING BARRELS, DRUMS, KEGS & PAILS [3412]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				314388903
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0930
+
+	BUSINESS ADDRESS:	
+		STREET 1:		425 WINTER ROAD
+		CITY:			DELAWARE
+		STATE:			OH
+		ZIP:			43015
+		BUSINESS PHONE:		7405496000
+
+	MAIL ADDRESS:	
+		STREET 1:		425 WINTER ROAD
+		CITY:			DELAWARE
+		STATE:			OH
+		ZIP:			43015
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	GREIF INC
+		DATE OF NAME CHANGE:	20030610
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	GREIF BROTHERS CORP
+		DATE OF NAME CHANGE:	19920703
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	GREIF BROTHERS COOPERAGE CORP
+		DATE OF NAME CHANGE:	19690820
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>form4.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-02</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000043920</issuerCik>
+        <issuerName>GREIF, INC</issuerName>
+        <issuerTradingSymbol>GEF, GEF-B</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002089686</rptOwnerCik>
+            <rptOwnerName>Hoffman Leonard Dennis Jr</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>425</rptOwnerStreet1>
+            <rptOwnerStreet2>WINTER ROAD</rptOwnerStreet2>
+            <rptOwnerCity>DELAWARE</rptOwnerCity>
+            <rptOwnerState>OH</rptOwnerState>
+            <rptOwnerZipCode>43015</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isOfficer>1</isOfficer>
+            <officerTitle>Senior VP, General Counsel</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Restricted Stock Unit</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-02</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>3834</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F1"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>3834</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>11796</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Each restricted stock unit represents a contingent right to receive one share of Class A common stock upon vesting (or or about January 15, 2030).</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Leonard Dennis Hoffman Jr.</signatureName>
+        <signatureDate>2026-11-04</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

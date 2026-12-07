@@ -1,0 +1,243 @@
+<SEC-DOCUMENT>0001493152-26-052421.txt : 20261116
+<SEC-HEADER>0001493152-26-052421.hdr.sgml : 20261116
+<ACCEPTANCE-DATETIME>20261116162526
+ACCESSION NUMBER:		0001493152-26-052421
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261116
+FILED AS OF DATE:		20261116
+DATE AS OF CHANGE:		20261116
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Wang Alvin
+		CENTRAL INDEX KEY:			0001970818
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-41646
+		FILM NUMBER:		261561573
+
+	MAIL ADDRESS:	
+		STREET 1:		4556 EL CAMINO REAL B10 #75
+		CITY:			LOS ALTOS
+		STATE:			CA
+		ZIP:			94022
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Four Leaf Acquisition Corp
+		CENTRAL INDEX KEY:			0001936255
+		STANDARD INDUSTRIAL CLASSIFICATION:	BLANK CHECKS [6770]
+		ORGANIZATION NAME:           	05 Real Estate & Construction
+		EIN:				881178935
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		600 PARK OFFICES DRIVE, SUITE 300-4133
+		CITY:			DURHAM
+		STATE:			NC
+		ZIP:			27713
+		BUSINESS PHONE:		650-720-5626
+
+	MAIL ADDRESS:	
+		STREET 1:		600 PARK OFFICES DRIVE, SUITE 300-4133
+		CITY:			DURHAM
+		STATE:			NC
+		ZIP:			27713
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-16</periodOfReport>
+
+    <notSubjectToSection16>1</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001936255</issuerCik>
+        <issuerName>Four Leaf Acquisition Corp</issuerName>
+        <issuerTradingSymbol>FORL</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001970818</rptOwnerCik>
+            <rptOwnerName>Wang Alvin</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>4546 EL CAMINO REAL B10 #715</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>LOS ALTOS</rptOwnerCity>
+            <rptOwnerState>CA</rptOwnerState>
+            <rptOwnerZipCode>94022</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>1</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Class B Common Stock</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-16</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>J</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+                <footnoteId id="F2"/>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>1305250</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.00</value>
+                    <footnoteId id="F3"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F1"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>1305250</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>0</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>Through ALWA Sponsor LLC</value>
+                    <footnoteId id="F4"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Warrant</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>11.50</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-16</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>J</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+                <footnoteId id="F2"/>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>350000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.00</value>
+                    <footnoteId id="F3"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F5"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F6"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>350000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>0</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>Through ALWA Sponsor LLC</value>
+                    <footnoteId id="F4"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">As described in the issuer's registration statement on Form S-1 (File No. 333-267399) under the heading &quot;Description of Securities,&quot; the shares of Class B common stock of the issuer will automatically convert into shares of Class A common stock of the issuer at the time of the issuer's initial business combination, on a one-for-one basis, subject to certain adjustments described therein, and have no expiration date.</footnote>
+        <footnote id="F2">On November 16, 2026, Alvin Wang LLC, an entity controlled by the Reporting Person, resigned as the managing member of ALWA Sponsor LLC (the &quot;Sponsor&quot;). As a result of such resignation, the Reporting Person is no longer deemed to have beneficial ownership, directly or indirectly, of the reported securities held by the Sponsor.</footnote>
+        <footnote id="F3">Alvin Wang LLC transferred its membership interest in the Sponsor pursuant to certain purchase agreement dated November 16, 2026, representing approximately 81.39% of the Sponsor's total membership interests, to Remcan Holdings LLC. The aggregate consideration for the transfer is USD 2,000,000, payable in two installments: USD 1,000,000 becomes due upon the closing of the issuer's business combination, and USD 1,000,000 becomes due within ninety days thereafter. In connection with the transfer, Alvin Wang LLC resigned as the managing member of the Sponsor.</footnote>
+        <footnote id="F4">The Reporting Person controls Alvin Wang LLC, which was the managing member of the Sponsor and, as such, the Reporting Person may have been deemed to have beneficial ownership of the reported securities held by the Sponsor. On November 16, 2026, Alvin Wang LLC resigned as the managing member of the Sponsor. As a result of such resignation, the Reporting Person is no longer deemed to have beneficial ownership, directly or indirectly, of the reported securities.</footnote>
+        <footnote id="F5">The warrants become exercisable on the later of (i) 30 days after the completion of the issuer's initial business combination and (ii) 12 months from the date of the issuer's final prospectus filed in connection with the issuer's initial public offer dated March 22, 2023 (File No. 333-267399).</footnote>
+        <footnote id="F6">The warrants expire 5 years after the completion of the issuer's initial business combination or earlier upon redemption or liquidation, as described in the registrant's prospectus filed with the SEC.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Alvin Wang</signatureName>
+        <signatureDate>2026-11-16</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,165 @@
+<SEC-DOCUMENT>0001225208-26-008479.txt : 20261020
+<SEC-HEADER>0001225208-26-008479.hdr.sgml : 20261020
+<ACCEPTANCE-DATETIME>20261020174247
+ACCESSION NUMBER:		0001225208-26-008479
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261016
+FILED AS OF DATE:		20261020
+DATE AS OF CHANGE:		20261020
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Nash Sarah E
+		CENTRAL INDEX KEY:			0001345709
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-08344
+		FILM NUMBER:		261473796
+
+	MAIL ADDRESS:	
+		STREET 1:		THREE LIMITED PARKWAY
+		CITY:			COLUMBUS
+		STATE:			OH
+		ZIP:			43230
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Bath & Body Works, Inc.
+		CENTRAL INDEX KEY:			0000701985
+		STANDARD INDUSTRIAL CLASSIFICATION:	RETAIL-RETAIL STORES, NEC [5990]
+		ORGANIZATION NAME:           	07 Trade & Services
+		EIN:				311029810
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0130
+
+	BUSINESS ADDRESS:	
+		STREET 1:		THREE LIMITED PKWY
+		STREET 2:		P O BOX 16000
+		CITY:			COLUMBUS
+		STATE:			OH
+		ZIP:			43230
+		BUSINESS PHONE:		6144157000
+
+	MAIL ADDRESS:	
+		STREET 1:		THREE LIMITED PARKWAY
+		STREET 2:		P.O. BOX 16000
+		CITY:			COLUMBUS
+		STATE:			OH
+		ZIP:			43230
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	L Brands, Inc.
+		DATE OF NAME CHANGE:	20130322
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	LIMITED BRANDS INC
+		DATE OF NAME CHANGE:	20020613
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	LIMITED INC
+		DATE OF NAME CHANGE:	19920703
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>doc4.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-16</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000701985</issuerCik>
+        <issuerName>Bath &amp; Body Works, Inc.</issuerName>
+        <issuerTradingSymbol>BBWI</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001345709</rptOwnerCik>
+            <rptOwnerName>Nash Sarah E</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>THREE LIMITED PARKWAY</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>COLUMBUS</rptOwnerCity>
+            <rptOwnerState>OH</rptOwnerState>
+            <rptOwnerZipCode>43230</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock, $0.50 par value</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-16</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>0.6920</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>20.5650</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>299101.0000</value>
+                    <footnoteId id="F2"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable></derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Fractional shares were sold in conjunction with a transfer of shares between the individual's personal brokerage accounts.</footnote>
+        <footnote id="F2">Total includes 206.922 shares acquired pursuant to the Issuer's Dividend Reinvestment Plan.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>Robert J. Tannous, Attorney-in-Fact</signatureName>
+        <signatureDate>2026-10-20</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

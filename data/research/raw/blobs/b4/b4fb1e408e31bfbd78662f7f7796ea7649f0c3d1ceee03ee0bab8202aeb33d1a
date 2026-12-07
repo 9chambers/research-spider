@@ -1,0 +1,175 @@
+<SEC-DOCUMENT>0001193125-26-445773.txt : 20261103
+<SEC-HEADER>0001193125-26-445773.hdr.sgml : 20261103
+<ACCEPTANCE-DATETIME>20261103185208
+ACCESSION NUMBER:		0001193125-26-445773
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261102
+FILED AS OF DATE:		20261103
+DATE AS OF CHANGE:		20261103
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Culleton Bruce
+		CENTRAL INDEX KEY:			0001983742
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-40560
+		FILM NUMBER:		261519547
+
+	MAIL ADDRESS:	
+		STREET 1:		2000 FRONTIS PLAZA BLVD.
+		STREET 2:		SUITE 250
+		CITY:			WINSTON-SALEM
+		STATE:			NC
+		ZIP:			27103
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			PROKIDNEY CORP.
+		CENTRAL INDEX KEY:			0001850270
+		STANDARD INDUSTRIAL CLASSIFICATION:	BIOLOGICAL PRODUCTS (NO DIAGNOSTIC SUBSTANCES) [2836]
+		ORGANIZATION NAME:           	03 Life Sciences
+		EIN:				981586514
+		STATE OF INCORPORATION:			E9
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		2000 FRONTIS PLAZA BLVD.
+		STREET 2:		SUITE 250
+		CITY:			WINSTON-SALEM
+		STATE:			NC
+		ZIP:			27103
+		BUSINESS PHONE:		336-999-7028
+
+	MAIL ADDRESS:	
+		STREET 1:		2000 FRONTIS PLAZA BLVD.
+		STREET 2:		SUITE 250
+		CITY:			WINSTON-SALEM
+		STATE:			NC
+		ZIP:			27103
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Social Capital Suvretta Holdings Corp. III
+		DATE OF NAME CHANGE:	20210310
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-02</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001850270</issuerCik>
+        <issuerName>PROKIDNEY CORP.</issuerName>
+        <issuerTradingSymbol>PROK</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001983742</rptOwnerCik>
+            <rptOwnerName>Culleton Bruce</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O PROKIDNEY CORP</rptOwnerStreet1>
+            <rptOwnerStreet2>2000 FRONTIS PLAZA BLVD, SUITE 250</rptOwnerStreet2>
+            <rptOwnerCity>WINSTON SALEM</rptOwnerCity>
+            <rptOwnerState>NC</rptOwnerState>
+            <rptOwnerZipCode>27103</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>Chief Executive Officer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Employee stock option (right to buy)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>1.69</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-02</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>500000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2033-12-03</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>500000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>500000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">This performance-based stock option was granted on December 3, 2023. On November 2, 2026, the Company's board of directors certified achievement of the performance goal at 100%. In addition to the achievement of the performance goal, the options are subject to time vesting requirements under which 25% vested on November 2, 2026 and the remaining 75% vests in equal installments of 125,000 shares on each of February 15, 2027, May 15, 2027 and August 15, 2027.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Todd Girolamo, attorney in fact</signatureName>
+        <signatureDate>2026-11-03</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

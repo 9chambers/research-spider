@@ -1,0 +1,216 @@
+{
+ "url": "https://arxiv.org/abs/2610.03369",
+ "final_url": "https://arxiv.org/abs/2610.03369",
+ "status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "kind": "html",
+ "retrieved_at": "2026-10-09T02:55:33+00:00",
+ "request_id": "f2cbfef13789b424",
+ "sha256": "eef5e4c16b149a2a6d737063a13626720041211030129c8484a6064fa082dada",
+ "size": 43664,
+ "title": "[2610.03369] Mixture-of-Experts for Cryptocurrency Order Execution: Training Stability, Tail Risk, and Failure Modes",
+ "headings": [
+  {
+   "level": "h1",
+   "text": "Quantitative Finance > Trading and Market Microstructure"
+  },
+  {
+   "level": "h1",
+   "text": "Title:Mixture-of-Experts for Cryptocurrency Order Execution: Training Stability, Tail Risk, and Failure Modes"
+  },
+  {
+   "level": "h2",
+   "text": "Submission history"
+  },
+  {
+   "level": "h2",
+   "text": "Access Paper:"
+  },
+  {
+   "level": "h3",
+   "text": "Current browse context:"
+  },
+  {
+   "level": "h3",
+   "text": "References & Citations"
+  },
+  {
+   "level": "h2",
+   "text": "BibTeX formatted citation"
+  },
+  {
+   "level": "h3",
+   "text": "Bookmark"
+  },
+  {
+   "level": "h1",
+   "text": "Bibliographic and Citation Tools"
+  },
+  {
+   "level": "h1",
+   "text": "Code, Data and Media Associated with this Article"
+  },
+  {
+   "level": "h1",
+   "text": "Demos"
+  },
+  {
+   "level": "h1",
+   "text": "Recommenders and Search Tools"
+  },
+  {
+   "level": "h1",
+   "text": "arXivLabs: experimental projects with community collaborators"
+  }
+ ],
+ "meta": {
+  "viewport": "width=device-width, initial-scale=1",
+  "msapplication-tilecolor": "#da532c",
+  "theme-color": "#ffffff",
+  "description": "Abstract page for arXiv paper 2610.03369: Mixture-of-Experts for Cryptocurrency Order Execution: Training Stability, Tail Risk, and Failure Modes",
+  "og:type": "website",
+  "og:site_name": "arXiv.org",
+  "og:title": "Mixture-of-Experts for Cryptocurrency Order Execution: Training Stability, Tail Risk, and Failure Modes",
+  "og:url": "https://arxiv.org/abs/2610.03369v1",
+  "og:image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+  "og:image:secure_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+  "og:image:width": "1200",
+  "og:image:height": "700",
+  "og:image:alt": "arXiv logo",
+  "og:description": "Deep reinforcement-learning policies for order execution can vary substantially across training seeds, so apparent architectural gains may reflect favourable training realisations rather than reproducible properties of the architecture. We evaluate vanilla Double Deep Q-Learning (DDQL), K-means-partitioned mixtures of DDQL experts at $K \\in \\{2, 4, 8\\}$, and dense networks parameter-matched to the $K{=}4$ and $K{=}8$ expert budgets on 5-minute mean-aggregated BTC/USDT limit order book data from Binance. No learned configuration significantly improves mean implementation shortfall over DDQL. Under the reported specification, all have higher mean shortfall than TWAP (0.39 bps) and immediate liquidation (0.21 bps) in an environment whose frictionless replay and terminal-urgency penalty make early liquidation nearly costless; 11/100 vanilla-DDQL runs, versus none in either MoE $K{\\geq}4$ arm, converge to a policy that waits until forced liquidation. We then decompose this specification on ",
+  "twitter:site": "@arxiv",
+  "twitter:card": "summary",
+  "twitter:title": "Mixture-of-Experts for Cryptocurrency Order Execution: Training...",
+  "twitter:description": "Deep reinforcement-learning policies for order execution can vary substantially across training seeds, so apparent architectural gains may reflect favourable training realisations rather than...",
+  "twitter:image": "https://static.arxiv.org/icons/twitter/arxiv-logo-twitter-square.png",
+  "twitter:image:alt": "arXiv logo",
+  "citation_title": "Mixture-of-Experts for Cryptocurrency Order Execution: Training Stability, Tail Risk, and Failure Modes",
+  "citation_author": "Habibnia, Ali",
+  "citation_date": "2026/10/02",
+  "citation_online_date": "2026/10/02",
+  "citation_pdf_url": "https://arxiv.org/pdf/2610.03369",
+  "citation_arxiv_id": "2610.03369",
+  "citation_abstract": "Deep reinforcement-learning policies for order execution can vary substantially across training seeds, so apparent architectural gains may reflect favourable training realisations rather than reproducible properties of the architecture. We evaluate vanilla Double Deep Q-Learning (DDQL), K-means-partitioned mixtures of DDQL experts at $K \\in \\{2, 4, 8\\}$, and dense networks parameter-matched to the $K{=}4$ and $K{=}8$ expert budgets on 5-minute mean-aggregated BTC/USDT limit order book data from Binance. No learned configuration significantly improves mean implementation shortfall over DDQL. Under the reported specification, all have higher mean shortfall than TWAP (0.39 bps) and immediate liquidation (0.21 bps) in an environment whose frictionless replay and terminal-urgency penalty make early liquidation nearly costless; 11/100 vanilla-DDQL runs, versus none in either MoE $K{\\geq}4$ arm, converge to a policy that waits until forced liquidation. We then decompose this specification on "
+ },
+ "canonical": "https://arxiv.org/abs/2610.03369",
+ "links": [
+  "#content",
+  "https://arxiv.org/IgnoreMe",
+  "https://arxiv.org/",
+  "https://arxiv.org/search",
+  "https://arxiv.org/user/create",
+  "https://info.arxiv.org/about/donate.html",
+  "https://arxiv.org/login",
+  "https://arxiv.org/search/advanced",
+  "https://arxiv.org/search/q-fin?searchtype=author&query=Ardaiz,+A",
+  "https://arxiv.org/search/q-fin?searchtype=author&query=Budati,+V",
+  "https://arxiv.org/search/q-fin?searchtype=author&query=Habibnia,+A",
+  "/pdf/2610.03369",
+  "https://arxiv.org/html/2610.03369v1",
+  "https://arxiv.org/abs/2610.03369",
+  "https://arxiv.org/abs/2610.03369v1",
+  "https://doi.org/10.48550/arXiv.2610.03369",
+  "/show-email/f806b79c/2610.03369",
+  "/pdf/2610.03369",
+  "https://arxiv.org/html/2610.03369v1",
+  "/src/2610.03369",
+  "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "/prevnext?id=2610.03369&function=prev&context=q-fin.TR",
+  "/prevnext?id=2610.03369&function=next&context=q-fin.TR",
+  "/list/q-fin.TR/new",
+  "/list/q-fin.TR/recent",
+  "/list/q-fin.TR/2026-10",
+  "/abs/2610.03369?context=cs",
+  "/abs/2610.03369?context=cs.LG",
+  "/abs/2610.03369?context=q-fin",
+  "https://ui.adsabs.harvard.edu/abs/arXiv:2610.03369",
+  "https://scholar.google.com/scholar_lookup?arxiv_id=2610.03369",
+  "https://api.semanticscholar.org/arXiv:2610.03369",
+  "http://www.bibsonomy.org/BibtexHandler?requTask=upload&url=https://arxiv.org/abs/2610.03369&description=Mixture-of-Experts for Cryptocurrency Order Execution: Training Stability, Tail Risk, and Failure Modes",
+  "https://reddit.com/submit?url=https://arxiv.org/abs/2610.03369&title=Mixture-of-Experts for Cryptocurrency Order Execution: Training Stability, Tail Risk, and Failure Modes",
+  "https://info.arxiv.org/labs/showcase.html#arxiv-bibliographic-explorer",
+  "https://www.connectedpapers.com/about",
+  "https://www.litmaps.co/",
+  "https://www.scite.ai/",
+  "https://alphaxiv.org/",
+  "https://www.catalyzex.com",
+  "https://dagshub.com/",
+  "http://gotit.pub/faq",
+  "https://huggingface.co/huggingface",
+  "https://sciencecast.org/welcome",
+  "https://replicate.com/docs/arxiv/about",
+  "https://huggingface.co/docs/hub/spaces",
+  "https://txyz.ai",
+  "https://influencemap.cmlab.dev/",
+  "https://core.ac.uk/services/recommender",
+  "https://info.arxiv.org/labs/index.html",
+  "/auth/show-endorsers/2610.03369",
+  "javascript:setMathjaxCookie()",
+  "https://info.arxiv.org/help/mathjax.html",
+  "https://info.arxiv.org/about/ourmembers.html",
+  "https://info.arxiv.org/about",
+  "https://info.arxiv.org/help",
+  "https://info.arxiv.org/help/contact.html",
+  "https://info.arxiv.org/help/subscribe",
+  "https://info.arxiv.org/help/license/index.html",
+  "https://info.arxiv.org/help/policies/privacy_policy.html",
+  "https://info.arxiv.org/help/web_accessibility.html",
+  "https://status.arxiv.org",
+  "https://www.simonsfoundation.org/",
+  "https://www.sfi.org.bm/",
+  "https://www.schmidtsciences.org/"
+ ],
+ "text": "Quantitative Finance > Trading and Market Microstructure [Submitted on 2 Oct 2026] Title:Mixture-of-Experts for Cryptocurrency Order Execution: Training Stability, Tail Risk, and Failure Modes Authors:Alexander Ardaiz, Varun Budati, Ali Habibnia View a PDF of the paper titled Mixture-of-Experts for Cryptocurrency Order Execution: Training Stability, Tail Risk, and Failure Modes, by Alexander Ardaiz and 2 other authors View PDF HTML (experimental) Abstract:Deep reinforcement-learning policies for order execution can vary substantially across training seeds, so apparent architectural gains may reflect favourable training realisations rather than reproducible properties of the architecture. We evaluate vanilla Double Deep Q-Learning (DDQL), K-means-partitioned mixtures of DDQL experts at $K \\in \\{2, 4, 8\\}$, and dense networks parameter-matched to the $K{=}4$ and $K{=}8$ expert budgets on 5-minute mean-aggregated BTC/USDT limit order book data from Binance. No learned configuration significantly improves mean implementation shortfall over DDQL. Under the reported specification, all have higher mean shortfall than TWAP (0.39 bps) and immediate liquidation (0.21 bps) in an environment whose frictionless replay and terminal-urgency penalty make early liquidation nearly costless; 11/100 vanilla-DDQL runs, versus none in either MoE $K{\\geq}4$ arm, converge to a policy that waits until forced liquidation. We then decompose this specification on a device-matched baseline. Annealed exploration alone eliminates observed collapses (12/100 to 0/100; exact McNemar $p{=}4.9{\\times}10^{-4}$), matching the elimination under expert partitioning. Combining annealed exploration with the aligned reward restores collapse in 19/30 runs; with all three specification changes, it rises to 48/100. In this environment, expert partitioning is unnecessary to suppress collapse and appears to mask a training-specification failure rather than confer an intrinsic performance benefit. No MoE $K{=}8$ run collapses under any of the six specifications tested. Across-seed dispersion is lowest at $K{=}8$ but non-monotone and not robust to family-wise adjustment, while within-policy tail risk worsens monotonically with $K$. The apparent attribution of the failure mode reverses between 30 and 100 seeds, illustrating the importance of repeated-seed evaluation. Subjects: Trading and Market Microstructure (q-fin.TR); Machine Learning (cs.LG) Cite as: arXiv:2610.03369 [q-fin.TR] (or arXiv:2610.03369v1 [q-fin.TR] for this version) https://doi.org/10.48550/arXiv.2610.03369 arXiv-issued DOI via DataCite (pending registration) Submission history From: Ali Habibnia [view email] [v1] Fri, 2 Oct 2026 14:27:26 UTC (104 KB) Full-text links: Access Paper: View a PDF of the paper titled Mixture-of-Experts for Cryptocurrency Order Execution: Training Stability, Tail Risk, and Failure Modes, by Alexander Ardaiz and 2 other authors View PDF HTML (experimental) TeX Source view license Current browse context: q-fin.TR < prev | next > new | recent | 2026-10 Change to browse by: cs cs.LG q-fin References & Citations Google Scholar Semantic Scholar Loading... Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer (What is the Explorer?) Connected Papers Toggle Connected Papers (What is Connected Papers?) Litmaps Toggle Litmaps (What is Litmaps?) scite.ai Toggle scite Smart Citations (What are Smart Citations?) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv (What is alphaXiv?) Links to Code Toggle CatalyzeX Code Finder for Papers (What is CatalyzeX?) DagsHub Toggle DagsHub (What is DagsHub?) GotitPub Toggle Gotit.pub (What is GotitPub?) Huggingface Toggle Hugging Face (What is Huggingface?) ScienceCast Toggle ScienceCast (What is ScienceCast?) Demos Demos Replicate Toggle Replicate (What is Replicate?) Spaces Toggle Hugging Face Spaces (What is Spaces?) Spaces Toggle TXYZ.AI (What is TXYZ.AI?) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower (What are Influence Flowers?) Core recommender toggle CORE Recommender (What is CORE?) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs. Which authors of this paper are endorsers? | Disable MathJax (What is MathJax?)",
+ "main_text": "Quantitative Finance > Trading and Market Microstructure [Submitted on 2 Oct 2026] Title:Mixture-of-Experts for Cryptocurrency Order Execution: Training Stability, Tail Risk, and Failure Modes Authors:Alexander Ardaiz, Varun Budati, Ali Habibnia View a PDF of the paper titled Mixture-of-Experts for Cryptocurrency Order Execution: Training Stability, Tail Risk, and Failure Modes, by Alexander Ardaiz and 2 other authors View PDF HTML (experimental) Abstract:Deep reinforcement-learning policies for order execution can vary substantially across training seeds, so apparent architectural gains may reflect favourable training realisations rather than reproducible properties of the architecture. We evaluate vanilla Double Deep Q-Learning (DDQL), K-means-partitioned mixtures of DDQL experts at $K \\in \\{2, 4, 8\\}$, and dense networks parameter-matched to the $K{=}4$ and $K{=}8$ expert budgets on 5-minute mean-aggregated BTC/USDT limit order book data from Binance. No learned configuration significantly improves mean implementation shortfall over DDQL. Under the reported specification, all have higher mean shortfall than TWAP (0.39 bps) and immediate liquidation (0.21 bps) in an environment whose frictionless replay and terminal-urgency penalty make early liquidation nearly costless; 11/100 vanilla-DDQL runs, versus none in either MoE $K{\\geq}4$ arm, converge to a policy that waits until forced liquidation. We then decompose this specification on a device-matched baseline. Annealed exploration alone eliminates observed collapses (12/100 to 0/100; exact McNemar $p{=}4.9{\\times}10^{-4}$), matching the elimination under expert partitioning. Combining annealed exploration with the aligned reward restores collapse in 19/30 runs; with all three specification changes, it rises to 48/100. In this environment, expert partitioning is unnecessary to suppress collapse and appears to mask a training-specification failure rather than confer an intrinsic performance benefit. No MoE $K{=}8$ run collapses under any of the six specifications tested. Across-seed dispersion is lowest at $K{=}8$ but non-monotone and not robust to family-wise adjustment, while within-policy tail risk worsens monotonically with $K$. The apparent attribution of the failure mode reverses between 30 and 100 seeds, illustrating the importance of repeated-seed evaluation. Subjects: Trading and Market Microstructure (q-fin.TR); Machine Learning (cs.LG) Cite as: arXiv:2610.03369 [q-fin.TR] (or arXiv:2610.03369v1 [q-fin.TR] for this version) https://doi.org/10.48550/arXiv.2610.03369 arXiv-issued DOI via DataCite (pending registration) Submission history From: Ali Habibnia [view email] [v1] Fri, 2 Oct 2026 14:27:26 UTC (104 KB) Full-text links: Access Paper: View a PDF of the paper titled Mixture-of-Experts for Cryptocurrency Order Execution: Training Stability, Tail Risk, and Failure Modes, by Alexander Ardaiz and 2 other authors View PDF HTML (experimental) TeX Source view license Current browse context: q-fin.TR < prev | next > new | recent | 2026-10 Change to browse by: cs cs.LG q-fin References & Citations Google Scholar Semantic Scholar Loading... Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer (What is the Explorer?) Connected Papers Toggle Connected Papers (What is Connected Papers?) Litmaps Toggle Litmaps (What is Litmaps?) scite.ai Toggle scite Smart Citations (What are Smart Citations?) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv (What is alphaXiv?) Links to Code Toggle CatalyzeX Code Finder for Papers (What is CatalyzeX?) DagsHub Toggle DagsHub (What is DagsHub?) GotitPub Toggle Gotit.pub (What is GotitPub?) Huggingface Toggle Hugging Face (What is Huggingface?) ScienceCast Toggle ScienceCast (What is ScienceCast?) Demos Demos Replicate Toggle Replicate (What is Replicate?) Spaces Toggle Hugging Face Spaces (What is Spaces?) Spaces Toggle TXYZ.AI (What is TXYZ.AI?) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower (What are Influence Flowers?) Core recommender toggle CORE Recommender (What is CORE?) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs. Which authors of this paper are endorsers? | Disable MathJax (What is MathJax?)",
+ "structured": {
+  "json_ld": [],
+  "open_graph": {
+   "og:type": "website",
+   "og:site_name": "arXiv.org",
+   "og:title": "Mixture-of-Experts for Cryptocurrency Order Execution: Training Stability, Tail Risk, and Failure Modes",
+   "og:url": "https://arxiv.org/abs/2610.03369v1",
+   "og:image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "og:image:secure_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "og:image:width": "1200",
+   "og:image:height": "700",
+   "og:image:alt": "arXiv logo",
+   "og:description": "Deep reinforcement-learning policies for order execution can vary substantially across training seeds, so apparent architectural gains may reflect favourable training realisations rather than reproducible properties of the architecture. We evaluate vanilla Double Deep Q-Learning (DDQL), K-means-partitioned mixtures of DDQL experts at $K \\in \\{2, 4, 8\\}$, and dense networks parameter-matched to the $K{=}4$ and $K{=}8$ expert budgets on 5-minute mean-aggregated BTC/USDT limit order book data from Binance. No learned configuration significantly improves mean implementation shortfall over DDQL. Under the reported specification, all have higher mean shortfall than TWAP (0.39 bps) and immediate liquidation (0.21 bps) in an environment whose frictionless replay and terminal-urgency penalty make early liquidation nearly costless; 11/100 vanilla-DDQL runs, versus none in either MoE $K{\\geq}4$ arm, converge to a policy that waits until forced liquidation. We then decompose this specification on ",
+   "twitter:site": "@arxiv",
+   "twitter:card": "summary",
+   "twitter:title": "Mixture-of-Experts for Cryptocurrency Order Execution: Training...",
+   "twitter:description": "Deep reinforcement-learning policies for order execution can vary substantially across training seeds, so apparent architectural gains may reflect favourable training realisations rather than...",
+   "twitter:image": "https://static.arxiv.org/icons/twitter/arxiv-logo-twitter-square.png",
+   "twitter:image:alt": "arXiv logo"
+  },
+  "microdata": []
+ },
+ "tables": [
+  {
+   "caption": null,
+   "header": null,
+   "rows": [
+    [
+     "Subjects:",
+     "Trading and Market Microstructure (q-fin.TR); Machine Learning (cs.LG)"
+    ],
+    [
+     "Cite as:",
+     "arXiv:2610.03369 [q-fin.TR]"
+    ],
+    [
+     null,
+     "(or arXiv:2610.03369v1 [q-fin.TR] for this version)"
+    ],
+    [
+     null,
+     "https://doi.org/10.48550/arXiv.2610.03369 Focus to learn more arXiv-issued DOI via DataCite (pending registration)"
+    ]
+   ]
+  }
+ ],
+ "simhash": "46af5f15acdca49a",
+ "pii": {},
+ "pii_redacted": false,
+ "near_duplicate_of": null,
+ "raw_file": "raw/705c13c89d501a91/20261009T025533Z_eef5e4c16b14.html"
+}

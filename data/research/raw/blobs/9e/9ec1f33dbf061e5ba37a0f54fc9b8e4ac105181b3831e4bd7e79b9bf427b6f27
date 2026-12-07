@@ -1,0 +1,186 @@
+<SEC-DOCUMENT>0001493152-26-048764.txt : 20261027
+<SEC-HEADER>0001493152-26-048764.hdr.sgml : 20261027
+<ACCEPTANCE-DATETIME>20261027183843
+ACCESSION NUMBER:		0001493152-26-048764
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261023
+FILED AS OF DATE:		20261027
+DATE AS OF CHANGE:		20261027
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Carter Pamela L
+		CENTRAL INDEX KEY:			0001396958
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-41210
+		FILM NUMBER:		261492032
+
+	MAIL ADDRESS:	
+		STREET 1:		1701 E MOSSY OAKS ROAD
+		CITY:			SPRING
+		STATE:			TX
+		ZIP:			77389
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Canton Strategic Holdings, Inc.
+		CENTRAL INDEX KEY:			0001861657
+		STANDARD INDUSTRIAL CLASSIFICATION:	FINANCE SERVICES [6199]
+		ORGANIZATION NAME:           	09 Crypto Assets
+		EIN:				842642541
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1460 BROADWAY
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10036
+		BUSINESS PHONE:		(212) 210-6006
+
+	MAIL ADDRESS:	
+		STREET 1:		1460 BROADWAY
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10036
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Tharimmune, Inc.
+		DATE OF NAME CHANGE:	20230925
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Tharimmune, Inc
+		DATE OF NAME CHANGE:	20230925
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Hillstream BioPharma Inc.
+		DATE OF NAME CHANGE:	20210511
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-23</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001861657</issuerCik>
+        <issuerName>Canton Strategic Holdings, Inc.</issuerName>
+        <issuerTradingSymbol>CNTN</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001396958</rptOwnerCik>
+            <rptOwnerName>Carter Pamela L</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>CANTON STRATEGIC HOLDINGS, INC</rptOwnerStreet1>
+            <rptOwnerStreet2>1460 BROADWAY</rptOwnerStreet2>
+            <rptOwnerCity>NEW YORK</rptOwnerCity>
+            <rptOwnerState>NY</rptOwnerState>
+            <rptOwnerZipCode>10036</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Stock Option (Right to Buy)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>1.86</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-23</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>53763</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <footnoteId id="F2"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2036-10-23</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>53763</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>53763</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Grant of option to purchase Common Stock under the Issuer's Amended and Restated 2023 Omnibus Equity Incentive Plan. Of the shares subject to the option, (i) 13,440 shares were vested as of October 23, 2026, (ii) 13,441 shares shall vest on January 11, 2027, (iii) 13,441 shares shall vest on April 12, 2027, and (iv) the remaining 13,441 shares shall vest on July 13, 2027, in each case subject to the Reporting Person's continuous service as a member of the Issuer's board of directors immediately prior to the applicable vesting date.</footnote>
+        <footnote id="F2">This option was issued to the Reporting Person pursuant to the Issuer's Non-Employee Director Compensation Policy as an annual director equity grant.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Pamela Carter</signatureName>
+        <signatureDate>2026-10-27</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

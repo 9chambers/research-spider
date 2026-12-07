@@ -1,0 +1,227 @@
+{
+ "url": "https://arxiv.org/abs/2610.03080",
+ "final_url": "https://arxiv.org/abs/2610.03080",
+ "status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "kind": "html",
+ "retrieved_at": "2026-10-09T02:56:18+00:00",
+ "request_id": "50ec0b386ea3f404",
+ "sha256": "b19e935ac310a6917600f4249161f18a6b0c1c2e182c98d4697e8685757ecd20",
+ "size": 44236,
+ "title": "[2610.03080] MintEval: Do LLMs Implement the Trading Strategy You Asked For? A Behavioural-Equivalence Benchmark for Natural-Language-to-Strategy Code",
+ "headings": [
+  {
+   "level": "h1",
+   "text": "Computer Science > Software Engineering"
+  },
+  {
+   "level": "h1",
+   "text": "Title:MintEval: Do LLMs Implement the Trading Strategy You Asked For? A Behavioural-Equivalence Benchmark for Natural-Language-to-Strategy Code"
+  },
+  {
+   "level": "h2",
+   "text": "Submission history"
+  },
+  {
+   "level": "h2",
+   "text": "Access Paper:"
+  },
+  {
+   "level": "h3",
+   "text": "Current browse context:"
+  },
+  {
+   "level": "h3",
+   "text": "References & Citations"
+  },
+  {
+   "level": "h2",
+   "text": "BibTeX formatted citation"
+  },
+  {
+   "level": "h3",
+   "text": "Bookmark"
+  },
+  {
+   "level": "h1",
+   "text": "Bibliographic and Citation Tools"
+  },
+  {
+   "level": "h1",
+   "text": "Code, Data and Media Associated with this Article"
+  },
+  {
+   "level": "h1",
+   "text": "Demos"
+  },
+  {
+   "level": "h1",
+   "text": "Recommenders and Search Tools"
+  },
+  {
+   "level": "h1",
+   "text": "arXivLabs: experimental projects with community collaborators"
+  }
+ ],
+ "meta": {
+  "viewport": "width=device-width, initial-scale=1",
+  "msapplication-tilecolor": "#da532c",
+  "theme-color": "#ffffff",
+  "description": "Abstract page for arXiv paper 2610.03080: MintEval: Do LLMs Implement the Trading Strategy You Asked For? A Behavioural-Equivalence Benchmark for Natural-Language-to-Strategy Code",
+  "og:type": "website",
+  "og:site_name": "arXiv.org",
+  "og:title": "MintEval: Do LLMs Implement the Trading Strategy You Asked For? A Behavioural-Equivalence Benchmark for Natural-Language-to-Strategy Code",
+  "og:url": "https://arxiv.org/abs/2610.03080v1",
+  "og:image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+  "og:image:secure_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+  "og:image:width": "1200",
+  "og:image:height": "700",
+  "og:image:alt": "arXiv logo",
+  "og:description": "Large language models are moving from producing trading signals to writing the code that executes them. The failure mode of the second role is silent: generated code runs, a backtest plots, yet the risk logic that the trader described is not the logic being executed. Existing code benchmarks test functional correctness on unit tests and finance benchmarks test forecasting; neither measures whether an implementation behaves like the strategy that was asked for. We introduce MintEval, a benchmark in which reference strategies are generated programmatically from a library of composable building blocks, back-translated into colloquial trader instructions, and re-implemented by the model under test. Generated and reference programs are executed bar by bar on identical market data and frictions, and compared on their actions rather than on code similarity or profit: alpha is differenced away. MintEval v0 contains 800 tasks on BTCUSDT 15-minute data, stratified by an execution-measured state-",
+  "twitter:site": "@arxiv",
+  "twitter:card": "summary",
+  "twitter:title": "MintEval: Do LLMs Implement the Trading Strategy You Asked For? A...",
+  "twitter:description": "Large language models are moving from producing trading signals to writing the code that executes them. The failure mode of the second role is silent: generated code runs, a backtest plots, yet...",
+  "twitter:image": "https://static.arxiv.org/icons/twitter/arxiv-logo-twitter-square.png",
+  "twitter:image:alt": "arXiv logo",
+  "citation_title": "MintEval: Do LLMs Implement the Trading Strategy You Asked For? A Behavioural-Equivalence Benchmark for Natural-Language-to-Strategy Code",
+  "citation_author": "He, Yuecheng",
+  "citation_date": "2026/10/02",
+  "citation_online_date": "2026/10/02",
+  "citation_pdf_url": "https://arxiv.org/pdf/2610.03080",
+  "citation_arxiv_id": "2610.03080",
+  "citation_abstract": "Large language models are moving from producing trading signals to writing the code that executes them. The failure mode of the second role is silent: generated code runs, a backtest plots, yet the risk logic that the trader described is not the logic being executed. Existing code benchmarks test functional correctness on unit tests and finance benchmarks test forecasting; neither measures whether an implementation behaves like the strategy that was asked for. We introduce MintEval, a benchmark in which reference strategies are generated programmatically from a library of composable building blocks, back-translated into colloquial trader instructions, and re-implemented by the model under test. Generated and reference programs are executed bar by bar on identical market data and frictions, and compared on their actions rather than on code similarity or profit: alpha is differenced away. MintEval v0 contains 800 tasks on BTCUSDT 15-minute data, stratified by an execution-measured state-"
+ },
+ "canonical": "https://arxiv.org/abs/2610.03080",
+ "links": [
+  "#content",
+  "https://arxiv.org/IgnoreMe",
+  "https://arxiv.org/",
+  "https://arxiv.org/search",
+  "https://arxiv.org/user/create",
+  "https://info.arxiv.org/about/donate.html",
+  "https://arxiv.org/login",
+  "https://arxiv.org/search/advanced",
+  "https://arxiv.org/search/cs?searchtype=author&query=Wang,+S",
+  "https://arxiv.org/search/cs?searchtype=author&query=Wang,+Y",
+  "https://arxiv.org/search/cs?searchtype=author&query=He,+Y",
+  "/pdf/2610.03080",
+  "https://arxiv.org/html/2610.03080v1",
+  "https://github.com/spearmintai/minteval",
+  "https://arxiv.org/abs/2610.03080",
+  "https://arxiv.org/abs/2610.03080v1",
+  "https://doi.org/10.48550/arXiv.2610.03080",
+  "/show-email/1080e69b/2610.03080",
+  "/pdf/2610.03080",
+  "https://arxiv.org/html/2610.03080v1",
+  "/src/2610.03080",
+  "http://creativecommons.org/licenses/by/4.0/",
+  "/prevnext?id=2610.03080&function=prev&context=cs.SE",
+  "/prevnext?id=2610.03080&function=next&context=cs.SE",
+  "/list/cs.SE/new",
+  "/list/cs.SE/recent",
+  "/list/cs.SE/2026-10",
+  "/abs/2610.03080?context=cs",
+  "/abs/2610.03080?context=cs.CL",
+  "/abs/2610.03080?context=cs.LG",
+  "/abs/2610.03080?context=q-fin",
+  "/abs/2610.03080?context=q-fin.TR",
+  "https://ui.adsabs.harvard.edu/abs/arXiv:2610.03080",
+  "https://scholar.google.com/scholar_lookup?arxiv_id=2610.03080",
+  "https://api.semanticscholar.org/arXiv:2610.03080",
+  "http://www.bibsonomy.org/BibtexHandler?requTask=upload&url=https://arxiv.org/abs/2610.03080&description=MintEval: Do LLMs Implement the Trading Strategy You Asked For? A Behavioural-Equivalence Benchmark for Natural-Language-to-Strategy Code",
+  "https://reddit.com/submit?url=https://arxiv.org/abs/2610.03080&title=MintEval: Do LLMs Implement the Trading Strategy You Asked For? A Behavioural-Equivalence Benchmark for Natural-Language-to-Strategy Code",
+  "https://info.arxiv.org/labs/showcase.html#arxiv-bibliographic-explorer",
+  "https://www.connectedpapers.com/about",
+  "https://www.litmaps.co/",
+  "https://www.scite.ai/",
+  "https://alphaxiv.org/",
+  "https://www.catalyzex.com",
+  "https://dagshub.com/",
+  "http://gotit.pub/faq",
+  "https://huggingface.co/huggingface",
+  "https://sciencecast.org/welcome",
+  "https://replicate.com/docs/arxiv/about",
+  "https://huggingface.co/docs/hub/spaces",
+  "https://txyz.ai",
+  "https://influencemap.cmlab.dev/",
+  "https://core.ac.uk/services/recommender",
+  "https://info.arxiv.org/labs/index.html",
+  "/auth/show-endorsers/2610.03080",
+  "javascript:setMathjaxCookie()",
+  "https://info.arxiv.org/help/mathjax.html",
+  "https://info.arxiv.org/about/ourmembers.html",
+  "https://info.arxiv.org/about",
+  "https://info.arxiv.org/help",
+  "https://info.arxiv.org/help/contact.html",
+  "https://info.arxiv.org/help/subscribe",
+  "https://info.arxiv.org/help/license/index.html",
+  "https://info.arxiv.org/help/policies/privacy_policy.html",
+  "https://info.arxiv.org/help/web_accessibility.html",
+  "https://status.arxiv.org",
+  "https://www.simonsfoundation.org/",
+  "https://www.sfi.org.bm/",
+  "https://www.schmidtsciences.org/"
+ ],
+ "text": "Computer Science > Software Engineering [Submitted on 2 Oct 2026] Title:MintEval: Do LLMs Implement the Trading Strategy You Asked For? A Behavioural-Equivalence Benchmark for Natural-Language-to-Strategy Code Authors:Siyu Wang, Yifan Wang, Yuecheng He View a PDF of the paper titled MintEval: Do LLMs Implement the Trading Strategy You Asked For? A Behavioural-Equivalence Benchmark for Natural-Language-to-Strategy Code, by Siyu Wang and 2 other authors View PDF HTML (experimental) Abstract:Large language models are moving from producing trading signals to writing the code that executes them. The failure mode of the second role is silent: generated code runs, a backtest plots, yet the risk logic that the trader described is not the logic being executed. Existing code benchmarks test functional correctness on unit tests and finance benchmarks test forecasting; neither measures whether an implementation behaves like the strategy that was asked for. We introduce MintEval, a benchmark in which reference strategies are generated programmatically from a library of composable building blocks, back-translated into colloquial trader instructions, and re-implemented by the model under test. Generated and reference programs are executed bar by bar on identical market data and frictions, and compared on their actions rather than on code similarity or profit: alpha is differenced away. MintEval v0 contains 800 tasks on BTCUSDT 15-minute data, stratified by an execution-measured state-span complexity tau that is decoupled from description length. Low-cost models reach a mean ActionMatch of at most 0.544 and reproduce at most 0.087 of tasks exactly; on a stratified subset of 200 tasks a frontier model (Claude Opus 5.5) reaches 0.889 and reproduces 0.575 exactly, yet still fails silently on 0.275 of tasks. Given a menu of building blocks, models identify the strategy almost perfectly, yet 79.2% of the implementations whose specification was read correctly diverge on more than 10% of active bars. The LLM judge of a recent strategy-generation benchmark, applied verbatim, accepts every one of these silent failures. Comments: Subjects: Software Engineering (cs.SE); Computation and Language (cs.CL); Machine Learning (cs.LG); Trading and Market Microstructure (q-fin.TR) ACM classes: D.2.5; I.2.7; J.4 Cite as: arXiv:2610.03080 [cs.SE] (or arXiv:2610.03080v1 [cs.SE] for this version) https://doi.org/10.48550/arXiv.2610.03080 arXiv-issued DOI via DataCite (pending registration) Submission history From: Yifan Wang [view email] [v1] Fri, 2 Oct 2026 10:01:26 UTC (210 KB) Full-text links: Access Paper: View a PDF of the paper titled MintEval: Do LLMs Implement the Trading Strategy You Asked For? A Behavioural-Equivalence Benchmark for Natural-Language-to-Strategy Code, by Siyu Wang and 2 other authors View PDF HTML (experimental) TeX Source view license Current browse context: cs.SE < prev | next > new | recent | 2026-10 Change to browse by: cs cs.CL cs.LG q-fin q-fin.TR References & Citations Google Scholar Semantic Scholar Loading... Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer (What is the Explorer?) Connected Papers Toggle Connected Papers (What is Connected Papers?) Litmaps Toggle Litmaps (What is Litmaps?) scite.ai Toggle scite Smart Citations (What are Smart Citations?) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv (What is alphaXiv?) Links to Code Toggle CatalyzeX Code Finder for Papers (What is CatalyzeX?) DagsHub Toggle DagsHub (What is DagsHub?) GotitPub Toggle Gotit.pub (What is GotitPub?) Huggingface Toggle Hugging Face (What is Huggingface?) ScienceCast Toggle ScienceCast (What is ScienceCast?) Demos Demos Replicate Toggle Replicate (What is Replicate?) Spaces Toggle Hugging Face Spaces (What is Spaces?) Spaces Toggle TXYZ.AI (What is TXYZ.AI?) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower (What are Influence Flowers?) Core recommender toggle CORE Recommender (What is CORE?) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs. Which authors of this paper are endorsers? | Disable MathJax (What is MathJax?)",
+ "main_text": "Computer Science > Software Engineering [Submitted on 2 Oct 2026] Title:MintEval: Do LLMs Implement the Trading Strategy You Asked For? A Behavioural-Equivalence Benchmark for Natural-Language-to-Strategy Code Authors:Siyu Wang, Yifan Wang, Yuecheng He View a PDF of the paper titled MintEval: Do LLMs Implement the Trading Strategy You Asked For? A Behavioural-Equivalence Benchmark for Natural-Language-to-Strategy Code, by Siyu Wang and 2 other authors View PDF HTML (experimental) Abstract:Large language models are moving from producing trading signals to writing the code that executes them. The failure mode of the second role is silent: generated code runs, a backtest plots, yet the risk logic that the trader described is not the logic being executed. Existing code benchmarks test functional correctness on unit tests and finance benchmarks test forecasting; neither measures whether an implementation behaves like the strategy that was asked for. We introduce MintEval, a benchmark in which reference strategies are generated programmatically from a library of composable building blocks, back-translated into colloquial trader instructions, and re-implemented by the model under test. Generated and reference programs are executed bar by bar on identical market data and frictions, and compared on their actions rather than on code similarity or profit: alpha is differenced away. MintEval v0 contains 800 tasks on BTCUSDT 15-minute data, stratified by an execution-measured state-span complexity tau that is decoupled from description length. Low-cost models reach a mean ActionMatch of at most 0.544 and reproduce at most 0.087 of tasks exactly; on a stratified subset of 200 tasks a frontier model (Claude Opus 5.5) reaches 0.889 and reproduces 0.575 exactly, yet still fails silently on 0.275 of tasks. Given a menu of building blocks, models identify the strategy almost perfectly, yet 79.2% of the implementations whose specification was read correctly diverge on more than 10% of active bars. The LLM judge of a recent strategy-generation benchmark, applied verbatim, accepts every one of these silent failures. Comments: Subjects: Software Engineering (cs.SE); Computation and Language (cs.CL); Machine Learning (cs.LG); Trading and Market Microstructure (q-fin.TR) ACM classes: D.2.5; I.2.7; J.4 Cite as: arXiv:2610.03080 [cs.SE] (or arXiv:2610.03080v1 [cs.SE] for this version) https://doi.org/10.48550/arXiv.2610.03080 arXiv-issued DOI via DataCite (pending registration) Submission history From: Yifan Wang [view email] [v1] Fri, 2 Oct 2026 10:01:26 UTC (210 KB) Full-text links: Access Paper: View a PDF of the paper titled MintEval: Do LLMs Implement the Trading Strategy You Asked For? A Behavioural-Equivalence Benchmark for Natural-Language-to-Strategy Code, by Siyu Wang and 2 other authors View PDF HTML (experimental) TeX Source view license Current browse context: cs.SE < prev | next > new | recent | 2026-10 Change to browse by: cs cs.CL cs.LG q-fin q-fin.TR References & Citations Google Scholar Semantic Scholar Loading... Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer (What is the Explorer?) Connected Papers Toggle Connected Papers (What is Connected Papers?) Litmaps Toggle Litmaps (What is Litmaps?) scite.ai Toggle scite Smart Citations (What are Smart Citations?) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv (What is alphaXiv?) Links to Code Toggle CatalyzeX Code Finder for Papers (What is CatalyzeX?) DagsHub Toggle DagsHub (What is DagsHub?) GotitPub Toggle Gotit.pub (What is GotitPub?) Huggingface Toggle Hugging Face (What is Huggingface?) ScienceCast Toggle ScienceCast (What is ScienceCast?) Demos Demos Replicate Toggle Replicate (What is Replicate?) Spaces Toggle Hugging Face Spaces (What is Spaces?) Spaces Toggle TXYZ.AI (What is TXYZ.AI?) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower (What are Influence Flowers?) Core recommender toggle CORE Recommender (What is CORE?) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs. Which authors of this paper are endorsers? | Disable MathJax (What is MathJax?)",
+ "structured": {
+  "json_ld": [],
+  "open_graph": {
+   "og:type": "website",
+   "og:site_name": "arXiv.org",
+   "og:title": "MintEval: Do LLMs Implement the Trading Strategy You Asked For? A Behavioural-Equivalence Benchmark for Natural-Language-to-Strategy Code",
+   "og:url": "https://arxiv.org/abs/2610.03080v1",
+   "og:image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "og:image:secure_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "og:image:width": "1200",
+   "og:image:height": "700",
+   "og:image:alt": "arXiv logo",
+   "og:description": "Large language models are moving from producing trading signals to writing the code that executes them. The failure mode of the second role is silent: generated code runs, a backtest plots, yet the risk logic that the trader described is not the logic being executed. Existing code benchmarks test functional correctness on unit tests and finance benchmarks test forecasting; neither measures whether an implementation behaves like the strategy that was asked for. We introduce MintEval, a benchmark in which reference strategies are generated programmatically from a library of composable building blocks, back-translated into colloquial trader instructions, and re-implemented by the model under test. Generated and reference programs are executed bar by bar on identical market data and frictions, and compared on their actions rather than on code similarity or profit: alpha is differenced away. MintEval v0 contains 800 tasks on BTCUSDT 15-minute data, stratified by an execution-measured state-",
+   "twitter:site": "@arxiv",
+   "twitter:card": "summary",
+   "twitter:title": "MintEval: Do LLMs Implement the Trading Strategy You Asked For? A...",
+   "twitter:description": "Large language models are moving from producing trading signals to writing the code that executes them. The failure mode of the second role is silent: generated code runs, a backtest plots, yet...",
+   "twitter:image": "https://static.arxiv.org/icons/twitter/arxiv-logo-twitter-square.png",
+   "twitter:image:alt": "arXiv logo"
+  },
+  "microdata": []
+ },
+ "tables": [
+  {
+   "caption": null,
+   "header": null,
+   "rows": [
+    [
+     "Comments:",
+     "5 pages, 3 figures, benchmark code and evaluation harness available at this https URL. Siyu Wang and Varstern Yifan Wang contributed equally, Yifig Wang is corresponding author"
+    ],
+    [
+     "Subjects:",
+     "Software Engineering (cs.SE); Computation and Language (cs.CL); Machine Learning (cs.LG); Trading and Market Microstructure (q-fin.TR)"
+    ],
+    [
+     "ACM classes:",
+     "D.2.5; I.2.7; J.4"
+    ],
+    [
+     "Cite as:",
+     "arXiv:2610.03080 [cs.SE]"
+    ],
+    [
+     null,
+     "(or arXiv:2610.03080v1 [cs.SE] for this version)"
+    ],
+    [
+     null,
+     "https://doi.org/10.48550/arXiv.2610.03080 Focus to learn more arXiv-issued DOI via DataCite (pending registration)"
+    ]
+   ]
+  }
+ ],
+ "simhash": "5afec0bde8d4b40a",
+ "pii": {},
+ "pii_redacted": false,
+ "near_duplicate_of": null,
+ "raw_file": "raw/621dd38e7c2ea44f/20261009T025618Z_b19e935ac310.html"
+}

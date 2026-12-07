@@ -1,0 +1,170 @@
+<SEC-DOCUMENT>0001213900-26-117733.txt : 20261110
+<SEC-HEADER>0001213900-26-117733.hdr.sgml : 20261110
+<ACCEPTANCE-DATETIME>20261110070003
+ACCESSION NUMBER:		0001213900-26-117733
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261030
+FILED AS OF DATE:		20261110
+DATE AS OF CHANGE:		20261110
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Blackwell Berekk Alan
+		CENTRAL INDEX KEY:			0001906669
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-51640
+		FILM NUMBER:		261537871
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O ZONED PROPERTIES, INC.
+		STREET 2:		14269 N. 87TH STREET, #205
+		CITY:			SCOTTSDALE
+		STATE:			AZ
+		ZIP:			85260
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Zoned Properties, Inc.
+		CENTRAL INDEX KEY:			0001279620
+		STANDARD INDUSTRIAL CLASSIFICATION:	OPERATORS OF NONRESIDENTIAL BUILDINGS [6512]
+		ORGANIZATION NAME:           	05 Real Estate & Construction
+		EIN:				465198242
+		STATE OF INCORPORATION:			NV
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		8360 E. RAINTREE DRIVE, SUITE #230
+		CITY:			SCOTTSDALE
+		STATE:			AZ
+		ZIP:			85260
+		BUSINESS PHONE:		877-360-8839
+
+	MAIL ADDRESS:	
+		STREET 1:		8360 E. RAINTREE DRIVE, SUITE #230
+		CITY:			SCOTTSDALE
+		STATE:			AZ
+		ZIP:			85260
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Vanguard Minerals Corp
+		DATE OF NAME CHANGE:	20120820
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Vanguard Minerals CORP
+		DATE OF NAME CHANGE:	20071113
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Knewtrino, Inc.
+		DATE OF NAME CHANGE:	20060721
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-30</periodOfReport>
+
+    <notSubjectToSection16>1</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001279620</issuerCik>
+        <issuerName>Zoned Properties, Inc.</issuerName>
+        <issuerTradingSymbol>ZDPY</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001906669</rptOwnerCik>
+            <rptOwnerName>Blackwell Berekk Alan</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O ZONED PROPERTIES, INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>8360 E. RAINTREE DRIVE #230</rptOwnerStreet2>
+            <rptOwnerCity>SCOTTSDALE</rptOwnerCity>
+            <rptOwnerState>AZ</rptOwnerState>
+            <rptOwnerZipCode>85260</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>1</isOther>
+            <officerTitle></officerTitle>
+            <otherText>Former President and COO</otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-30</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>150000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                    <footnoteId id="F1"/>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>310879</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents a restricted stock grant by the issuer's Board of Directors pursuant to the Material Event Agreement, dated January 15, 2026, by and between the issuer and Mr. Blackwell, and the Severance Agreement, dated October 30, 2026, by and between the issuer and Mr. Blackwell. The grant was fully vested at issuance.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Berekk Blackwell</signatureName>
+        <signatureDate>2026-11-10</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

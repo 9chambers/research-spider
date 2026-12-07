@@ -1,0 +1,85 @@
+{
+ "code": {
+  "commit": "9b28ccfd90d7624a272071abaefaa0c12e5d1d8e",
+  "dirty": true,
+  "spider_version": "3.0"
+ },
+ "created_at": "2026-10-09T22:46:25+00:00",
+ "dataset_id": "sec-f144-forward-20261009-20261009-16894899c74e",
+ "documents": 1,
+ "duplicates_identical": 0,
+ "environment": "FORWARD",
+ "event_types": [
+  "F144"
+ ],
+ "family": "F144",
+ "files": {
+  "events.jsonl": {
+   "bytes": 0,
+   "records": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "quarantine.jsonl": {
+   "bytes": 0,
+   "records": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ },
+ "firewall": {
+  "calendar": [
+   "2026-10-06",
+   null
+  ],
+  "environment": "FORWARD",
+  "sealed": {
+   "HOLDOUT": [
+    "2021-01-01",
+    "2025-12-31"
+   ]
+  },
+  "sources": [
+   "INS docs/research_families/INS/preregistration_draft.md D29 (frozen): discovery 2006-2015, validation 2016-2020, holdout 2021-2025",
+   "ACT-13D docs/research_families/ACT-13D/preregistration_draft.md AD32 (frozen): same periods",
+   "FOMC-A proposal: nothing after 2020-12-31 while the INS holdout is sealed (cross-sectional equity firewall)",
+   "INS-FWD docs/research_families/INS-FWD/preregistration.md (frozen 2026-10-06): forward collection from 2026-10-06",
+   "13F has no lab family yet; the shared equity calendar applies because the INS holdout seal covers it",
+   "F144 (Form 144, RET-144 IDEA): researcher decision R-4 2026-10-09; forward collection only; 2023-2025 (first electronic Form 144s) lies in the sealed HOLDOUT"
+  ]
+ },
+ "index_dates": [],
+ "job_id": "20261009T224625Z-www.sec.gov",
+ "manifest_version": 1,
+ "missing": [
+  {
+   "reason": "EDGAR daily index for 2026-10-09 not published yet",
+   "state": "unpublished",
+   "url": null
+  }
+ ],
+ "parsed": {
+  "path": "jobs/20261009T224625Z-www.sec.gov/parsed.jsonl",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "parser_version": "sec-parser/2",
+ "quarantine_count": 0,
+ "quarantine_reasons": {},
+ "raw_hashes": [
+  "8585734a8b720e535177313bd3e6ed6994e0efe2b973be6f1e93e33ab999c7cb"
+ ],
+ "record_count": 0,
+ "retrieval_window": {
+  "first": "2026-10-09T22:46:25+00:00",
+  "last": "2026-10-09T22:46:25+00:00"
+ },
+ "schema_version": "sec-event/2",
+ "source": "sec",
+ "status": "INCOMPLETE",
+ "time_basis": "see each event's time_basis; null timestamps are unknown, never estimated",
+ "torn_parsed_lines": 0,
+ "window": {
+  "basis": "EDGAR filing date (daily form index date), inclusive",
+  "end": "2026-10-09",
+  "start": "2026-10-09"
+ },
+ "withheld_documents": 0
+}

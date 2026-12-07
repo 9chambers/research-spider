@@ -1,0 +1,163 @@
+<SEC-DOCUMENT>0001193125-26-468914.txt : 20261119
+<SEC-HEADER>0001193125-26-468914.hdr.sgml : 20261119
+<ACCEPTANCE-DATETIME>20261119185006
+ACCESSION NUMBER:		0001193125-26-468914
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261117
+FILED AS OF DATE:		20261119
+DATE AS OF CHANGE:		20261119
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Zalevsky Jonathan
+		CENTRAL INDEX KEY:			0001789857
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-24006
+		FILM NUMBER:		261576381
+
+	MAIL ADDRESS:	
+		STREET 1:		455 MISSION BAY BOULEVARD SOUTH
+		STREET 2:		C/O NEKTAR THERAPEUTICS
+		CITY:			SAN FRANCISCO
+		STATE:			CA
+		ZIP:			94158
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			NEKTAR THERAPEUTICS
+		CENTRAL INDEX KEY:			0000906709
+		STANDARD INDUSTRIAL CLASSIFICATION:	PHARMACEUTICAL PREPARATIONS [2834]
+		ORGANIZATION NAME:           	03 Life Sciences
+		EIN:				943134940
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		455 MISSION BAY BOULEVARD SOUTH
+		CITY:			SAN FRANCISCO
+		STATE:			CA
+		ZIP:			94158
+		BUSINESS PHONE:		4154825300
+
+	MAIL ADDRESS:	
+		STREET 1:		455 MISSION BAY BOULEVARD SOUTH
+		CITY:			SAN FRANCISCO
+		STATE:			CA
+		ZIP:			94158
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	INHALE THERAPEUTIC SYSTEMS INC
+		DATE OF NAME CHANGE:	19980723
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	INHALE THERAPEUTIC SYSTEMS
+		DATE OF NAME CHANGE:	19940303
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-17</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000906709</issuerCik>
+        <issuerName>NEKTAR THERAPEUTICS</issuerName>
+        <issuerTradingSymbol>NKTR</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001789857</rptOwnerCik>
+            <rptOwnerName>Zalevsky Jonathan</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O NEKTAR THERAPEUTICS</rptOwnerStreet1>
+            <rptOwnerStreet2>455 MISSION BAY BLVD SOUTH</rptOwnerStreet2>
+            <rptOwnerCity>SAN FRANCISCO</rptOwnerCity>
+            <rptOwnerState>CA</rptOwnerState>
+            <rptOwnerZipCode>94158</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>Chief R&amp;D Officer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-17</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>192</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>35.85</value>
+                    <footnoteId id="F2"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>9378</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents the number of shares sold by the reporting person to cover required tax withholding obligations in connection with the vesting of the RSUs held by the reporting person and does not represent a discretionary trade by the reporting person.</footnote>
+        <footnote id="F2">This transaction was executed in multiple trades at prices ranging from $35.57 to $36.31. The price reported above reflects the weighted average sale price. The reporting person hereby undertakes to provide full information regarding the number of shares and the prices at which the transactions were effected upon the request to the SEC staff, the Issuer, or a security holder of the Issuer.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>Elizabeth Zhang, Attorney-in-Fact</signatureName>
+        <signatureDate>2026-11-19</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,506 @@
+<SEC-DOCUMENT>0001193125-26-476191.txt : 20261124
+<SEC-HEADER>0001193125-26-476191.hdr.sgml : 20261124
+<ACCEPTANCE-DATETIME>20261124172401
+ACCESSION NUMBER:		0001193125-26-476191
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261120
+FILED AS OF DATE:		20261124
+DATE AS OF CHANGE:		20261124
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Fleming Ned N III
+		CENTRAL INDEX KEY:			0001707712
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-43227
+		FILM NUMBER:		261593727
+
+	MAIL ADDRESS:	
+		STREET 1:		8214 WESTCHESTER DRIVE
+		STREET 2:		SUITE 400
+		CITY:			DALLAS
+		STATE:			TX
+		ZIP:			75225
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Suncrete, Inc.
+		CENTRAL INDEX KEY:			0002094433
+		STANDARD INDUSTRIAL CLASSIFICATION:	CONCRETE PRODUCTS, EXCEPT BLOCK & BRICK [3272]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				394989597
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		521 E. 2ND STREET
+		CITY:			TULSA
+		STATE:			OK
+		BUSINESS PHONE:		918-355-5700
+
+	MAIL ADDRESS:	
+		STREET 1:		521 E. 2ND STREET
+		CITY:			TULSA
+		STATE:			OK
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-20</periodOfReport>
+
+    <notSubjectToSection16>false</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0002094433</issuerCik>
+        <issuerName>Suncrete, Inc.</issuerName>
+        <issuerTradingSymbol>RMIX</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001707712</rptOwnerCik>
+            <rptOwnerName>Fleming Ned N III</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>5420 LBJ FREEWAY, SUITE 950</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>DALLAS</rptOwnerCity>
+            <rptOwnerState>TX</rptOwnerState>
+            <rptOwnerZipCode>75240</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>true</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Class A Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-20</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>5000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>5.75</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>45000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Malachi Holdings, Limited Partnership</value>
+                    <footnoteId id="F2"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeHolding>
+            <securityTitle>
+                <value>Class B Common Stock</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>144000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>144000</value>
+                    <footnoteId id="F5"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+        <derivativeHolding>
+            <securityTitle>
+                <value>Class B Common Stock</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>12276406</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>12276406</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Dothan Concrete Investors, LLC</value>
+                    <footnoteId id="F6"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+        <derivativeHolding>
+            <securityTitle>
+                <value>Class B Common Stock</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>3533336</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>3533336</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Dothan Independent GP, LP</value>
+                    <footnoteId id="F7"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+        <derivativeHolding>
+            <securityTitle>
+                <value>Class B Common Stock</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>1378181</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>1378181</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By SunTx Capital Partners III, LP</value>
+                    <footnoteId id="F8"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+        <derivativeHolding>
+            <securityTitle>
+                <value>Class B Common Stock</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>1111117</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>1111117</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Malachi Holdings, Limited Partnership</value>
+                    <footnoteId id="F2"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+        <derivativeHolding>
+            <securityTitle>
+                <value>Class B Common Stock</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>707928</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>707928</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Ned N. Fleming III Legacy Trust</value>
+                    <footnoteId id="F9"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+        <derivativeHolding>
+            <securityTitle>
+                <value>Private Placement Warrants</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>11.50</value>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <value>2026-05-08</value>
+            </exerciseDate>
+            <expirationDate>
+                <value>2031-04-08</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>265865</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>265865</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Dothan Independent GP, LP</value>
+                    <footnoteId id="F7"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+        <derivativeHolding>
+            <securityTitle>
+                <value>Private Placement Warrants</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>11.50</value>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <value>2026-10-20</value>
+            </exerciseDate>
+            <expirationDate>
+                <value>2031-04-08</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>22316</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>22316</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Ned N. Fleming III Legacy Trust</value>
+                    <footnoteId id="F9"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+        <derivativeHolding>
+            <securityTitle>
+                <value>Private Placement Warrants</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>11.50</value>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <value>2026-10-20</value>
+            </exerciseDate>
+            <expirationDate>
+                <value>2031-04-08</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>7333</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>7333</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By SunTx Capital Management Corp.</value>
+                    <footnoteId id="F10"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The price reported is a weighted average price. These shares were purchased in multiple transactions at prices ranging from $5.73 to $5.75, inclusive. The reporting person undertakes to provide to Suncrete, Inc. (the &quot;Issuer&quot;), any security holder of the Issuer, or the staff of the U.S. Securities and Exchange Commission, upon request, full information regarding the number of shares purchased at each separate price within the range set forth in footnote (1) to this Form 4.</footnote>
+        <footnote id="F2">These securities are directly held by Malachi Holdings Limited Partnership, a limited partnership controlled by Mr. Fleming. Mr. Fleming may be deemed to beneficially own securities of the Issuer held by such limited partnership. Mr. Fleming disclaims beneficial ownership of such securities except to the extent of his pecuniary interest therein, and this report shall not be deemed an admission that Mr. Fleming is the beneficial owner of such securities for purposes of Section 16 of the Securities Exchange Act of 1934, as amended (the &quot;Exchange Act&quot;) or for any other purpose.</footnote>
+        <footnote id="F3">Each share of Class B Common Stock, par value $0.0001 per share, of the Issuer (&quot;Class B Common Stock&quot;) is convertible at any time at the option of the holder thereof into one share of Class A Common Stock, par value $0.0001 per share, of the Issuer (&quot;Class A Common Stock&quot;). In addition, upon the election of the holders of a majority of the then-outstanding shares of Class B Common Stock, all outstanding shares of Class B Common Stock will be converted into shares of Class A Common Stock. Further, each share of Class B Common Stock will automatically convert into one share of Class A Common Stock upon any transfer, whether or not for value, except upon certain transfers described in the Issuer's amended and restated certificate of incorporation. The holders of Class A Common Stock and Class B Common Stock vote as a single class on all matters submitted to a vote of stockholders.</footnote>
+        <footnote id="F4">The holders of Class A Common Stock are entitled to one vote per share, and the holders of the Class B Common Stock are entitled to 10 votes per share. The shares of Class B Common Stock do not expire.</footnote>
+        <footnote id="F5">Represents 144,000 restricted shares of Class B Common Stock with time-based vesting criteria granted to Mr. Fleming under the Suncrete, Inc. 2026 Omnibus Incentive Plan that vest as follows, provided that Mr. Fleming is providing services to the Issuer through each such date: (i) 96,000 shares on April 20, 2028 and (ii) 48,000 shares on April 20, 2029. Under the terms of the award agreement, Mr. Fleming has sole voting power with respect to the shares.</footnote>
+        <footnote id="F6">These shares of Class B Common Stock are directly held by Dothan Concrete Investors, LLC (&quot;Dothan Concrete Investors&quot;). The manager of Dothan Concrete Investors is Dothan Concrete Manager, LLC (&quot;Dothan Concrete Manager&quot;). The manager of Dothan Concrete Manager is SunTx Capital Management Corp. (&quot;SunTx Capital Management&quot;). Mr. Fleming is the sole shareholder and director of SunTx Capital Management. Mr. Fleming may be deemed to beneficially own securities of the Issuer held by Dothan Concrete Investors. Mr. Fleming disclaims beneficial ownership of such securities except to the extent of his pecuniary interest therein, and this report shall not be deemed an admission that Mr. Fleming is the beneficial owner of such securities for purposes of Section 16 of the Exchange Act, or for any other purpose.</footnote>
+        <footnote id="F7">These securities are directly held by Dothan Independent GP, LP (&quot;Dothan Independent&quot;). The general partner of Dothan Independent is Dothan Sponsor, LLC (&quot;Dothan Sponsor&quot;). Mr. Fleming is the sole manager of Dothan Sponsor. Mr. Fleming may be deemed to beneficially own securities of the Issuer held by Dothan Independent. Mr. Fleming disclaims beneficial ownership of such securities except to the extent of his pecuniary interest therein, and this report shall not be deemed an admission that Mr. Fleming is the beneficial owner of such securities for purposes of Section 16 of the Exchange Act or for any other purpose.</footnote>
+        <footnote id="F8">These shares of Class B Common Stock are directly held by SunTx Capital Partners III, LP (&quot;SunTx Partners III&quot;). The general partner of SunTx Partners III is SunTx Capital III Management Corp. (&quot;SunTx Management III&quot;). Mr. Fleming is the President of SunTx Management III. Mr. Fleming may be deemed to beneficially own securities of the Issuer held by SunTx Partners III. Mr. Fleming disclaims beneficial ownership of such securities except to the extent of  his pecuniary interest therein, and this report shall not be deemed an admission that Mr. Fleming is the beneficial owner of such securities for purposes of Section 16 of the Exchange Act or for any other purpose.</footnote>
+        <footnote id="F9">These securities of the Issuer are directly held by Ned N. Fleming III Legacy Trust, a trust of which Mr. Fleming is the sole trustee and sole beneficiary. Mr. Fleming may be deemed to beneficially own securities of the Issuer held by such trust. Mr. Fleming disclaims beneficial ownership of such securities except to the extent of his pecuniary interest therein, and this report shall not be deemed an admission that Mr. Fleming is the beneficial owner of such securities for purposes of Section 16 of the Exchange Act or for any other purpose.</footnote>
+        <footnote id="F10">These securities are directly held by SunTx Capital Management. Mr. Fleming is the sole shareholder and director of SunTx Capital Management. Mr. Fleming may be deemed to beneficially own securities of the Issuer held by SunTx Capital Management. Mr. Fleming disclaims beneficial ownership of such securities except to the extent of his pecuniary interest therein, and this report shall not be deemed an admission that Mr. Fleming is the beneficial owner of such securities for purposes of Section 16 of the Exchange Act or for any other purpose.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Ned N. Fleming, III</signatureName>
+        <signatureDate>2026-11-24</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,183 @@
+<SEC-DOCUMENT>0001493152-26-047058.txt : 20261014
+<SEC-HEADER>0001493152-26-047058.hdr.sgml : 20261014
+<ACCEPTANCE-DATETIME>20261014172158
+ACCESSION NUMBER:		0001493152-26-047058
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261012
+FILED AS OF DATE:		20261014
+DATE AS OF CHANGE:		20261014
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Vat-Ho Vatnak
+		CENTRAL INDEX KEY:			0002160022
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-36288
+		FILM NUMBER:		261460605
+
+	MAIL ADDRESS:	
+		STREET 1:		401 EAST JACKSON STREET, SUITE 3300
+		CITY:			TAMPA
+		STATE:			FL
+		ZIP:			33602
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Akari Therapeutics Plc
+		CENTRAL INDEX KEY:			0001541157
+		STANDARD INDUSTRIAL CLASSIFICATION:	PHARMACEUTICAL PREPARATIONS [2834]
+		ORGANIZATION NAME:           	03 Life Sciences
+		EIN:				981034922
+		STATE OF INCORPORATION:			X0
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		401 EAST JACKSON STREET
+		STREET 2:		SUITE 3300
+		CITY:			TAMPA
+		STATE:			FL
+		ZIP:			33602
+		BUSINESS PHONE:		(929) 274-7510
+
+	MAIL ADDRESS:	
+		STREET 1:		401 EAST JACKSON STREET
+		STREET 2:		SUITE 3300
+		CITY:			TAMPA
+		STATE:			FL
+		ZIP:			33602
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Celsus Therapeutics Plc.
+		DATE OF NAME CHANGE:	20130621
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Morria Biopharmaceuticals PLC
+		DATE OF NAME CHANGE:	20120201
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-12</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001541157</issuerCik>
+        <issuerName>Akari Therapeutics Plc</issuerName>
+        <issuerTradingSymbol>AKTX</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002160022</rptOwnerCik>
+            <rptOwnerName>Vat-Ho Vatnak</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O AKARI THERAPEUTICS PLC</rptOwnerStreet1>
+            <rptOwnerStreet2>401 EAST JACKSON STREET, SUITE 3300</rptOwnerStreet2>
+            <rptOwnerCity>TAMPA</rptOwnerCity>
+            <rptOwnerState>FL</rptOwnerState>
+            <rptOwnerZipCode>33602</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>Chief Business Officer</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Stock Option (Right to Buy)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>8.94</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-12</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>87000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2036-10-05</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>American Depositary Shares representing Ordinary Shares</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>87000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>87000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">On October 5, 2026 (the &quot;Grant Date&quot;), the reporting person was granted an option to purchase 87,000 ADSs. This option grant is subject to forfeiture and cancellation if shareholder approval of a proposed amendment to the Issuer's equity incentive plan to increase the number of shares reserved for issuance under the plan is not obtained. The option will vest with respect to 25% on the 12-month anniversary of the Grant Date, with the remainder vesting in equal monthly installments over the next 36 months until fully vested on the 4-year anniversary of the Grant Date, subject to the grantee's continued service with the Company.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Abizer Gaslightwala, as Attorney-in-Fact</signatureName>
+        <signatureDate>2026-10-14</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

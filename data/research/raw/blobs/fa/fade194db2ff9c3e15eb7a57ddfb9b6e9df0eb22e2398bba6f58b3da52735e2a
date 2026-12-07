@@ -1,0 +1,235 @@
+<SEC-DOCUMENT>0001193125-26-472825.txt : 20261123
+<SEC-HEADER>0001193125-26-472825.hdr.sgml : 20261123
+<ACCEPTANCE-DATETIME>20261123191200
+ACCESSION NUMBER:		0001193125-26-472825
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261119
+FILED AS OF DATE:		20261123
+DATE AS OF CHANGE:		20261123
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Rees-Jones David
+		CENTRAL INDEX KEY:			0002124337
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-43227
+		FILM NUMBER:		261585895
+
+	MAIL ADDRESS:	
+		STREET 1:		817 E. 4TH STREET
+		CITY:			TULSA
+		STATE:			OK
+		ZIP:			74120
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Suncrete, Inc.
+		CENTRAL INDEX KEY:			0002094433
+		STANDARD INDUSTRIAL CLASSIFICATION:	CONCRETE PRODUCTS, EXCEPT BLOCK & BRICK [3272]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				394989597
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		521 E. 2ND STREET
+		CITY:			TULSA
+		STATE:			OK
+		BUSINESS PHONE:		918-355-5700
+
+	MAIL ADDRESS:	
+		STREET 1:		521 E. 2ND STREET
+		CITY:			TULSA
+		STATE:			OK
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-19</periodOfReport>
+
+    <issuer>
+        <issuerCik>0002094433</issuerCik>
+        <issuerName>Suncrete, Inc.</issuerName>
+        <issuerTradingSymbol>RMIX</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002124337</rptOwnerCik>
+            <rptOwnerName>Rees-Jones David</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>521 E. 2ND STREET, SUITE 1000</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>TULSA</rptOwnerCity>
+            <rptOwnerState>OK</rptOwnerState>
+            <rptOwnerZipCode>74120</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Class A Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-19</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>100000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>6.49</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>216470</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>See Footnote</value>
+                    <footnoteId id="F2"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeHolding>
+            <securityTitle>
+                <value>Class B Common Stock</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>48000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>48000</value>
+                    <footnoteId id="F5"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+        <derivativeHolding>
+            <securityTitle>
+                <value>Class B Common Stock</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </conversionOrExercisePrice>
+            <exerciseDate>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F3"/>
+                <footnoteId id="F4"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>2650347</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>2650347</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>DGRJ Ventures LLC</value>
+                    <footnoteId id="F6"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeHolding>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The price reported is a weighted average price. These shares were purchased in multiple transactions at prices ranging from $6.275 to $6.91, inclusive. The reporting person undertakes to provide to Suncrete, Inc. (the &quot;Issuer&quot;), any security holder of the Issuer, or the staff of the U.S. Securities and Exchange Commission, upon request, full information regarding the number of shares purchased at each separate price within the range set forth in footnote (1) to this Form 4.</footnote>
+        <footnote id="F2">Represents shares of Class A Common Stock, par value $0.0001 per share, of the Issuer (&quot;Class A Common Stock&quot;) held by David G Rees-Jones 2012 Family Trust. Mr. Rees-Jones is the co-trustee and sole beneficiary of David G Rees-Jones 2012 Family Trust and may be deemed to beneficially own the securities held by David G Rees-Jones 2012 Family Trust. Mr. Rees-Jones disclaims beneficial ownership of these securities, except to the extent of his pecuniary interest therein.</footnote>
+        <footnote id="F3">Each share of Class B Common Stock, par value $0.0001 per share, of the Issuer (&quot;Class B Common Stock&quot;) is convertible at any time at the option of the holder thereof into one share of Class A Common Stock. In addition, upon the election of the holders of a majority of the then-outstanding shares of Class B Common Stock, all outstanding shares of Class B Common Stock will be converted into shares of Class A Common Stock. Further, each share of Class B Common Stock will automatically convert into one share of Class A Common Stock upon any transfer, whether or not for value, except upon certain transfers described in the Issuer's amended and restated certificate of incorporation. The holders of Class A Common Stock and Class B Common Stock vote as a single class on all matters submitted to a vote of stockholders.</footnote>
+        <footnote id="F4">The holders of Class A Common Stock are entitled to one vote per share and the holders of the Class B Common Stock are entitled to 10 votes per share. The shares of Class B Common Stock do not expire.</footnote>
+        <footnote id="F5">Represents 48,000 restricted shares of Class B Common Stock with time-based vesting criteria granted to Mr. Rees-Jones under the Suncrete, Inc. 2026 Omnibus Incentive Plan that vest as follows, provided that Mr. Rees-Jones is providing services to the Issuer through each such date: (i) 32,000 shares on April 20, 2028 and (ii) 16,000 shares on April 20, 2029. Under the terms of the award agreement, Mr. Rees-Jones has sole voting power with respect to the shares.</footnote>
+        <footnote id="F6">Represents shares of Class B Common Stock held by DGRJ Ventures LLC. Mr. Rees-Jones is the managing member of DGRJ Ventures LLC and may be deemed to beneficially own the securities held by DGRJ Ventures LLC. Mr. Rees-Jones disclaims beneficial ownership of these securities, except to the extent of his pecuniary interest therein.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ David Rees-Jones</signatureName>
+        <signatureDate>2026-11-23</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

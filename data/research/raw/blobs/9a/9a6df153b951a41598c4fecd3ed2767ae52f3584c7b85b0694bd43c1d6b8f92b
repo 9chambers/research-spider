@@ -1,0 +1,176 @@
+<SEC-DOCUMENT>0000945621-26-001445.txt : 20261119
+<SEC-HEADER>0000945621-26-001445.hdr.sgml : 20261119
+<ACCEPTANCE-DATETIME>20261119191751
+ACCESSION NUMBER:		0000945621-26-001445
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261117
+FILED AS OF DATE:		20261119
+DATE AS OF CHANGE:		20261119
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			AngelList Asset Management, LLC
+		CENTRAL INDEX KEY:			0002088129
+		ORGANIZATION NAME:           	
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0331
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	811-23660
+		FILM NUMBER:		261576436
+
+	BUSINESS ADDRESS:	
+		STREET 1:		140 LAKESIDE AVENUE, SUITE 100
+		CITY:			SEATTLE
+		STATE:			WA
+		ZIP:			98122
+		BUSINESS PHONE:		1 (888) 200-4361
+
+	MAIL ADDRESS:	
+		STREET 1:		140 LAKESIDE AVENUE, SUITE 100
+		CITY:			SEATTLE
+		STATE:			WA
+		ZIP:			98122
+
+	FORMER NAME:	
+		FORMER CONFORMED NAME:	Strawberry Tree Management Co LLC
+		DATE OF NAME CHANGE:	20250924
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			USVC Venture Capital Access Fund
+		CENTRAL INDEX KEY:			0001858660
+		ORGANIZATION NAME:           	
+		EIN:				000000000
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		140 LAKESIDE AVENUE, SUITE 100
+		CITY:			SEATTLE
+		STATE:			WA
+		ZIP:			98122
+		BUSINESS PHONE:		833-729-0934
+
+	MAIL ADDRESS:	
+		STREET 1:		140 LAKESIDE AVENUE, SUITE 100
+		CITY:			SEATTLE
+		STATE:			WA
+		ZIP:			98122
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	SVX LLC
+		DATE OF NAME CHANGE:	20220616
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Silicon Valley Access Fund LLC
+		DATE OF NAME CHANGE:	20220209
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	AL Venture Fund LLC
+		DATE OF NAME CHANGE:	20210422
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>form4.xml
+<DESCRIPTION>FORM 4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-17</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001858660</issuerCik>
+        <issuerName>USVC Venture Capital Access Fund</issuerName>
+        <issuerTradingSymbol>N/A</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002088129</rptOwnerCik>
+            <rptOwnerName>AngelList Asset Management, LLC</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>140 LAKESIDE AVENUE, SUITE 100</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>SEATTLE</rptOwnerCity>
+            <rptOwnerState>WA</rptOwnerState>
+            <rptOwnerZipCode>98122</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>true</isTenPercentOwner>
+            <isOther>true</isOther>
+            <otherText>Investment Adviser</otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Shares of Beneficial Interest</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-17</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>J</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>7622.637</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>491052.2789</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The Shares reported in this Form 4 were transferred pursuant to a bonus shares program.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Erik Syvertsen, Chief Executive Officer</signatureName>
+        <signatureDate>2026-11-19</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

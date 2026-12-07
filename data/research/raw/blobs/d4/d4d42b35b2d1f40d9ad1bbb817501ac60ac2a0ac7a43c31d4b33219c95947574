@@ -1,0 +1,166 @@
+<SEC-DOCUMENT>0001140361-26-042530.txt : 20261106
+<SEC-HEADER>0001140361-26-042530.hdr.sgml : 20261106
+<ACCEPTANCE-DATETIME>20261106190010
+ACCESSION NUMBER:		0001140361-26-042530
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261104
+FILED AS OF DATE:		20261106
+DATE AS OF CHANGE:		20261106
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Patton Gregory Scott
+		CENTRAL INDEX KEY:			0002063732
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-41895
+		FILM NUMBER:		261533367
+
+	MAIL ADDRESS:	
+		STREET 1:		2303 S. JUNIPER WAY
+		CITY:			LAKEWOOD
+		STATE:			CO
+		ZIP:			80228
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Prairie Operating Co.
+		CENTRAL INDEX KEY:			0001162896
+		STANDARD INDUSTRIAL CLASSIFICATION:	CRUDE PETROLEUM & NATURAL GAS [1311]
+		ORGANIZATION NAME:           	01 Energy & Transportation
+		EIN:				980357690
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		55 WAUGH DRIVE
+		STREET 2:		SUITE 400
+		CITY:			HOUSTON
+		STATE:			TX
+		ZIP:			77007
+		BUSINESS PHONE:		(713) 424-4247
+
+	MAIL ADDRESS:	
+		STREET 1:		55 WAUGH DRIVE
+		STREET 2:		SUITE 400
+		CITY:			HOUSTON
+		STATE:			TX
+		ZIP:			77007
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Creek Road Miners, Inc.
+		DATE OF NAME CHANGE:	20210715
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	WIZARD BRANDS, INC.
+		DATE OF NAME CHANGE:	20200814
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	WIZARD ENTERTAINMENT, INC.
+		DATE OF NAME CHANGE:	20181009
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>form4.xml
+<DESCRIPTION>FORM 4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-04</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001162896</issuerCik>
+        <issuerName>Prairie Operating Co.</issuerName>
+        <issuerTradingSymbol>PROP</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002063732</rptOwnerCik>
+            <rptOwnerName>Patton Gregory Scott</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>55 WAUGH DRIVE</rptOwnerStreet1>
+            <rptOwnerStreet2>SUITE 400</rptOwnerStreet2>
+            <rptOwnerCity>HOUSTON</rptOwnerCity>
+            <rptOwnerState>TX</rptOwnerState>
+            <rptOwnerZipCode>77007</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>Chief Executive Officer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-04</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>F</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>14583</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.40</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>1101686</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents shares that were withheld upon vesting of restricted stock to satisfy tax withholding obligations</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Gregory S. Patton</signatureName>
+        <signatureDate>2026-11-06</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,191 @@
+<SEC-DOCUMENT>0001193125-26-420639.txt : 20261013
+<SEC-HEADER>0001193125-26-420639.hdr.sgml : 20261013
+<ACCEPTANCE-DATETIME>20261013171213
+ACCESSION NUMBER:		0001193125-26-420639
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261012
+FILED AS OF DATE:		20261013
+DATE AS OF CHANGE:		20261013
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Aziz Kabeer
+		CENTRAL INDEX KEY:			0001914847
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-41331
+		FILM NUMBER:		261457623
+
+	MAIL ADDRESS:	
+		STREET 1:		376 MANHATTAN AVENUE APT. 3
+		CITY:			BROOKLYN
+		STATE:			NY
+		ZIP:			11211
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			AN2 Therapeutics, Inc.
+		CENTRAL INDEX KEY:			0001880438
+		STANDARD INDUSTRIAL CLASSIFICATION:	PHARMACEUTICAL PREPARATIONS [2834]
+		ORGANIZATION NAME:           	03 Life Sciences
+		EIN:				820606654
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1300 EL CAMINO REAL, SUITE 100
+		CITY:			MENLO PARK
+		STATE:			CA
+		ZIP:			94025
+		BUSINESS PHONE:		(650) 331-9090
+
+	MAIL ADDRESS:	
+		STREET 1:		1300 EL CAMINO REAL, SUITE 100
+		CITY:			MENLO PARK
+		STATE:			CA
+		ZIP:			94025
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-12</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001880438</issuerCik>
+        <issuerName>AN2 Therapeutics, Inc.</issuerName>
+        <issuerTradingSymbol>ANTX</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001914847</rptOwnerCik>
+            <rptOwnerName>Aziz Kabeer</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O AN2 THERAPEUTICS, INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>1300 EL CAMINO REAL, SUITE 100</rptOwnerStreet2>
+            <rptOwnerCity>MENLO PARK</rptOwnerCity>
+            <rptOwnerState>CA</rptOwnerState>
+            <rptOwnerZipCode>94025</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-12</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>2465</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>61571</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>1995958</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>See Footnote</value>
+                    <footnoteId id="F2"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>377542</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>See Footnote</value>
+                    <footnoteId id="F3"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents shares issued in lieu of cash compensation under the issuer's non-employee director compensation policy. All shares vest immediately.</footnote>
+        <footnote id="F2">Shares are held directly by Adjuvant Global Health Technology Fund, L.P. (&quot;AGHT Fund&quot;). The sole general partner of AGHT Fund is Adjuvant Capital GP, L.P. (&quot;AC GP&quot;) and the sole general partner of AC GP is Adjuvant Capital Management, L.L.C. (&quot;AC MGMT&quot;). The Reporting Person is a member of the Issuer's board of directors and is Secretary of AC MGMT, and may be deemed to share voting and dispositive power over the securities held by such entities. Each such person and entity disclaims beneficial ownership of the securities, except to the extent of such person's or entity's pecuniary interest in such securities.</footnote>
+        <footnote id="F3">Shares are held directly by Adjuvant Global Health Technology Fund DE, L.P. (&quot;AGHT Fund DE&quot;). The sole general partner of AGHT Fund DE is AC GP and the sole general partner of AC GP is AC MGMT. The Reporting Person is a member of the Issuer's board of directors and is Secretary of AC MGMT, and may be deemed to share voting and dispositive power over the securities held by such entities. Each such person and entity disclaims beneficial ownership of the securities, except to the extent of such person's or entity's pecuniary interest in such securities.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Lucy Day, Attorney-in-Fact for Kabeer Aziz</signatureName>
+        <signatureDate>2026-10-13</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

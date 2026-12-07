@@ -1,0 +1,169 @@
+<SEC-DOCUMENT>0001976408-26-000937.txt : 20261110
+<SEC-HEADER>0001976408-26-000937.hdr.sgml : 20261110
+<ACCEPTANCE-DATETIME>20261110102455
+ACCESSION NUMBER:		0001976408-26-000937
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261109
+FILED AS OF DATE:		20261110
+DATE AS OF CHANGE:		20261110
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Harari Eyal David
+		CENTRAL INDEX KEY:			0001985446
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-33129
+		FILM NUMBER:		261538555
+
+	MAIL ADDRESS:	
+		STREET 1:		224A COUNTY RD.
+		CITY:			TENAFLY
+		STATE:			NJ
+		ZIP:			07670
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Allot Ltd.
+		CENTRAL INDEX KEY:			0001365767
+		STANDARD INDUSTRIAL CLASSIFICATION:	COMPUTER COMMUNICATIONS EQUIPMENT [3576]
+		ORGANIZATION NAME:           	06 Technology
+		EIN:				000000000
+		STATE OF INCORPORATION:			L3
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		22 HANGAR STREET
+		STREET 2:		NEVE NE'EMAN, INDUSTRIAL ZONE B
+		CITY:			HOD-HASHARON
+		NON US STATE TERRITORY:  	ISRAEL
+		PROVINCE COUNTRY:   	L3
+		ZIP:			4501317
+		BUSINESS PHONE:		972-9-761-9200
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		22 HANGAR STREET
+		STREET 2:		NEVE NE'EMAN, INDUSTRIAL ZONE B
+		CITY:			HOD-HASHARON
+		NON US STATE TERRITORY:  	ISRAEL
+		PROVINCE COUNTRY:   	L3
+		ZIP:			4501317
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Allot Communications Ltd.
+		DATE OF NAME CHANGE:	20060612
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>primary_doc.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-09</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001365767</issuerCik>
+        <issuerName>Allot Ltd.</issuerName>
+        <issuerTradingSymbol>ALLT</issuerTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001985446</rptOwnerCik>
+            <rptOwnerName>Harari Eyal David</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>22 HANGAR ST. NEVE NE'EMAN</rptOwnerStreet1>
+            <rptOwnerStreet2>INDUSTRIAL ZONE B</rptOwnerStreet2>
+            <rptOwnerCity>HOD HASHARON</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory></rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>L3</rptOwnerCountry>
+            <rptOwnerZipCode>4501317</rptOwnerZipCode>
+            <rptOwnerStateDescription>ISRAEL</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>Chief Executive Officer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Ordinary shares</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-09</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionTimeliness>
+                <value></value>
+            </transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>28923</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>8.9159</value>
+                    <footnoteId id="F2"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>1070195</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The disposition of shares is associated with tax obligations of the reporting person associated with the vesting of the RSUs.</footnote>
+        <footnote id="F2">The price reported is a weighted average price. These shares were sold in multiple transactions ranging from $8.62 to $9.04. The reporting person undertakes to provide full information, regarding the number of shares and prices at which the transaction was effectuated, upon request.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Meirav Shemesh on behalf of Oppenheimer Israel, as Attorney-in-fact</signatureName>
+        <signatureDate>2026-11-10</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

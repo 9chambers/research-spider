@@ -1,0 +1,162 @@
+<SEC-DOCUMENT>0001193125-26-468892.txt : 20261119
+<SEC-HEADER>0001193125-26-468892.hdr.sgml : 20261119
+<ACCEPTANCE-DATETIME>20261119182825
+ACCESSION NUMBER:		0001193125-26-468892
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261117
+FILED AS OF DATE:		20261119
+DATE AS OF CHANGE:		20261119
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Ketchum John B
+		CENTRAL INDEX KEY:			0001991806
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-39485
+		FILM NUMBER:		261576332
+
+	MAIL ADDRESS:	
+		STREET 1:		TANGO THERAPEUTICS, INC.
+		STREET 2:		201 BROOKLINE AVE., SUITE 901
+		CITY:			BOSTON
+		STATE:			MA
+		ZIP:			02215
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Tango Therapeutics, Inc.
+		CENTRAL INDEX KEY:			0001819133
+		STANDARD INDUSTRIAL CLASSIFICATION:	PHARMACEUTICAL PREPARATIONS [2834]
+		ORGANIZATION NAME:           	03 Life Sciences
+		EIN:				000000000
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		201 BROOKLINE AVENUE
+		STREET 2:		SUITE 901
+		CITY:			BOSTON
+		STATE:			MA
+		ZIP:			02215
+		BUSINESS PHONE:		(857) 320-4900
+
+	MAIL ADDRESS:	
+		STREET 1:		201 BROOKLINE AVENUE
+		STREET 2:		SUITE 901
+		CITY:			BOSTON
+		STATE:			MA
+		ZIP:			02215
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	BCTG Acquisition Corp.
+		DATE OF NAME CHANGE:	20200723
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-17</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001819133</issuerCik>
+        <issuerName>Tango Therapeutics, Inc.</issuerName>
+        <issuerTradingSymbol>TNGX</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001991806</rptOwnerCik>
+            <rptOwnerName>Ketchum John B</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O TANGO THERAPEUTICS, INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>201 BROOKLINE AVE., SUITE 901</rptOwnerStreet2>
+            <rptOwnerCity>BOSTON</rptOwnerCity>
+            <rptOwnerState>MA</rptOwnerState>
+            <rptOwnerZipCode>02215</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>true</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-17</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>3333</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>24.08</value>
+                    <footnoteId id="F2"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>21604</value>
+                    <footnoteId id="F3"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The transaction was effected by the Reporting Person pursuant to a Rule 10b5-1 trading plan adopted on August 18, 2026.</footnote>
+        <footnote id="F2">Represents the weighted average sales price per share. The shares sold at prices ranging from $24.08 to $25.0799 per share. Full information regarding the number of shares sold at each price shall be provided upon request to the staff of the U.S. Securities and Exchange Commission, the Issuer, or a security holder of the Issuer.</footnote>
+        <footnote id="F3">The amount reported in Column 5 includes Restricted Stock Units (&quot;RSUs&quot;), including 4,000 unvested RSUs. Each RSU represents a contingent right to receive one share of Common Stock of the Issuer.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Julie Fogarty, as attorney-in-fact</signatureName>
+        <signatureDate>2026-11-19</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

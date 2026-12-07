@@ -1,0 +1,176 @@
+<SEC-DOCUMENT>0001193125-26-421703.txt : 20261014
+<SEC-HEADER>0001193125-26-421703.hdr.sgml : 20261014
+<ACCEPTANCE-DATETIME>20261014162052
+ACCESSION NUMBER:		0001193125-26-421703
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261009
+FILED AS OF DATE:		20261014
+DATE AS OF CHANGE:		20261014
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Starrs Artie
+		CENTRAL INDEX KEY:			0001732105
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-15283
+		FILM NUMBER:		261460179
+
+	MAIL ADDRESS:	
+		STREET 1:		2180 RUTHERFORD ROAD
+		CITY:			CARLSBAD
+		STATE:			CA
+		ZIP:			92008
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Dine Brands Global, Inc.
+		CENTRAL INDEX KEY:			0000049754
+		STANDARD INDUSTRIAL CLASSIFICATION:	RETAIL-EATING PLACES [5812]
+		ORGANIZATION NAME:           	07 Trade & Services
+		EIN:				953038279
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		10 WEST WALNUT STREET, 5TH FLOOR
+		CITY:			PASADENA
+		STATE:			CA
+		ZIP:			91103
+		BUSINESS PHONE:		818-240-6055
+
+	MAIL ADDRESS:	
+		STREET 1:		10 WEST WALNUT STREET, 5TH FLOOR
+		CITY:			PASADENA
+		STATE:			CA
+		ZIP:			91103
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	DineEquity, Inc
+		DATE OF NAME CHANGE:	20080530
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	IHOP CORP
+		DATE OF NAME CHANGE:	19940204
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-09</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000049754</issuerCik>
+        <issuerName>Dine Brands Global, Inc.</issuerName>
+        <issuerTradingSymbol>DIN</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001732105</rptOwnerCik>
+            <rptOwnerName>Starrs Artie</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>10 WEST WALNUT STREET</rptOwnerStreet1>
+            <rptOwnerStreet2>5TH FLOOR</rptOwnerStreet2>
+            <rptOwnerCity>PASADENA</rptOwnerCity>
+            <rptOwnerState>CA</rptOwnerState>
+            <rptOwnerZipCode>91103</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Restricted Stock  Units (Dividend  Equivalent Rights)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-09</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>23.536</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F2"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>23.536</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>3659.185</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Each dividend equivalent right is the economic equivalent of one share of common stock.</footnote>
+        <footnote id="F2">Represents dividend equivalent rights that accrued on the underlying award of restricted stock units. Dividend equivalent rights accrue when and as dividends are paid on the common stock underlying the applicable restricted stock units and vest proportionately with and are subject to settlement and expiration upon the same terms as the restricted stock units to which they relate.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Christine K. Son as attorney-in-fact for Artie Starrs</signatureName>
+        <signatureDate>2026-10-14</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

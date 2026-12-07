@@ -1,0 +1,215 @@
+<SEC-DOCUMENT>0001193125-26-419145.txt : 20261009
+<SEC-HEADER>0001193125-26-419145.hdr.sgml : 20261009
+<ACCEPTANCE-DATETIME>20261009162437
+ACCESSION NUMBER:		0001193125-26-419145
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261007
+FILED AS OF DATE:		20261009
+DATE AS OF CHANGE:		20261009
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Webb Mark W.
+		CENTRAL INDEX KEY:			0001774998
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-38026
+		FILM NUMBER:		261453177
+
+	MAIL ADDRESS:	
+		STREET 1:		4 BATTERYMARCH PARK
+		CITY:			QUINCY
+		STATE:			MA
+		ZIP:			02169
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			J.Jill, Inc.
+		CENTRAL INDEX KEY:			0001687932
+		STANDARD INDUSTRIAL CLASSIFICATION:	WOMEN'S, MISSES', AND JUNIORS OUTERWEAR [2330]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				451459825
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0130
+
+	BUSINESS ADDRESS:	
+		STREET 1:		4 BATTERYMARCH PARK
+		CITY:			QUINCY
+		STATE:			MA
+		ZIP:			02169
+		BUSINESS PHONE:		617-376-4300
+
+	MAIL ADDRESS:	
+		STREET 1:		4 BATTERYMARCH PARK
+		CITY:			QUINCY
+		STATE:			MA
+		ZIP:			02169
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Jill Intermediate LLC
+		DATE OF NAME CHANGE:	20161019
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-07</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001687932</issuerCik>
+        <issuerName>J.Jill, Inc.</issuerName>
+        <issuerTradingSymbol>JILL</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001774998</rptOwnerCik>
+            <rptOwnerName>Webb Mark W.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O J.JILL, INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>4 BATTERYMARCH PARK</rptOwnerStreet2>
+            <rptOwnerCity>QUINCY</rptOwnerCity>
+            <rptOwnerState>MA</rptOwnerState>
+            <rptOwnerZipCode>02169</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>EVP, CFO &amp; COO</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-07</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>J</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>243.63</value>
+                    <footnoteId id="F1"/>
+                    <footnoteId id="F2"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>118523.43</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Performance Stock Units</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F3"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-07</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>128.23</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F3"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F3"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>128.23</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>42594.31</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">On October 7, 2026, J.Jill, Inc. paid a cash dividend of $0.09 per share on each share of its outstanding common stock, par value $0.01 per share (&quot;Common Stock&quot;). The dividend was payable to all holders of Common Stock on the record date, September 23, 2026. Pursuant to the terms of the agreements governing the outstanding restricted stock units held by the filer, the filer received certain additional restricted stock units as a result of this cash dividend. These additional units are subject to the same conditions regarding vesting and settlement as the underlying restricted stock units to which they relate.</footnote>
+        <footnote id="F2">This represents 217.91 restricted stock units and 25.72 shares of performance stock units earned based on J.Jill, Inc. achieving a predetermined Adjusted EBITDA threshold.</footnote>
+        <footnote id="F3">This represents Mr. Webb's performance stock units that will be eligible for vesting based on achievement of absolute total shareholder return compound annual growth rate goals (&quot;TSR PSUs&quot;) and settlement as the underlying performance stock units to which they relate. Each TSR PSU represents the contingent right to receive, upon vesting, one share of Common Stock and the number of TSR PSUs reported represents the maximum possible number of shares of Common Stock that are eligible for vesting.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Kathleen Stevens, Attorney-in-Fact</signatureName>
+        <signatureDate>2026-10-09</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,166 @@
+<SEC-DOCUMENT>0001213900-26-123344.txt : 20261123
+<SEC-HEADER>0001213900-26-123344.hdr.sgml : 20261123
+<ACCEPTANCE-DATETIME>20261123211110
+ACCESSION NUMBER:		0001213900-26-123344
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261120
+FILED AS OF DATE:		20261123
+DATE AS OF CHANGE:		20261123
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			ORNSTEIN JONATHAN G
+		CENTRAL INDEX KEY:			0001054973
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-36404
+		FILM NUMBER:		261586074
+
+	MAIL ADDRESS:	
+		STREET 1:		410 N. 44TH STREET
+		STREET 2:		SUITE 700
+		CITY:			PHOENIX
+		STATE:			AZ
+		ZIP:			85008
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			XTI Aerospace, Inc.
+		CENTRAL INDEX KEY:			0001529113
+		STANDARD INDUSTRIAL CLASSIFICATION:	SERVICES-COMPUTER PROGRAMMING SERVICES [7371]
+		ORGANIZATION NAME:           	06 Technology
+		EIN:				880434915
+		STATE OF INCORPORATION:			NV
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		511 EAST JOHN CARPENTER FREEWAY
+		STREET 2:		SUITE 500
+		CITY:			LAS COLINAS
+		STATE:			TX
+		ZIP:			75062
+		BUSINESS PHONE:		800-680-7412
+
+	MAIL ADDRESS:	
+		STREET 1:		511 EAST JOHN CARPENTER FREEWAY
+		STREET 2:		SUITE 500
+		CITY:			LAS COLINAS
+		STATE:			TX
+		ZIP:			75062
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	INPIXON
+		DATE OF NAME CHANGE:	20170301
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Sysorex Global
+		DATE OF NAME CHANGE:	20160216
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Sysorex Global Holdings Corp.
+		DATE OF NAME CHANGE:	20130808
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-20</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001529113</issuerCik>
+        <issuerName>XTI Aerospace, Inc.</issuerName>
+        <issuerTradingSymbol>XTIA</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001054973</rptOwnerCik>
+            <rptOwnerName>ORNSTEIN JONATHAN G</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O XTI AEROSPACE, INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>511 E. JOHN W. CARPENTER FWY, STE. 500</rptOwnerStreet2>
+            <rptOwnerCity>LAS COLINAS</rptOwnerCity>
+            <rptOwnerState>TX</rptOwnerState>
+            <rptOwnerZipCode>75062</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock, par value $0.001</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-20</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>10000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.79</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>10000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <ownerSignature>
+        <signatureName>/s/ Jonathan G. Ornstein</signatureName>
+        <signatureDate>2026-11-23</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

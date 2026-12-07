@@ -1,0 +1,195 @@
+<SEC-DOCUMENT>0001911119-26-000004.txt : 20261110
+<SEC-HEADER>0001911119-26-000004.hdr.sgml : 20261110
+<ACCEPTANCE-DATETIME>20261110212801
+ACCESSION NUMBER:		0001911119-26-000004
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261106
+FILED AS OF DATE:		20261110
+DATE AS OF CHANGE:		20261110
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			CP BF Lending, LLC
+		CENTRAL INDEX KEY:			0001911119
+		ORGANIZATION NAME:           	
+		STATE OF INCORPORATION:			DE
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-39826
+		FILM NUMBER:		261542326
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1910 FAIRVIEW AVE E
+		STREET 2:		SUITE 300
+		CITY:			SEATTLE
+		STATE:			WA
+		ZIP:			98102
+		BUSINESS PHONE:		206-728-9063
+
+	MAIL ADDRESS:	
+		STREET 1:		1910 FAIRVIEW AVE E
+		STREET 2:		SUITE 300
+		CITY:			SEATTLE
+		STATE:			WA
+		ZIP:			98102
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Parabolic Technologies, Inc.
+		CENTRAL INDEX KEY:			0001826011
+		STANDARD INDUSTRIAL CLASSIFICATION:	SERVICES-PREPACKAGED SOFTWARE [7372]
+		ORGANIZATION NAME:           	06 Technology
+		EIN:				000000000
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		435 ERICKSEN AVE NE
+		STREET 2:		SUITE 250
+		CITY:			BAINBRIDGE ISLAND
+		STATE:			WA
+		ZIP:			98110
+		BUSINESS PHONE:		2064141777
+
+	MAIL ADDRESS:	
+		STREET 1:		435 ERICKSEN AVE NE
+		STREET 2:		SUITE 250
+		CITY:			BAINBRIDGE ISLAND
+		STATE:			WA
+		ZIP:			98110
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Banzai International, Inc.
+		DATE OF NAME CHANGE:	20231215
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	7GC & Co. Holdings Inc.
+		DATE OF NAME CHANGE:	20200924
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>primary_doc.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-06</periodOfReport>
+
+    <notSubjectToSection16>1</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001826011</issuerCik>
+        <issuerName>Parabolic Technologies, Inc.</issuerName>
+        <issuerTradingSymbol>PARA</issuerTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001911119</rptOwnerCik>
+            <rptOwnerName>CP BF Lending, LLC</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>1910 FAIRVIEW AVE E</rptOwnerStreet1>
+            <rptOwnerStreet2>SUITE 300</rptOwnerStreet2>
+            <rptOwnerCity>SEATTLE</rptOwnerCity>
+            <rptOwnerState>WA</rptOwnerState>
+            <rptOwnerZipCode>98102</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>1</isOther>
+            <otherText>Former 10% Beneficial Owner</otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Convertible Note</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-06</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>H</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness>
+                <value></value>
+            </transactionTimeliness>
+            <transactionAmounts>
+                <transactionTotalValue>
+                    <value>5070014</value>
+                    <footnoteId id="F1"/>
+                </transactionTotalValue>
+                <transactionPricePerShare>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <value>2024-10-10</value>
+            </exerciseDate>
+            <expirationDate>
+                <value>2027-02-19</value>
+                <footnoteId id="F1"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Class A Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>1079709</value>
+                    <footnoteId id="F1"/>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>0</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The Issuer repaid the entire loan balance of the convertible note with cash on November 6, 2026. The conversion price was equal to 95% of the price of the Class A common stock on the trading day immediately preceding delivery of any conversion notice, subject to the floor price, as amended. The convertible note was not converted into any shares of Class A common stock of the Issuer prior to repayment.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>CP BF Lending, LLC, By /s/ Alan Spragins, Authorized Signatory</signatureName>
+        <signatureDate>2026-11-10</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

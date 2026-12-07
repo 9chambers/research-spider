@@ -1,0 +1,181 @@
+<SEC-DOCUMENT>0001193125-26-434584.txt : 20261027
+<SEC-HEADER>0001193125-26-434584.hdr.sgml : 20261027
+<ACCEPTANCE-DATETIME>20261027181250
+ACCESSION NUMBER:		0001193125-26-434584
+CONFORMED SUBMISSION TYPE:	4/A
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261023
+FILED AS OF DATE:		20261027
+DATE AS OF CHANGE:		20261027
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Stewart Michael Paul
+		CENTRAL INDEX KEY:			0002130794
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4/A
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-56821
+		FILM NUMBER:		261491980
+
+	MAIL ADDRESS:	
+		STREET 1:		1187 COAST VILLAGE ROAD
+		STREET 2:		UNIT 604
+		CITY:			SANTA BARBARA
+		STATE:			CA
+		ZIP:			93108
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Ionetix Corp / DE /
+		CENTRAL INDEX KEY:			0002108121
+		STANDARD INDUSTRIAL CLASSIFICATION:	IN VITRO & IN VIVO DIAGNOSTIC SUBSTANCES [2835]
+		ORGANIZATION NAME:           	03 Life Sciences
+		EIN:				422828779
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		3130 SOVEREIGN DRIVE
+		CITY:			LANSING
+		STATE:			MI
+		ZIP:			48911
+		BUSINESS PHONE:		732-241-3073
+
+	MAIL ADDRESS:	
+		STREET 1:		3130 SOVEREIGN DRIVE
+		CITY:			LANSING
+		STATE:			MI
+		ZIP:			48911
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	JDEV Acquisition Corp
+		DATE OF NAME CHANGE:	20260128
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4/A
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4/A
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4/A</documentType>
+
+    <periodOfReport>2026-10-23</periodOfReport>
+
+    <dateOfOriginalSubmission>2026-10-27</dateOfOriginalSubmission>
+
+    <issuer>
+        <issuerCik>0002108121</issuerCik>
+        <issuerName>Ionetix Corp / DE /</issuerName>
+        <issuerTradingSymbol>NONE</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002130794</rptOwnerCik>
+            <rptOwnerName>Stewart Michael Paul</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O IONETIX CORPORATION</rptOwnerStreet1>
+            <rptOwnerStreet2>3130 SOVEREIGN DRIVE</rptOwnerStreet2>
+            <rptOwnerCity>LANSING</rptOwnerCity>
+            <rptOwnerState>MI</rptOwnerState>
+            <rptOwnerZipCode>48911</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Stock Option (Right to Buy)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>3.0</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-23</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>175000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F1"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2036-10-23</value>
+                <footnoteId id="F2"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>175000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>175000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By:  MP Stewart 2 LLC</value>
+                    <footnoteId id="F3"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The stock option vests in 48 monthly installments, subject to a one-year cliff, with vesting commencing on April 10, 2026.</footnote>
+        <footnote id="F2">This Form 4/A is being filed to correct the expiration date of the Stock Option (Right to Buy) , which was inadvertently reported as 10/23/2026 in the original Form 4 filed on 10/27/2026. The correct expiration date is 10/23/2036.</footnote>
+        <footnote id="F3">Held of record by MP Stewart 2 LLC. The Reporting Person has sole voting and investment power over the securities held by MP Stewart 2 LLC. The Reporting Person disclaims beneficial ownership of the securities held by MP Stewart 2 LLC except to the extent of his pecuniary interest therein.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Phieu Phun, as Attorney-in-Fact for Michael Paul Stewart</signatureName>
+        <signatureDate>2026-10-27</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

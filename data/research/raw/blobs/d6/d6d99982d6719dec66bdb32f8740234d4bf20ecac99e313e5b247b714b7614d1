@@ -1,0 +1,365 @@
+<SEC-DOCUMENT>0001788555-26-000004.txt : 20261123
+<SEC-HEADER>0001788555-26-000004.hdr.sgml : 20261123
+<ACCEPTANCE-DATETIME>20261123125811
+ACCESSION NUMBER:		0001788555-26-000004
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		2
+CONFORMED PERIOD OF REPORT:	20261119
+FILED AS OF DATE:		20261123
+DATE AS OF CHANGE:		20261123
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Woodard Adam W.
+		CENTRAL INDEX KEY:			0001788555
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-16681
+		FILM NUMBER:		261582841
+
+	MAIL ADDRESS:	
+		STREET 1:		700 MARKET STREET
+		CITY:			ST. LOUIS
+		STATE:			MO
+		ZIP:			63101
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			SPIRE INC
+		CENTRAL INDEX KEY:			0001126956
+		STANDARD INDUSTRIAL CLASSIFICATION:	NATURAL GAS DISTRIBUTION [4924]
+		ORGANIZATION NAME:           	01 Energy & Transportation
+		EIN:				742976504
+		STATE OF INCORPORATION:			MO
+		FISCAL YEAR END:			0930
+
+	BUSINESS ADDRESS:	
+		STREET 1:		700 MARKET STREET
+		CITY:			ST LOUIS
+		STATE:			MO
+		ZIP:			63101
+		BUSINESS PHONE:		3143420500
+
+	MAIL ADDRESS:	
+		STREET 1:		700 MARKET STREET
+		CITY:			ST LOUIS
+		STATE:			MO
+		ZIP:			63101
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	LACLEDE GROUP INC
+		DATE OF NAME CHANGE:	20001024
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>primarydocument.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-19</periodOfReport>
+
+    <notSubjectToSection16>false</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001126956</issuerCik>
+        <issuerName>SPIRE INC</issuerName>
+        <issuerTradingSymbol>SR</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001788555</rptOwnerCik>
+            <rptOwnerName>Woodard Adam W.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>700 MARKET STREET</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>ST. LOUIS</rptOwnerCity>
+            <rptOwnerState>MO</rptOwnerState>
+            <rptOwnerZipCode>63101</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>Executive VP, CFO</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-19</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>2060.00</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>85.63</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>7247.46</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-20</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>F</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>230.00</value>
+                    <footnoteId id="F2"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>85.70</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>7017.46</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-20</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>1998.00</value>
+                    <footnoteId id="F3"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>85.70</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>9015.46</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-20</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>F</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>741.00</value>
+                    <footnoteId id="F4"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>85.70</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>8274.46</value>
+                    <footnoteId id="F5"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>7176.478</value>
+                    <footnoteId id="F6"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>Held in 401(k)</value>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <derivativeTable></derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents award of time-vested restricted stock that vests on November 19, 2029.</footnote>
+        <footnote id="F2">Represents the number of shares withheld for the payment of taxes incident to the vesting of 620 shares of time-vested stock.</footnote>
+        <footnote id="F3">Represents performance contingent restricted stock units that vested and settled in stock based on performance metrics not tied to the market price of the Company's stock.</footnote>
+        <footnote id="F4">Represents the number of shares withheld for the payment of taxes incident to the vesting of 1,998 performance contingent restricted stock units.</footnote>
+        <footnote id="F5">Includes shares acquired through the Dividend Reinvestment Plan.</footnote>
+        <footnote id="F6">Shares held in Company stock fund of 401(k) plan as reported by trustee as of November 20, 2026.</footnote>
+    </footnotes>
+
+    <remarks></remarks>
+
+    <ownerSignature>
+        <signatureName>/s/Courtney Vomund as attorney in fact for Woodard Adam W</signatureName>
+        <signatureDate>2026-11-23</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>EX-24
+<SEQUENCE>2
+<FILENAME>woodard.txt
+<DESCRIPTION>EXHIBIT 24
+<TEXT>
+POWER OF ATTORNEY
+
+Know all by these presents, that the undersigned hereby constitutes
+and appoints each of Matthew J. Aplington, Scott E. Doyle and
+Courtney M. Vomund, signing individually, the undersigneds true
+and lawful attorney-in-fact to:
+
+(1)	complete, execute for and file with the Securities and Exchange
+Commission a Form ID on behalf of the undersigned for CIK, CCC and Password
+codes to use to file Forms 3, 4 and 5 on behalf of the undersigned;
+
+(2)	execute for and on behalf of the undersigned, in the undersigneds
+capacity as a reporting person of Spire Inc. (the Company),
+Forms 3, 4 and 5 in accordance with Section 16(a) of the Securities Exchange
+Act of 1934, as amended, and the rules thereunder (the Act);
+
+(3)	do and perform any and all acts for and on behalf of the undersigned
+that may be necessary or desirable to complete and execute any such
+Form 3, 4 or 5, complete and execute any amendment or amendments thereto,
+and timely file such form with the United States Securities and
+Exchange Commission and any stock exchange or similar authority; and
+
+(4)	take any other action of any type whatsoever in connection with
+the foregoing that, in the opinion of such attorney-in-fact, may be of benefit
+to, in the best interest of, or legally required by, the undersigned, it being
+understood that the documents executed by such attorney-in-fact on
+behalf of the undersigned pursuant to this Power of Attorney shall be
+in such form and shall contain such terms and conditions as such
+attorney-in-fact may approve in such attorney-in-facts discretion.
+
+The undersigned hereby grants to each such attorney-in-fact full power
+and authority to do and perform any and every act and thing whatsoever
+requisite, necessary or proper to be done in the exercise of any of the
+rights and powers herein granted, as fully to all intents and purposes as
+the undersigned might or could do if personally present, with full power of
+substitution or revocation, hereby ratifying and confirming all that such
+attorney-in-fact, or such attorney-in-facts substitute or substitutes, shall
+lawfully do or cause to be done by virtue of this Power of Attorney and the
+rights and powers herein granted.  The undersigned acknowledges that
+the foregoing attorneys-in-fact, in serving in such capacity at the
+request of the undersigned, are not assuming, nor is the Company
+assuming, any of the undersigneds responsibilities to comply
+with Section 16 of the Act.
+
+This Power of Attorney shall remain in full force and effect until
+the undersigned is no longer required to file Forms 3, 4 and 5 with
+respect to the undersigneds holdings of and transactions in securities
+issued by the Company, unless earlier revoked by the undersigned in a
+signed writing delivered to the foregoing attorneys-in-fact.
+All power of attorney documents previously executed by the undersigned
+that granted the same authority as granted herein are hereby revoked.
+
+IN WITNESS WHEREOF, the undersigned has caused this Power of Attorney
+to be executed this 28th day of January, 2026.
+
+/s/ Adam W. Woodard
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,178 @@
+<SEC-DOCUMENT>0001193125-26-470350.txt : 20261120
+<SEC-HEADER>0001193125-26-470350.hdr.sgml : 20261120
+<ACCEPTANCE-DATETIME>20261120163006
+ACCESSION NUMBER:		0001193125-26-470350
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261118
+FILED AS OF DATE:		20261120
+DATE AS OF CHANGE:		20261120
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Chishti Humayun
+		CENTRAL INDEX KEY:			0002050964
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-36085
+		FILM NUMBER:		261579646
+
+	MAIL ADDRESS:	
+		STREET 1:		711 JORIE BLVD
+		CITY:			OAK BROOK
+		STATE:			IL
+		ZIP:			60523
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			CNH Industrial N.V.
+		CENTRAL INDEX KEY:			0001567094
+		STANDARD INDUSTRIAL CLASSIFICATION:	CONSTRUCTION MACHINERY & EQUIP [3531]
+		ORGANIZATION NAME:           	06 Technology
+		EIN:				000000000
+		STATE OF INCORPORATION:			P7
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		CRANES FARM ROAD
+		CITY:			BASILDON, ESSEX
+		PROVINCE COUNTRY:   	X0
+		ZIP:			SS14 3AD
+		BUSINESS PHONE:		011 44 1268 533000
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		CRANES FARM ROAD
+		CITY:			BASILDON, ESSEX
+		PROVINCE COUNTRY:   	X0
+		ZIP:			SS14 3AD
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	FI CBM Holdings N.V.
+		DATE OF NAME CHANGE:	20130115
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-18</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001567094</issuerCik>
+        <issuerName>CNH Industrial N.V.</issuerName>
+        <issuerTradingSymbol>CNH</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002050964</rptOwnerCik>
+            <rptOwnerName>Chishti Humayun</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O CNH INDUSTRIAL N.V.</rptOwnerStreet1>
+            <rptOwnerStreet2>CRANES FARM ROAD, BASILDON</rptOwnerStreet2>
+            <rptOwnerCity>ESSEX</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory>UNITED KINGDOM</rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>X0</rptOwnerCountry>
+            <rptOwnerZipCode>SS14 3AD</rptOwnerZipCode>
+            <rptOwnerStateDescription>UNITED KINGDOM</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>President, Construction</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Restricted Share  Units</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-11-18</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>1800</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F2"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common  Shares</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>1800</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>46208</value>
+                    <footnoteId id="F3"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Restricted share units (&quot;RSUs&quot;) convert into common shares on a one-for-one basis.</footnote>
+        <footnote id="F2">On November 18, 2026, the Reporting Person was granted 1,800 RSUs under the Company's LTI RSU plan, vesting on February 28, 2029.</footnote>
+        <footnote id="F3">As previously reported, on May 10, 2024, the Reporting Person was granted 7,053 RSUs vesting on May 10, 2027. On November 15, 2024, the Reporting Person was granted 8,438 RSUs vesting on April 30, 2027. On May 16, 2025, the Reporting Person was granted 13,448 RSUs vesting on May 10, 2028. On May 26, 2026, the Reporting Person was granted 15,469 RSUs vesting on February 28, 2029. On November 18, 2026, the Reporting Person was granted 1,800 RSUs vesting on February 28, 2029.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>Eric Mathison, attorney-in-fact</signatureName>
+        <signatureDate>2026-11-20</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

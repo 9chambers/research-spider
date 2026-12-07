@@ -1,0 +1,88 @@
+{
+ "url": "https://arxiv.org/list/q-fin.ST/new",
+ "final_url": "https://arxiv.org/list/q-fin.ST/new",
+ "status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "kind": "html",
+ "retrieved_at": "2026-10-09T02:57:18+00:00",
+ "request_id": "525496102dbba4d0",
+ "sha256": "cd4605268c974ff306ecf9410c3320c2771c09ff659eb849767b7cc957d52dd6",
+ "size": 18154,
+ "title": "Statistical Finance",
+ "headings": [
+  {
+   "level": "h1",
+   "text": "Statistical Finance"
+  },
+  {
+   "level": "h3",
+   "text": "Showing new listings for Friday, 9 October 2026"
+  },
+  {
+   "level": "h3",
+   "text": "Replacement submissions (showing 3 of 3 entries)"
+  }
+ ],
+ "meta": {
+  "viewport": "width=device-width, initial-scale=1",
+  "msapplication-tilecolor": "#da532c",
+  "theme-color": "#ffffff"
+ },
+ "canonical": null,
+ "links": [
+  "#content",
+  "https://arxiv.org/IgnoreMe",
+  "https://arxiv.org/",
+  "https://arxiv.org/search",
+  "https://arxiv.org/user/create",
+  "https://info.arxiv.org/about/donate.html",
+  "https://arxiv.org/login",
+  "https://arxiv.org/search/advanced",
+  "#item1",
+  "/list/q-fin.ST/recent",
+  "/list/q-fin.ST/new?skip=0&show=1000",
+  "/abs/2605.12151",
+  "/pdf/2605.12151",
+  "/format/2605.12151",
+  "https://arxiv.org/search/q-fin?searchtype=author&query=Kamat,+A+U",
+  "https://doi.org/10.5281/zenodo.19989074",
+  "/abs/2606.08232",
+  "/pdf/2606.08232",
+  "/format/2606.08232",
+  "https://arxiv.org/search/q-fin?searchtype=author&query=Kamat,+A+U",
+  "https://doi.org/10.5281/zenodo.20043301",
+  "http://audit.py",
+  "https://doi.org/10.5281/zenodo.20043301",
+  "/abs/2607.02830",
+  "/pdf/2607.02830",
+  "/format/2607.02830",
+  "https://arxiv.org/search/q-fin?searchtype=author&query=Kamat,+A+U",
+  "https://doi.org/10.5281/zenodo.19987695",
+  "/list/q-fin.ST/new?skip=0&show=1000",
+  "https://info.arxiv.org/about/ourmembers.html",
+  "https://info.arxiv.org/about",
+  "https://info.arxiv.org/help",
+  "https://info.arxiv.org/help/contact.html",
+  "https://info.arxiv.org/help/subscribe",
+  "https://info.arxiv.org/help/license/index.html",
+  "https://info.arxiv.org/help/policies/privacy_policy.html",
+  "https://info.arxiv.org/help/web_accessibility.html",
+  "https://status.arxiv.org",
+  "https://www.simonsfoundation.org/",
+  "https://www.sfi.org.bm/",
+  "https://www.schmidtsciences.org/"
+ ],
+ "text": "Statistical Finance Replacements See recent articles Showing new listings for Friday, 9 October 2026 Total of 3 entries Showing up to 2000 entries per page: fewer | more | all Replacement submissions (showing 3 of 3 entries) [1] arXiv:2605.12151 (replaced) [pdf, other] Title: RED-2400: A Public Benchmark of Algorithmically-Rejected Trading Events with Outcome Labels Arati U. Kamat Subjects: Trading and Market Microstructure (q-fin.TR); Computational Finance (q-fin.CP); Statistical Finance (q-fin.ST) RED-2400 is a public benchmark of 6,660 algorithmically-rejected trading events from a live Solana decentralised-exchange filter stack, observed continuously over 22 calendar days (2026-04-10T21:10Z through 2026-05-02T21:48Z, UTC). Of the 6,660 rejection events, 3,333 (50.05 percent) link exactly to a post-rejection price-and-liquidity sample series. The deposit contains 169,123 forward-outcome observations and 1,837 graveyard-tracker lifecycle snapshots, covering 1,076 distinct mints in the rejection registry and 1,075 in the forward-observation file. The deposit contains no outcome-label column. In its lifecycle-tracker file, gone is a tracker state recorded with liquidity 0; it is not terminal (167 of the 377 mints that reach it later return to an alive state) and does not denote token death or a rug pull. Filter labels are anonymised to filter_1 through filter_8; source-collector identifiers to source_a and source_b. Liquidity and 24-hour volume are quantised to the nearest power of two, preserving heavy-tailed shape while preventing operational-threshold inference. This is the first window of a planned series; subsequent windows will extend the time horizon and enable regime-stratified analysis. \"RED-2400\" is a brand name, not a count; current cohort sizes are listed below and do not equal 2,400. Correction (October 2026): I withdraw Section V, which compared how often \"early-death\" and other rejected mints reach gone; 1,235 of the 1,236 early-death events were followed within 10.5 minutes by a re-rejection of the same token, so the label marks re-rejection timing, not token death. See the correction notice on page 1. [2] arXiv:2606.08232 (replaced) [pdf, other] Title: Hour-Aware Adaptive Risk Management for Autonomous Memecoin Trading on Solana DEXs: Evidence, Theory, and Design Lessons from a 15-Day Deployment Arati Uday Kamat Subjects: Trading and Market Microstructure (q-fin.TR); Computational Finance (q-fin.CP); Risk Management (q-fin.RM); Statistical Finance (q-fin.ST) We report a 15-day paper-traded autonomous memecoin trading deployment on Solana decentralised exchanges (DEXs), designed as a controlled measurement of three microstructure questions on which classical equity theory offers well-defined predictions but on which the AMM Solana venue lacks published measurement: (i) time-of-day return patterns on a 24/7 permissionless venue; (ii) whether decision-time filter stacks are net-positive against counterfactual returns of rejected tokens; (iii) whether small-sample cumulative-return statistics on a heavy-tailed venue are structurally robust or fragile. The 190-trade sample (March 29 to April 12, 2026) shows a 40.5 percent win rate, mean per-trade return +0.62 percent, cumulative +117.7 percent, skewness -1.21, excess kurtosis 6.61. Mann-Whitney U on three exploratorily identified worst entry hours (n=17, mean -11.60 percent) versus all others (n=173, mean +1.82 percent) yields p = 0.5634; directional and non-confirmatory. A parallel counterfactual rejection-tracker collected 4,874 forward-sample observations across 184 rejection events; of 48 events observed for at least six hours, 27 (56.25 percent) reached a 50 percent drawdown from reference (the full-cohort 17.9 percent is a censored lower bound). Removing the top three trades (1.6 percent of sample) flips cumulative return unprofitable. The three findings connect to Kyle (1985) informed-flow, Precup-Sutton-Singh (2000) off-policy evaluation, and Bailey-Lopez de Prado (2014) deflated-Sharpe predictions. Alongside the trade log and rejection-sample corpus (CC-BY-4.0), we deposit this http URL (MIT), an assertion-based reproduction script that exits zero iff every headline number reproduces from the deposited CSVs. Companion dataset: Zenodo concept DOI https://doi.org/10.5281/zenodo.20043301. The paper's principal contribution is measurement infrastructure and three transferable design lessons. [3] arXiv:2607.02830 (replaced) [pdf, other] Title: Outcome-Classified Precision Auditing of Filter Rules in Algorithmic DEX Trading: Evidence from 2,400 Rejection Events Arati Uday Kamat Subjects: Trading and Market Microstructure (q-fin.TR); Computational Finance (q-fin.CP); Statistical Finance (q-fin.ST) This paper reports a precision audit of a production filter stack against a 13-day window of post-rejection forward-market observations on Solana DEX trading (2026-04-10 to 2026-04-23, UTC). The audit yielded 99,510 follow-up samples across 2,402 unique rejection events spanning eight active filter rules. We classify each event under a five-tier outcome rule and report per-filter distributions. The descriptive result is a save-to-miss ratio of 3.7 : 1 (418 windowed measured-drawdown saves against 112 misses). This ratio is a descriptive count, not by itself evidence of filter skill: a fair-game price path also reaches a 50 percent drawdown before a 100 percent rise more often than the reverse, and a rebuilt analysis supersedes it. Correction (October 2026): I withdraw the early-death tier, the wider 14.8 : 1 ratio that rested on it, and the matched lifecycle comparison (48.9 versus 57.6 percent of mints reaching the gone state). In 1,235 of the 1,236 single-sample \"early-death\" events the same token was rejected again about 10 minutes later and the tracker restarted its record, so these events are tracker artefacts, not token deaths, and gone is a tracker state, not confirmation of a rug pull. I also withdraw the claim that every adequately sampled filter is individually net-positive (filter_7 has 3 saves and 3 misses). Per-filter estimates may be affected because follow-up records are keyed by token rather than by rejection decision. Details are in the correction notice on page 1. Total of 3 entries Showing up to 2000 entries per page: fewer | more | all",
+ "main_text": "Statistical Finance Replacements See recent articles Showing new listings for Friday, 9 October 2026 Total of 3 entries Showing up to 2000 entries per page: fewer | more | all Replacement submissions (showing 3 of 3 entries) [1] arXiv:2605.12151 (replaced) [pdf, other] Title: RED-2400: A Public Benchmark of Algorithmically-Rejected Trading Events with Outcome Labels Arati U. Kamat Subjects: Trading and Market Microstructure (q-fin.TR); Computational Finance (q-fin.CP); Statistical Finance (q-fin.ST) RED-2400 is a public benchmark of 6,660 algorithmically-rejected trading events from a live Solana decentralised-exchange filter stack, observed continuously over 22 calendar days (2026-04-10T21:10Z through 2026-05-02T21:48Z, UTC). Of the 6,660 rejection events, 3,333 (50.05 percent) link exactly to a post-rejection price-and-liquidity sample series. The deposit contains 169,123 forward-outcome observations and 1,837 graveyard-tracker lifecycle snapshots, covering 1,076 distinct mints in the rejection registry and 1,075 in the forward-observation file. The deposit contains no outcome-label column. In its lifecycle-tracker file, gone is a tracker state recorded with liquidity 0; it is not terminal (167 of the 377 mints that reach it later return to an alive state) and does not denote token death or a rug pull. Filter labels are anonymised to filter_1 through filter_8; source-collector identifiers to source_a and source_b. Liquidity and 24-hour volume are quantised to the nearest power of two, preserving heavy-tailed shape while preventing operational-threshold inference. This is the first window of a planned series; subsequent windows will extend the time horizon and enable regime-stratified analysis. \"RED-2400\" is a brand name, not a count; current cohort sizes are listed below and do not equal 2,400. Correction (October 2026): I withdraw Section V, which compared how often \"early-death\" and other rejected mints reach gone; 1,235 of the 1,236 early-death events were followed within 10.5 minutes by a re-rejection of the same token, so the label marks re-rejection timing, not token death. See the correction notice on page 1. [2] arXiv:2606.08232 (replaced) [pdf, other] Title: Hour-Aware Adaptive Risk Management for Autonomous Memecoin Trading on Solana DEXs: Evidence, Theory, and Design Lessons from a 15-Day Deployment Arati Uday Kamat Subjects: Trading and Market Microstructure (q-fin.TR); Computational Finance (q-fin.CP); Risk Management (q-fin.RM); Statistical Finance (q-fin.ST) We report a 15-day paper-traded autonomous memecoin trading deployment on Solana decentralised exchanges (DEXs), designed as a controlled measurement of three microstructure questions on which classical equity theory offers well-defined predictions but on which the AMM Solana venue lacks published measurement: (i) time-of-day return patterns on a 24/7 permissionless venue; (ii) whether decision-time filter stacks are net-positive against counterfactual returns of rejected tokens; (iii) whether small-sample cumulative-return statistics on a heavy-tailed venue are structurally robust or fragile. The 190-trade sample (March 29 to April 12, 2026) shows a 40.5 percent win rate, mean per-trade return +0.62 percent, cumulative +117.7 percent, skewness -1.21, excess kurtosis 6.61. Mann-Whitney U on three exploratorily identified worst entry hours (n=17, mean -11.60 percent) versus all others (n=173, mean +1.82 percent) yields p = 0.5634; directional and non-confirmatory. A parallel counterfactual rejection-tracker collected 4,874 forward-sample observations across 184 rejection events; of 48 events observed for at least six hours, 27 (56.25 percent) reached a 50 percent drawdown from reference (the full-cohort 17.9 percent is a censored lower bound). Removing the top three trades (1.6 percent of sample) flips cumulative return unprofitable. The three findings connect to Kyle (1985) informed-flow, Precup-Sutton-Singh (2000) off-policy evaluation, and Bailey-Lopez de Prado (2014) deflated-Sharpe predictions. Alongside the trade log and rejection-sample corpus (CC-BY-4.0), we deposit this http URL (MIT), an assertion-based reproduction script that exits zero iff every headline number reproduces from the deposited CSVs. Companion dataset: Zenodo concept DOI https://doi.org/10.5281/zenodo.20043301. The paper's principal contribution is measurement infrastructure and three transferable design lessons. [3] arXiv:2607.02830 (replaced) [pdf, other] Title: Outcome-Classified Precision Auditing of Filter Rules in Algorithmic DEX Trading: Evidence from 2,400 Rejection Events Arati Uday Kamat Subjects: Trading and Market Microstructure (q-fin.TR); Computational Finance (q-fin.CP); Statistical Finance (q-fin.ST) This paper reports a precision audit of a production filter stack against a 13-day window of post-rejection forward-market observations on Solana DEX trading (2026-04-10 to 2026-04-23, UTC). The audit yielded 99,510 follow-up samples across 2,402 unique rejection events spanning eight active filter rules. We classify each event under a five-tier outcome rule and report per-filter distributions. The descriptive result is a save-to-miss ratio of 3.7 : 1 (418 windowed measured-drawdown saves against 112 misses). This ratio is a descriptive count, not by itself evidence of filter skill: a fair-game price path also reaches a 50 percent drawdown before a 100 percent rise more often than the reverse, and a rebuilt analysis supersedes it. Correction (October 2026): I withdraw the early-death tier, the wider 14.8 : 1 ratio that rested on it, and the matched lifecycle comparison (48.9 versus 57.6 percent of mints reaching the gone state). In 1,235 of the 1,236 single-sample \"early-death\" events the same token was rejected again about 10 minutes later and the tracker restarted its record, so these events are tracker artefacts, not token deaths, and gone is a tracker state, not confirmation of a rug pull. I also withdraw the claim that every adequately sampled filter is individually net-positive (filter_7 has 3 saves and 3 misses). Per-filter estimates may be affected because follow-up records are keyed by token rather than by rejection decision. Details are in the correction notice on page 1. Total of 3 entries Showing up to 2000 entries per page: fewer | more | all",
+ "structured": {
+  "json_ld": [],
+  "open_graph": {},
+  "microdata": []
+ },
+ "tables": [],
+ "simhash": "14273e14d38865cf",
+ "pii": {},
+ "pii_redacted": false,
+ "near_duplicate_of": null,
+ "raw_file": "raw/bff8b99907921072/20261009T025718Z_cd4605268c97.html"
+}

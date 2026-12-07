@@ -1,0 +1,163 @@
+<SEC-DOCUMENT>0002117903-26-000001.txt : 20261007
+<SEC-HEADER>0002117903-26-000001.hdr.sgml : 20261007
+<ACCEPTANCE-DATETIME>20261007133211
+ACCESSION NUMBER:		0002117903-26-000001
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20260825
+FILED AS OF DATE:		20261007
+DATE AS OF CHANGE:		20261007
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Barcos Melgar Pablo
+		CENTRAL INDEX KEY:			0002117903
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-41730
+		FILM NUMBER:		261446432
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		PASEO DE LOS TAMARINDOS NO. 90, TORRE 2
+		STREET 2:		PISO 28, COL. BOSQUES DE LAS LOMAS
+		CITY:			CUAJIMALPA
+		NON US STATE TERRITORY:  	MEXICO
+		PROVINCE COUNTRY:   	O5
+		ZIP:			CP 05120
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Vesta Real Estate Corporation, S.A.B. de C.V.
+		CENTRAL INDEX KEY:			0001969373
+		STANDARD INDUSTRIAL CLASSIFICATION:	REAL ESTATE [6500]
+		ORGANIZATION NAME:           	05 Real Estate & Construction
+		EIN:				000000000
+		STATE OF INCORPORATION:			O5
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		PASEO DE TAMARINDOS # 90 TORRE 2 PISO 28
+		STREET 2:		COL. BOSQUES DE LAS LOMAS, CUAJIMALPA CP
+		CITY:			MEXICO CITY
+		STATE:			O5
+		ZIP:			05210
+		BUSINESS PHONE:		52 (55) 5950-0070
+
+	MAIL ADDRESS:	
+		STREET 1:		PASEO DE TAMARINDOS # 90 TORRE 2 PISO 28
+		STREET 2:		COL. BOSQUES DE LAS LOMAS, CUAJIMALPA CP
+		CITY:			MEXICO CITY
+		STATE:			O5
+		ZIP:			05210
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>primary_doc.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-08-25</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001969373</issuerCik>
+        <issuerName>Vesta Real Estate Corporation, S.A.B. de C.V.</issuerName>
+        <issuerTradingSymbol>VTMX</issuerTradingSymbol>
+        <issuerForeignTradingSymbol>VESTA</issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002117903</rptOwnerCik>
+            <rptOwnerName>Barcos Melgar Pablo</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>PASEO DE LOS TAMARINDOS NO. 90, TORRE 2</rptOwnerStreet1>
+            <rptOwnerStreet2>PISO 28, COL. BOSQUES DE LAS LOMAS</rptOwnerStreet2>
+            <rptOwnerCity>CUAJIMALPA</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory>MEXICO</rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>O5</rptOwnerCountry>
+            <rptOwnerZipCode>CP 05120</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>VP INVESTMENT OFFICER</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>ORDINARY SHARES</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-08-25</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness>
+                <value></value>
+            </transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>6154</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>3.51</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>5000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">EXERCISE PRICE REPRESENTS A PER ORDINARY SHARE SALE PRICE OF MXN$59.68</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>PABLO BARCOS MELGAR</signatureName>
+        <signatureDate>2026-10-07</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

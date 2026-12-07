@@ -1,0 +1,81 @@
+{
+ "url": "https://www.openassetpricing.com/code/",
+ "final_url": "https://www.openassetpricing.com/code/",
+ "status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "kind": "html",
+ "retrieved_at": "2026-10-09T22:25:51+00:00",
+ "request_id": "fb69cb402b571c37",
+ "sha256": "bdd404b9c3f310839a88968b8784afdf5a1a8f23ef6df8078dadd0af4466c22d",
+ "size": 43527,
+ "title": "Code \u2013 Open Source Asset Pricing",
+ "headings": [
+  {
+   "level": "h1",
+   "text": "Code"
+  },
+  {
+   "level": "h3",
+   "text": "To Download Data"
+  },
+  {
+   "level": "h3",
+   "text": "Authors"
+  },
+  {
+   "level": "h3",
+   "text": "News"
+  }
+ ],
+ "meta": {
+  "viewport": "width=device-width, initial-scale=1",
+  "robots": "max-image-preview:large",
+  "generator": "WordPress 7.1"
+ },
+ "canonical": "https://www.openassetpricing.com/code/",
+ "links": [
+  "#content",
+  "https://www.openassetpricing.com/",
+  "#",
+  "https://www.openassetpricing.com/data/",
+  "https://www.openassetpricing.com/code/",
+  "https://www.openassetpricing.com/faq/",
+  "https://openassetpricing.com/SignalDoc-Browser.html",
+  "#",
+  "https://github.com/OpenSourceAP/CrossSection/",
+  "https://github.com/OpenSourceAP/CrossSection/issues",
+  "https://github.com/OpenSourceAP/CrossSection/pulls",
+  "https://github.com/OpenSourceAP/CrossSectionDemos",
+  "https://github.com/OpenSourceAP/CrossSectionDemos/blob/main/plot_anomaly.R",
+  "https://github.com/OpenSourceAP/CrossSection/releases/tag/v2.0.0",
+  "https://github.com/OpenSourceAP/CrossSection/releases/tag/v1.4.1",
+  "https://github.com/OpenSourceAP/CrossSection/releases/tag/v1.4.0",
+  "https://github.com/OpenSourceAP/CrossSection/releases/tag/v1.3.0",
+  "https://github.com/OpenSourceAP/CrossSection/releases/tag/v1.2.0",
+  "https://github.com/OpenSourceAP/CrossSection/releases/tag/v1.1.0",
+  "https://github.com/OpenSourceAP/CrossSection/releases/tag/v1.0.0",
+  "https://github.com/OpenSourceAP/CrossSection/releases/tag/v0.1.2",
+  "https://www.openassetpricing.com/data/",
+  "https://github.com/mk0417/open-asset-pricing-download",
+  "https://researchportal.bath.ac.uk/en/persons/peng-li",
+  "https://github.com/tomz23/OpenSourceAP.DownloadR",
+  "https://sites.google.com/site/chenandrewy/",
+  "http://www.tomzimmermann.net",
+  "https://www.openassetpricing.com/data/",
+  "https://github.com/OpenSourceAP/CrossSection/tree/v1.4.0",
+  "https://superbthemes.com/minimalistblogger/"
+ ],
+ "text": "All code for the project is available on Github: https://github.com/OpenSourceAP/CrossSection/ Check out the code to understand how each signal is constructed If you find mistakes, please let us know by opening an issue If you want to provide code to construct additional signals, open a pull request to let us integrate it in the code base In addition, we provide demo code to illustrate a few simple things one can do with the datasets that we provide: https://github.com/OpenSourceAP/CrossSectionDemos Each file is an independent script that automatically downloads data from the internet. You just need the googledrive R package and a Google Drive account. For instance, the plot_anomaly.R lets you plot an anomaly\u2019s cumulative return together with sample end and publication dates: Code releases Currrent release (v2.0.0): Major Python signals translation update, annual improvements Previous release (v1.4.1): AnnouncementReturn lookahead bias patch Previous release (v1.4.0): Annual improvements Previous release (v1.3.0): New predictors, annual improvements Previous release (v1.2.0): New predictors, Fama-French style 2\u00d73 portfolios Previous release (v1.1.0): Daily returns, more monthly implementations, completeness checks Previous release (v1.0.0): Major modularization update Older beta releases",
+ "main_text": "All code for the project is available on Github: https://github.com/OpenSourceAP/CrossSection/ Check out the code to understand how each signal is constructed If you find mistakes, please let us know by opening an issue If you want to provide code to construct additional signals, open a pull request to let us integrate it in the code base In addition, we provide demo code to illustrate a few simple things one can do with the datasets that we provide: https://github.com/OpenSourceAP/CrossSectionDemos Each file is an independent script that automatically downloads data from the internet. You just need the googledrive R package and a Google Drive account. For instance, the plot_anomaly.R lets you plot an anomaly\u2019s cumulative return together with sample end and publication dates: Code releases Currrent release (v2.0.0): Major Python signals translation update, annual improvements Previous release (v1.4.1): AnnouncementReturn lookahead bias patch Previous release (v1.4.0): Annual improvements Previous release (v1.3.0): New predictors, annual improvements Previous release (v1.2.0): New predictors, Fama-French style 2\u00d73 portfolios Previous release (v1.1.0): Daily returns, more monthly implementations, completeness checks Previous release (v1.0.0): Major modularization update Older beta releases",
+ "structured": {
+  "json_ld": [],
+  "open_graph": {},
+  "microdata": []
+ },
+ "tables": [],
+ "simhash": "668dd325a2613369",
+ "pii": {},
+ "pii_redacted": false,
+ "near_duplicate_of": null,
+ "raw_file": "raw/5d4502853284df10/20261009T222551Z_bdd404b9c3f3.html"
+}

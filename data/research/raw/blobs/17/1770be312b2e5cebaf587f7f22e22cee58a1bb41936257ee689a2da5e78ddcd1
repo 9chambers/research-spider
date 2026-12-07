@@ -1,0 +1,224 @@
+<SEC-DOCUMENT>0001292814-26-004968.txt : 20261021
+<SEC-HEADER>0001292814-26-004968.hdr.sgml : 20261021
+<ACCEPTANCE-DATETIME>20261021170113
+ACCESSION NUMBER:		0001292814-26-004968
+CONFORMED SUBMISSION TYPE:	4/A
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20260616
+FILED AS OF DATE:		20261021
+DATE AS OF CHANGE:		20261021
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			de Abreu Marco Antonio Villela
+		CENTRAL INDEX KEY:			0002121817
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4/A
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-14668
+		FILM NUMBER:		261476544
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		JOSE IZIDORO BIAZETTO STREET
+		STREET 2:		N. 158, BLOCK A
+		CITY:			CURITIBA
+		NON US STATE TERRITORY:  	PR
+		PROVINCE COUNTRY:   	D5
+		ZIP:			81200-240
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			ENERGY CO OF PARANA
+		CENTRAL INDEX KEY:			0001041792
+		STANDARD INDUSTRIAL CLASSIFICATION:	ELECTRIC SERVICES [4911]
+		ORGANIZATION NAME:           	01 Energy & Transportation
+		EIN:				000000000
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		RUA JOSE IZIDORO BIAZETTO 158
+		STREET 2:		81200 240 CURITIBA PARANA
+		CITY:			FEDERATIVE REPUBLIC
+		NON US STATE TERRITORY:  	PARANA
+		PROVINCE COUNTRY:   	D5
+		BUSINESS PHONE:		41-3331-4011
+
+	MAIL ADDRESS:	
+		STREET 1:		CT CORPORATION SYSTEM
+		STREET 2:		1633 BROADWAY
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10019
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4/A
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4/A</documentType>
+
+    <periodOfReport>2026-06-16</periodOfReport>
+
+    <dateOfOriginalSubmission>2026-07-02</dateOfOriginalSubmission>
+
+    <notSubjectToSection16>1</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001041792</issuerCik>
+        <issuerName>ENERGY CO OF PARANA</issuerName>
+        <issuerTradingSymbol>ELPC</issuerTradingSymbol>
+        <issuerForeignTradingSymbol>CPLE3</issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002121817</rptOwnerCik>
+            <rptOwnerName>de Abreu Marco Antonio Villela</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>JOSE IZIDORO BIAZETTO STREET</rptOwnerStreet1>
+            <rptOwnerStreet2>N. 158, BLOCK A</rptOwnerStreet2>
+            <rptOwnerCity>CURITIBA</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory>PR</rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>D5</rptOwnerCountry>
+            <rptOwnerZipCode>81200-240</rptOwnerZipCode>
+            <rptOwnerStateDescription>BRAZIL</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Shares</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-06-16</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>M</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>32490</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>2.9381</value>
+                    <footnoteId id="F2"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>63546</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Restricted Stock Units (&quot;RSUs&quot;)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>0</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-06-17</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>M</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>28684</value>
+                    <footnoteId id="F3"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <value>2026-04-30</value>
+            </exerciseDate>
+            <expirationDate>
+                <value>2026-06-17</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Shares</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>28684</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>0</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents the acquisition of Common Shares upon the vesting and settlement of Restricted Share Units (RSUs) originally granted with a vesting date of April 30, 2026. The final number of shares delivered on June 17, 2026, was 32,490, which includes 28,684 shares from the original RSU grant plus an additional 3,806 shares representing accrued dividend equivalents (including adjustments) accumulated during the vesting period, converted based on the final share price in accordance with the terms of the share plan</footnote>
+        <footnote id="F2">Represents a price of BRL14.92 per share, converted to U.S. dollars at the selling exchange rate as of June 17, 2026 of USD1.00 to BRL5.0780 reported by the Central Bank of Brazil.</footnote>
+        <footnote id="F3">Represents the settlement of 28,684 vested RSUs on June 17, 2026, which converted into Common Shares on a 1-for-1 basis. As described in Footnote of Table I, accrued dividend equivalents during the vesting period resulted in the delivery of a net total of 32,490 Common Shares upon settlement</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Villela de Abreu, Marco Antonio</signatureName>
+        <signatureDate>2026-07-02</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,242 @@
+<SEC-DOCUMENT>0001193125-26-417235.txt : 20261007
+<SEC-HEADER>0001193125-26-417235.hdr.sgml : 20261007
+<ACCEPTANCE-DATETIME>20261007210010
+ACCESSION NUMBER:		0001193125-26-417235
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261005
+FILED AS OF DATE:		20261007
+DATE AS OF CHANGE:		20261007
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			TAKANASHI KEN
+		CENTRAL INDEX KEY:			0001657768
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-37627
+		FILM NUMBER:		261448088
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O WAVE LIFE SCIENCES LTD.
+		STREET 2:		733 CONCORD AVE.
+		CITY:			CAMBRIDGE
+		STATE:			MA
+		ZIP:			02138
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Wave Life Sciences, Inc.
+		CENTRAL INDEX KEY:			0001631574
+		STANDARD INDUSTRIAL CLASSIFICATION:	PHARMACEUTICAL PREPARATIONS [2834]
+		ORGANIZATION NAME:           	03 Life Sciences
+		EIN:				000000000
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		733 CONCORD AVENUE
+		CITY:			CAMBRIDGE
+		STATE:			MA
+		ZIP:			02138
+		BUSINESS PHONE:		617-949-2900
+
+	MAIL ADDRESS:	
+		STREET 1:		733 CONCORD AVENUE
+		CITY:			CAMBRIDGE
+		STATE:			MA
+		ZIP:			02138
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Wave Life Sciences Ltd.
+		DATE OF NAME CHANGE:	20170815
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	WAVE Life Sciences Ltd.
+		DATE OF NAME CHANGE:	20170516
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Wave Life Sciences Ltd.
+		DATE OF NAME CHANGE:	20151106
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-05</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001631574</issuerCik>
+        <issuerName>Wave Life Sciences, Inc.</issuerName>
+        <issuerTradingSymbol>WVE</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001657768</rptOwnerCik>
+            <rptOwnerName>TAKANASHI KEN</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O SHIN NIPPON BIOMEDICAL LABORATORIES,</rptOwnerStreet1>
+            <rptOwnerStreet2>2438 MIYANOURA-MACHI, KAGOSHIMA CITY</rptOwnerStreet2>
+            <rptOwnerCity>KAGOSHIMA</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory>JAPAN</rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>M0</rptOwnerCountry>
+            <rptOwnerZipCode>891-1394</rptOwnerZipCode>
+            <rptOwnerStateDescription>JAPAN</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-05</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>10700</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>30779</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>9606408</value>
+                    <footnoteId id="F3"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>See Footnote</value>
+                    <footnoteId id="F4"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Stock Option (right to buy)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>3.75</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-05</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>64000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.00</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+            </exerciseDate>
+            <expirationDate>
+                <value>2036-10-05</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>64000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>64000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The reporting person was granted this restricted stock unit award (RSU) pursuant to the 2026 Non-Employee Director Compensation Policy. The RSU vests as to 100% of the shares on the earlier of the Company's 2027 annual meeting of stockholders or October 5, 2027.</footnote>
+        <footnote id="F2">The reporting person was granted this option pursuant to the 2026 Non-Employee Director Compensation Policy. The option vests as to 100% of the shares on the earlier of the Company's 2027 annual meeting of stockholders or October 5, 2027.</footnote>
+        <footnote id="F3">Includes an aggregate of (i) 6,107,593 shares of common stock held by SNBL USA, Ltd. (&quot;SNBL USA&quot;) and (ii) 3,498,815 shares of common stock held by Shin Nippon Biomedical Laboratories, Ltd. (&quot;SNBL&quot;).</footnote>
+        <footnote id="F4">Ken Takanashi, a director of the Issuer, is a director of SNBL USA and SNBL and Mr. Takanashi may be deemed to beneficially own the reported securities held by SNBL USA and SNBL. Pursuant to Rule 16a-1 under the Securities Exchange Act of 1934, as amended (the &quot;Act&quot;), Mr. Takanashi disclaims beneficial ownership of the reported securities held by SNBL USA and SNBL, except to the extent of his pecuniary interest therein. The filing of this Form 4 shall not be construed as an admission that Mr. Takanashi is or was for the purposes of Section 16(a) of the Act, or otherwise, the beneficial owner of any of the reported securities held by SNBL USA or SNBL.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Ken Takanashi</signatureName>
+        <signatureDate>2026-10-07</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

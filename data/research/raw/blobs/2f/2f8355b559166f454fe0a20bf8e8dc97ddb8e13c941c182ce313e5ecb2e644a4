@@ -1,0 +1,154 @@
+<SEC-DOCUMENT>0001193125-26-434363.txt : 20261027
+<SEC-HEADER>0001193125-26-434363.hdr.sgml : 20261027
+<ACCEPTANCE-DATETIME>20261027165053
+ACCESSION NUMBER:		0001193125-26-434363
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261025
+FILED AS OF DATE:		20261027
+DATE AS OF CHANGE:		20261027
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Polinsky David
+		CENTRAL INDEX KEY:			0001726896
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-38411
+		FILM NUMBER:		261491192
+
+	MAIL ADDRESS:	
+		STREET 1:		90 BOOTH AVENUE
+		CITY:			ENGLEWOOD
+		STATE:			NJ
+		ZIP:			07631
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Rafael Holdings, Inc.
+		CENTRAL INDEX KEY:			0001713863
+		STANDARD INDUSTRIAL CLASSIFICATION:	PHARMACEUTICAL PREPARATIONS [2834]
+		ORGANIZATION NAME:           	03 Life Sciences
+		EIN:				822296593
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0731
+
+	BUSINESS ADDRESS:	
+		STREET 1:		520 BROAD STREET
+		CITY:			NEWARK
+		STATE:			NJ
+		ZIP:			07120
+		BUSINESS PHONE:		212-658-1450
+
+	MAIL ADDRESS:	
+		STREET 1:		520 BROAD STREET
+		CITY:			NEWARK
+		STATE:			NJ
+		ZIP:			07120
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-25</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001713863</issuerCik>
+        <issuerName>Rafael Holdings, Inc.</issuerName>
+        <issuerTradingSymbol>RFL</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001726896</rptOwnerCik>
+            <rptOwnerName>Polinsky David</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O RAFAEL HOLDINGS, INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>520 BROAD ST</rptOwnerStreet2>
+            <rptOwnerCity>NEWARK</rptOwnerCity>
+            <rptOwnerState>NJ</rptOwnerState>
+            <rptOwnerZipCode>07102</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>false</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>Chief Financial Officer</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Class B Common Stock, par value $.01 per share</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-25</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>F</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>4245</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>1.273</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>292839</value>
+                    <footnoteId id="F2"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents shares withheld by the Issuer for tax purposes upon the vesting of Restricted Stock.</footnote>
+        <footnote id="F2">Consists of 189,089 shares held directly and 103,750 unvested restricted shares that vest as follows: 6,250 on December 21, 2026; 10,000 on October 25, 2027; 25,000 on each of January 13, 2027, January 13, 2028 and January 13, 2029; and 12,500 on January 13, 2030.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>Joyce J. Mason, by Power of Attorney</signatureName>
+        <signatureDate>2026-10-27</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

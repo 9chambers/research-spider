@@ -1,0 +1,185 @@
+<SEC-DOCUMENT>0001493152-26-048062.txt : 20261022
+<SEC-HEADER>0001493152-26-048062.hdr.sgml : 20261022
+<ACCEPTANCE-DATETIME>20261022135244
+ACCESSION NUMBER:		0001493152-26-048062
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20251231
+FILED AS OF DATE:		20261022
+DATE AS OF CHANGE:		20261022
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			WHITE KELLY MICHELLE
+		CENTRAL INDEX KEY:			0002052004
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-56311
+		FILM NUMBER:		261478413
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		645 TULLY CRES
+		CITY:			PETERBOROUGH
+		PROVINCE COUNTRY:   	A1
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Rainmaker Worldwide Inc.
+		CENTRAL INDEX KEY:			0001872292
+		STANDARD INDUSTRIAL CLASSIFICATION:	BOTTLED & CANNED SOFT DRINKS CARBONATED WATERS [2086]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				824346844
+		STATE OF INCORPORATION:			NV
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		2510 EAST SUNSET ROAD
+		STREET 2:		SUITE 5 #925
+		CITY:			LAS VEGAS
+		STATE:			NV
+		ZIP:			89120
+		BUSINESS PHONE:		877-334-3820
+
+	MAIL ADDRESS:	
+		STREET 1:		2510 EAST SUNSET ROAD
+		STREET 2:		SUITE 5 #925
+		CITY:			LAS VEGAS
+		STATE:			NV
+		ZIP:			89120
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2025-12-31</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001872292</issuerCik>
+        <issuerName>Rainmaker Worldwide Inc.</issuerName>
+        <issuerTradingSymbol>RAKR</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002052004</rptOwnerCik>
+            <rptOwnerName>WHITE KELLY MICHELLE</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>2510 EAST SUNSET ROAD,</rptOwnerStreet1>
+            <rptOwnerStreet2>SUITE 5 #925,</rptOwnerStreet2>
+            <rptOwnerCity>LAS VEGAS,</rptOwnerCity>
+            <rptOwnerState>NV</rptOwnerState>
+            <rptOwnerZipCode>89120</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>1</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>Treasurer; PFO; PAO</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Convertible Promissory Note</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>0.027</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2025-12-31</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>J</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionTotalValue>
+                    <value>163888.08</value>
+                </transactionTotalValue>
+                <transactionPricePerShare>
+                    <value>163888.08</value>
+                    <footnoteId id="F2"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <value>2025-12-31</value>
+            </exerciseDate>
+            <expirationDate>
+                <value>2026-12-31</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>6069929</value>
+                    <footnoteId id="F1"/>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <valueOwnedFollowingTransaction>
+                    <value>163888.08</value>
+                </valueOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>through 2752128 Ontario Ltd.</value>
+                    <footnoteId id="F3"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Principal divided by $0.027 equals 6,069,928.8889 share equivalents, shown as approximately 6,069,929 shares. Accrued interest is also convertible at the same price; no interest is included in the issuance-date principal share count.</footnote>
+        <footnote id="F2">The note was acquired in exchange for $163,888.08 of accounts payable for previously rendered services; no new cash was paid. The aggregate non-cash debt consideration and acquired/ending face amounts are stated in US dollars. It bears 10% simple annual interest and is convertible at the holder's option before maturity on December 31, 2026, subject to its terms.</footnote>
+        <footnote id="F3">This report discloses a previously omitted acquisition held indirectly through 2752128 Ontario Ltd. It reports acquisition of the note, not issuance of its underlying common shares.</footnote>
+    </footnotes>
+
+    <remarks>The relationship boxes reflect Ms. White's current director and financial-officer positions, effective September 21, 2026, and her continuing greater-than-10% ownership. At the transaction date she reported as a greater-than-10% owner; this report does not assert a historical Rule 16b-3 exemption.</remarks>
+
+    <ownerSignature>
+        <signatureName>/s/ Kelly M. White</signatureName>
+        <signatureDate>2026-10-22</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

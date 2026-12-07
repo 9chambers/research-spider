@@ -1,0 +1,224 @@
+<SEC-DOCUMENT>0002092596-26-000004.txt : 20261014
+<SEC-HEADER>0002092596-26-000004.hdr.sgml : 20261014
+<ACCEPTANCE-DATETIME>20261014163552
+ACCESSION NUMBER:		0002092596-26-000004
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261012
+FILED AS OF DATE:		20261014
+DATE AS OF CHANGE:		20261014
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			McEvoy William Patrick III
+		CENTRAL INDEX KEY:			0002092596
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-37990
+		FILM NUMBER:		261460314
+
+	MAIL ADDRESS:	
+		STREET 1:		222 E 34TH ST, APT 2401
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10016
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			CYPHERPUNK TECHNOLOGIES INC.
+		CENTRAL INDEX KEY:			0001509745
+		STANDARD INDUSTRIAL CLASSIFICATION:	PHARMACEUTICAL PREPARATIONS [2834]
+		ORGANIZATION NAME:           	03 Life Sciences
+		EIN:				274412575
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		47 THORNDIKE STREET
+		STREET 2:		SUITE B1-1
+		CITY:			CAMBRIDGE
+		STATE:			MA
+		ZIP:			02142
+		BUSINESS PHONE:		617 252 4343
+
+	MAIL ADDRESS:	
+		STREET 1:		47 THORNDIKE STREET
+		STREET 2:		SUITE B1-1
+		CITY:			CAMBRIDGE
+		STATE:			MA
+		ZIP:			02142
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	LEAP THERAPEUTICS, INC.
+		DATE OF NAME CHANGE:	20160818
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Dekkun Corp
+		DATE OF NAME CHANGE:	20110107
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>form4-10142026_081048.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-12</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001509745</issuerCik>
+        <issuerName>CYPHERPUNK TECHNOLOGIES INC.</issuerName>
+        <issuerTradingSymbol>CYPH</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002092596</rptOwnerCik>
+            <rptOwnerName>McEvoy William Patrick III</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O CYPHERPUNK TECHNOLOGIES INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>47 THORNDIKE STREET, SUITE B1-1</rptOwnerStreet2>
+            <rptOwnerCity>CAMBRIDGE</rptOwnerCity>
+            <rptOwnerState>MA</rptOwnerState>
+            <rptOwnerZipCode>02141</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>true</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>Chief Investment Officer</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-12</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>X</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>4938801</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.001</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>29793414</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Winklevoss Treasury Investments, LLC</value>
+                    <footnoteId id="F1"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Pre-Funded Warrant (Right to Buy)</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>0.001</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-12</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>X</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>4938801</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0.5196</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F2"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>4938801</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>97229007</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Winklevoss Treasury Investments, LLC</value>
+                    <footnoteId id="F1"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Securities are held by Winklevoss Treasury Investments, LLC (&quot;WTI&quot;), which is a wholly owned subsidiary of Winklevoss Capital Fund, LLC (&quot;WCF&quot;). Winklevoss Capital Management, LLC (&quot;WCM&quot;) is the manager of WCF and Tyler Winklevoss and Cameron Winklevoss are the co-founders and managers of WCM. The Reporting Person is the manager of WTI and a Vice President of WCM. The Reporting Person disclaims beneficial ownership of the securities held by WTI, except to the extent of his pecuniary interest therein, if any.</footnote>
+        <footnote id="F2">The Pre-Funded Warrants have no expiration date and are exercisable immediately. Notwithstanding the foregoing, WTI shall not be entitled to exercise the Pre-Funded Warrant if it would cause the aggregate number of shares of Common Stock beneficially owned by WTI, its affiliates and any persons who are members of a Section 13(d) group with WTI or their affiliates to exceed 19.99% of the total number of issued and outstanding shares of Common Stock of the Issuer following such exercise.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ William P. McEvoy III</signatureName>
+        <signatureDate>2026-10-14</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

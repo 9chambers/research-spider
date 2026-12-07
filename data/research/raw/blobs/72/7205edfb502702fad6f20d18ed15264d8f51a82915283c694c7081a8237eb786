@@ -1,0 +1,167 @@
+<SEC-DOCUMENT>0001292814-26-004938.txt : 20261015
+<SEC-HEADER>0001292814-26-004938.hdr.sgml : 20261015
+<ACCEPTANCE-DATETIME>20261015104359
+ACCESSION NUMBER:		0001292814-26-004938
+CONFORMED SUBMISSION TYPE:	4/A
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20260918
+FILED AS OF DATE:		20261015
+DATE AS OF CHANGE:		20261015
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			de Oliveira Andre Luis Duarte
+		CENTRAL INDEX KEY:			0002125973
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4/A
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-15250
+		FILM NUMBER:		261461915
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		NUCLEO CIDADE DE DEUS, S/N
+		STREET 2:		PREDIO VERMELHO, VILA YARA
+		CITY:			OSASCO
+		NON US STATE TERRITORY:  	SAO PAULO/SP
+		PROVINCE COUNTRY:   	D5
+		ZIP:			06029900
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			BANK BRADESCO
+		CENTRAL INDEX KEY:			0001160330
+		STANDARD INDUSTRIAL CLASSIFICATION:	STATE COMMERCIAL BANKS [6022]
+		ORGANIZATION NAME:           	02 Finance
+		EIN:				000000000
+		FISCAL YEAR END:			1231
+		LEGAL ENTITY IDENTIFIER:    	551136842778
+
+	BUSINESS ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		CIDADE DE DEUS S/N VILA YARA
+		CITY:			SAO PAULO
+		PROVINCE COUNTRY:   	D5
+		ZIP:			06029-900
+		BUSINESS PHONE:		551136842778
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		CIDADE DE DEUS S/N VILA YARA
+		CITY:			SAO PAULO
+		PROVINCE COUNTRY:   	D5
+		ZIP:			06029-900
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4/A
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4/A</documentType>
+
+    <periodOfReport>2026-09-18</periodOfReport>
+
+    <dateOfOriginalSubmission>2026-09-18</dateOfOriginalSubmission>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001160330</issuerCik>
+        <issuerName>BANK BRADESCO</issuerName>
+        <issuerTradingSymbol>BBD</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002125973</rptOwnerCik>
+            <rptOwnerName>de Oliveira Andre Luis Duarte</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>NUCLEO CIDADE DE DEUS, S/N</rptOwnerStreet1>
+            <rptOwnerStreet2>PREDIO VERMELHO, VILA YARA</rptOwnerStreet2>
+            <rptOwnerCity>OSASCO</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory>SAO PAULO/SP</rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>D5</rptOwnerCountry>
+            <rptOwnerZipCode>06029900</rptOwnerZipCode>
+            <rptOwnerStateDescription>BRAZIL</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>Executive Officer</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Preference shares - BBDC4</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-09-18</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>63861</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>17.98</value>
+                    <footnoteId id="F2"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>307923</value>
+                    <footnoteId id="F1"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">This Form 4/A is being filed solely to correct the number of amount of securities beneficially owned following the reported transaction. Due to an administrative error, the holdings previously reported were incorrect. All other information reported in the original Form 4 remains unchanged.</footnote>
+        <footnote id="F2">Brazilian reais.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>Andre Luis Duarte de Oliveira</signatureName>
+        <signatureDate>2026-10-14</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

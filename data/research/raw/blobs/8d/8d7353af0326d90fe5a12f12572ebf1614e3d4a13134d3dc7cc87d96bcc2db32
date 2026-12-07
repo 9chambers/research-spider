@@ -1,0 +1,179 @@
+<SEC-DOCUMENT>0001193125-26-470213.txt : 20261120
+<SEC-HEADER>0001193125-26-470213.hdr.sgml : 20261120
+<ACCEPTANCE-DATETIME>20261120160103
+ACCESSION NUMBER:		0001193125-26-470213
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261117
+FILED AS OF DATE:		20261120
+DATE AS OF CHANGE:		20261120
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Hare Richard B
+		CENTRAL INDEX KEY:			0001356159
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-13796
+		FILM NUMBER:		261579133
+
+	MAIL ADDRESS:	
+		STREET 1:		HAVERTY FURNITURE COMPANIES, INC.
+		STREET 2:		780 JOHNSON FERRY ROAD, NE, SUITE 800
+		CITY:			ATLANTA
+		STATE:			GA
+		ZIP:			30342
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			GRAY MEDIA, INC
+		CENTRAL INDEX KEY:			0000043196
+		STANDARD INDUSTRIAL CLASSIFICATION:	TELEVISION BROADCASTING STATIONS [4833]
+		ORGANIZATION NAME:           	06 Technology
+		EIN:				580285030
+		STATE OF INCORPORATION:			GA
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		4370 PEACHTREE ROAD NE
+		CITY:			ATLANTA
+		STATE:			GA
+		ZIP:			30319
+		BUSINESS PHONE:		4042668333
+
+	MAIL ADDRESS:	
+		STREET 1:		4370 PEACHTREE ROAD NE
+		CITY:			ATLANTA
+		STATE:			GA
+		ZIP:			30319
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	GRAY TELEVISION INC
+		DATE OF NAME CHANGE:	20020729
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	GRAY COMMUNICATIONS SYSTEMS INC /GA/
+		DATE OF NAME CHANGE:	19950612
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	GRAY COMMUNICATIONS CORP
+		DATE OF NAME CHANGE:	19911011
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-17</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000043196</issuerCik>
+        <issuerName>GRAY MEDIA, INC</issuerName>
+        <issuerTradingSymbol>GTN</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001356159</rptOwnerCik>
+            <rptOwnerName>Hare Richard B</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>4370 PEACHTREE ROAD, NE</rptOwnerStreet1>
+            <rptOwnerStreet2>SUITE 400</rptOwnerStreet2>
+            <rptOwnerCity>ATLANTA</rptOwnerCity>
+            <rptOwnerState>GA</rptOwnerState>
+            <rptOwnerZipCode>30319</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-17</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>24000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>5.68</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>100765</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Class A Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>9607</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The price reported in Column 4 is a weighted average price. The shares were sold in multiple transactions at prices ranging from a minimum price of $5.5820 to a maximum of $5.7150 per share on November 17, 2026. The reporting person undertakes to provide to Gray Media, Inc., any security holder of Gray Media, Inc., or the staff of the Securities Exchange Commission, upon request, all information regarding the number of shares purchased at each separate price within the range set forth above.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Ginger Davis by Power of Attorney</signatureName>
+        <signatureDate>2026-11-20</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

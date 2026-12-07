@@ -1,0 +1,207 @@
+<SEC-DOCUMENT>0001193125-26-456002.txt : 20261110
+<SEC-HEADER>0001193125-26-456002.hdr.sgml : 20261110
+<ACCEPTANCE-DATETIME>20261110214738
+ACCESSION NUMBER:		0001193125-26-456002
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261029
+FILED AS OF DATE:		20261110
+DATE AS OF CHANGE:		20261110
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			REH Advisors Inc.
+		CENTRAL INDEX KEY:			0002027139
+		ORGANIZATION NAME:           	
+		STATE OF INCORPORATION:			WY
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-41325
+		FILM NUMBER:		261542345
+
+	BUSINESS ADDRESS:	
+		STREET 1:		2800 WEST LINCOLNWAY
+		CITY:			CHEYENNE
+		STATE:			WY
+		ZIP:			82009
+		BUSINESS PHONE:		801-524-2752
+
+	MAIL ADDRESS:	
+		STREET 1:		2800 WEST LINCOLNWAY
+		CITY:			CHEYENNE
+		STATE:			WY
+		ZIP:			82009
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			HF Sinclair Corp
+		CENTRAL INDEX KEY:			0001915657
+		STANDARD INDUSTRIAL CLASSIFICATION:	PIPE LINES (NO NATURAL GAS) [4610]
+		ORGANIZATION NAME:           	01 Energy & Transportation
+		EIN:				872092143
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		2323 VICTORY AVENUE
+		STREET 2:		SUITE 1400
+		CITY:			DALLAS
+		STATE:			TX
+		ZIP:			75219
+		BUSINESS PHONE:		214-954-6696
+
+	MAIL ADDRESS:	
+		STREET 1:		2323 VICTORY AVENUE
+		STREET 2:		SUITE 1400
+		CITY:			DALLAS
+		STATE:			TX
+		ZIP:			75219
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Hippo Parent Corp
+		DATE OF NAME CHANGE:	20220307
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-29</periodOfReport>
+
+    <notSubjectToSection16>true</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001915657</issuerCik>
+        <issuerName>HF Sinclair Corp</issuerName>
+        <issuerTradingSymbol>DINO</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002027139</rptOwnerCik>
+            <rptOwnerName>REH Advisors Inc.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>2800 WEST LINCOLNWAY</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>CHEYENNE</rptOwnerCity>
+            <rptOwnerState>WY</rptOwnerState>
+            <rptOwnerZipCode>82009</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-29</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>D</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>2350000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>109.37</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>6531662</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-03</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>D</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+                <footnoteId id="F2"/>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>2100000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>110.81</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>4431662</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">These shares were sold by the Reporting Person to the Issuer in a private transaction pursuant to the Stock Purchase Agreement between the Reporting Person and the Issuer dated October 29, 2026.</footnote>
+        <footnote id="F2">These shares were sold by the Reporting Person to the Issuer in a private transaction pursuant to the Stock Purchase Agreement between the Reporting Person and the Issuer dated November 3, 2026.</footnote>
+    </footnotes>
+
+    <remarks>Ross B. Matthews currently serves as representative of the Reporting Person on the Issuer's board of directors, and therefore the Reporting Person constitutes a &quot;director by deputization&quot; of the Issuer.
+This Form 4 is being filed late due to an administrative delay in obtaining the Reporting Person's EDGAR filing credentials.</remarks>
+
+    <ownerSignature>
+        <signatureName>REH ADVISORS INC., By: /s/ Ross B. Matthews, Name: Ross B. Matthews, Title: Chair of the Board</signatureName>
+        <signatureDate>2026-11-10</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

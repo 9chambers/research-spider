@@ -1,0 +1,187 @@
+<SEC-DOCUMENT>0000919574-26-007775.txt : 20261113
+<SEC-HEADER>0000919574-26-007775.hdr.sgml : 20261113
+<ACCEPTANCE-DATETIME>20261113163118
+ACCESSION NUMBER:		0000919574-26-007775
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261109
+FILED AS OF DATE:		20261113
+DATE AS OF CHANGE:		20261113
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Kirkwood Jonathan
+		CENTRAL INDEX KEY:			0002057403
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-41168
+		FILM NUMBER:		261553220
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O FOLD HOLDINGS, INC. UNIT 42035 85028
+		STREET 2:		11201 NORTH TATUM BLVD., SUITE 300
+		CITY:			PHOENIX
+		STATE:			AZ
+		ZIP:			85028
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Fold Holdings, Inc.
+		CENTRAL INDEX KEY:			0001889123
+		STANDARD INDUSTRIAL CLASSIFICATION:	FINANCE SERVICES [6199]
+		ORGANIZATION NAME:           	09 Crypto Assets
+		EIN:				862170416
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		2942 NORTH 24TH STREET SUITE 115, #42035
+		CITY:			PHOENIX
+		STATE:			AZ
+		ZIP:			85016
+		BUSINESS PHONE:		8663653277
+
+	MAIL ADDRESS:	
+		STREET 1:		2942 NORTH 24TH STREET SUITE 115, #42035
+		CITY:			PHOENIX
+		STATE:			AZ
+		ZIP:			85016
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	FTAC Emerald Acquisition Corp.
+		DATE OF NAME CHANGE:	20211116
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Emerald ESG Acquisition Corp
+		DATE OF NAME CHANGE:	20211019
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-09</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001889123</issuerCik>
+        <issuerName>Fold Holdings, Inc.</issuerName>
+        <issuerTradingSymbol>FLD</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002057403</rptOwnerCik>
+            <rptOwnerName>Kirkwood Jonathan</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O FOLD HOLDINGS, INC. UNIT 42035 85028</rptOwnerStreet1>
+            <rptOwnerStreet2>11201 NORTH TATUM BLVD., SUITE 300</rptOwnerStreet2>
+            <rptOwnerCity>PHOENIX</rptOwnerCity>
+            <rptOwnerState>AZ</rptOwnerState>
+            <rptOwnerZipCode>85028</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>1</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-09</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>60000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>110800</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>Through SATS Credit Fund LP</value>
+                    <footnoteId id="F2"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>457295</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">SATS Credit Fund LP entered into a transaction with the Issuer on November 9, 2026 pursuant to which it amended and restated its Senior Unsecured Promissory Note (the &quot;A&amp;R Senior Unsecured Promissory Note&quot;) previously entered into with the Issuer on February 26, 2026. Pursuant to the A&amp;R Senior Unsecured Promissory Note, the Issuer is obligated to issue to SATS Credit Fund LP 1,500,000 shares of its Common Stock as fees for the facility under the A&amp;R Senior Unsecured Promissory Note within 15 days of the restatement date, as further discussed in Exhibit 10.5 to the Issuer's Form 10-Q filed on November 10, 2026, incorporated herein by reference.</footnote>
+        <footnote id="F2">The reporting person is the managing member of SATS Credit Fund GP LLC, which is the general partner of SATS Credit Fund LP.</footnote>
+    </footnotes>
+
+    <remarks>The Reporting Person disclaims beneficial ownership in the securities reported on this Form 4 except to the extent of its pecuniary interest, if any, therein, and this report shall not be deemed to be an admission that such Reporting Person is the beneficial owner of such securities for purposes of Section 16 or for any other purpose.</remarks>
+
+    <ownerSignature>
+        <signatureName>Jonathan Kirkwood, /s/ Jonathan Kirkwood</signatureName>
+        <signatureDate>2026-11-13</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

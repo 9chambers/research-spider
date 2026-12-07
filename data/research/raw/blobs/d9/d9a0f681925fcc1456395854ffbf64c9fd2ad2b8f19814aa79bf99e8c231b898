@@ -1,0 +1,168 @@
+<SEC-DOCUMENT>0001437482-26-000004.txt : 20261123
+<SEC-HEADER>0001437482-26-000004.hdr.sgml : 20261123
+<ACCEPTANCE-DATETIME>20261123162736
+ACCESSION NUMBER:		0001437482-26-000004
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261120
+FILED AS OF DATE:		20261123
+DATE AS OF CHANGE:		20261123
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Thompson Peter
+		CENTRAL INDEX KEY:			0001437482
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-25969
+		FILM NUMBER:		261584770
+
+	MAIL ADDRESS:	
+		STREET 1:		5900 PRINCESS GARDEN PARKWAY, 7TH FLOOR
+		CITY:			LANHAM
+		STATE:			MD
+		ZIP:			20706
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			URBAN ONE, INC.
+		CENTRAL INDEX KEY:			0001041657
+		STANDARD INDUSTRIAL CLASSIFICATION:	RADIO BROADCASTING STATIONS [4832]
+		ORGANIZATION NAME:           	06 Technology
+		EIN:				521166660
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1010 WAYNE AVENUE
+		STREET 2:		14TH FL
+		CITY:			SILVER SPRING
+		STATE:			MD
+		ZIP:			20910
+		BUSINESS PHONE:		3014293200
+
+	MAIL ADDRESS:	
+		STREET 1:		1010 WAYNE AVENUE
+		STREET 2:		14TH FL
+		CITY:			SILVER SPRING
+		STATE:			MD
+		ZIP:			20910
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	RADIO ONE, INC.
+		DATE OF NAME CHANGE:	20091203
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	RADIO ONE INC
+		DATE OF NAME CHANGE:	19970626
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>primary_doc.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-20</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001041657</issuerCik>
+        <issuerName>URBAN ONE, INC.</issuerName>
+        <issuerTradingSymbol>UONEK</issuerTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001437482</rptOwnerCik>
+            <rptOwnerName>Thompson Peter</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>1010 WAYNE AVE.</rptOwnerStreet1>
+            <rptOwnerStreet2>14TH FLOOR</rptOwnerStreet2>
+            <rptOwnerCity>SILVER SPRING</rptOwnerCity>
+            <rptOwnerState>MD</rptOwnerState>
+            <rptOwnerZipCode>20910</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>CFO/EVP</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Class D Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-20</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>D</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness>
+                <value></value>
+            </transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>97772</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>1.9501</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>38293</value>
+                    <footnoteId id="F2"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents a share repurchase pursuant to a previously reported grant executed on November 16, 2026. In accordance with the grant agreement, the shares were repurchased at the closing price on the execution date of the grant. The closing price of Class D shares on that date was $1.9501.</footnote>
+        <footnote id="F2">The total represents all shares held by the reporting person across all classes of Urban One, Inc. common stock, Classes A, B, C, and D.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>Karen Wishart</signatureName>
+        <signatureDate>2026-11-23</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

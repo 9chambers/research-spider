@@ -1,0 +1,169 @@
+<SEC-DOCUMENT>0001193125-26-443735.txt : 20261102
+<SEC-HEADER>0001193125-26-443735.hdr.sgml : 20261102
+<ACCEPTANCE-DATETIME>20261102162806
+ACCESSION NUMBER:		0001193125-26-443735
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261030
+FILED AS OF DATE:		20261102
+DATE AS OF CHANGE:		20261102
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			MUELLER CHARLES E JR
+		CENTRAL INDEX KEY:			0001195976
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-11290
+		FILM NUMBER:		261512761
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O AVALONBAY COMMUNITIES, INC.
+		STREET 2:		4040 WILSON BLVD., SUITE 1000
+		CITY:			ARLINGTON
+		STATE:			VA
+		ZIP:			22027
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			NNN REIT, INC.
+		CENTRAL INDEX KEY:			0000751364
+		STANDARD INDUSTRIAL CLASSIFICATION:	REAL ESTATE INVESTMENT TRUSTS [6798]
+		ORGANIZATION NAME:           	05 Real Estate & Construction
+		EIN:				561431377
+		STATE OF INCORPORATION:			MD
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		450 S ORANGE AVE
+		STREET 2:		SUITE 900
+		CITY:			ORLANDO
+		STATE:			FL
+		ZIP:			32801
+		BUSINESS PHONE:		407-265-7348
+
+	MAIL ADDRESS:	
+		STREET 1:		450 SOUTH ORANGE AVE
+		STREET 2:		SUITE 900
+		CITY:			ORLANDO
+		STATE:			FL
+		ZIP:			32801
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	NATIONAL RETAIL PROPERTIES, INC.
+		DATE OF NAME CHANGE:	20060501
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	COMMERCIAL NET LEASE REALTY INC
+		DATE OF NAME CHANGE:	19930510
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	CNL REALTY INVESTORS INC /DE/
+		DATE OF NAME CHANGE:	19930429
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-30</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000751364</issuerCik>
+        <issuerName>NNN REIT, INC.</issuerName>
+        <issuerTradingSymbol>NNN</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001195976</rptOwnerCik>
+            <rptOwnerName>MUELLER CHARLES E JR</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>450 SOUTH ORANGE AVE</rptOwnerStreet1>
+            <rptOwnerStreet2>SUITE 900</rptOwnerStreet2>
+            <rptOwnerCity>ORLANDO</rptOwnerCity>
+            <rptOwnerState>FL</rptOwnerState>
+            <rptOwnerZipCode>32801</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-30</value>
+            </transactionDate>
+            <deemedExecutionDate>
+                <value>2026-10-30</value>
+            </deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>1550</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>41.52</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>1550</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Reflects the deferral under the Plan and conversion into stock units of compensation otherwise payable for Board and Committee services.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Charles E. Mueller, Jr.</signatureName>
+        <signatureDate>2026-11-02</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

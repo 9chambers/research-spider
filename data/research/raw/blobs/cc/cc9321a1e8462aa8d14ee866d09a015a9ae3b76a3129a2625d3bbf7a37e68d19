@@ -1,0 +1,272 @@
+<SEC-DOCUMENT>0001225208-26-008483.txt : 20261022
+<SEC-HEADER>0001225208-26-008483.hdr.sgml : 20261022
+<ACCEPTANCE-DATETIME>20261022154919
+ACCESSION NUMBER:		0001225208-26-008483
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		2
+CONFORMED PERIOD OF REPORT:	20261020
+FILED AS OF DATE:		20261022
+DATE AS OF CHANGE:		20261022
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Jones Nathaniel T.
+		CENTRAL INDEX KEY:			0001677581
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	811-23440
+		FILM NUMBER:		261478769
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O NUVEEN 333 W. WACKER DRIVE
+		STREET 2:		STE 3400
+		CITY:			CHICAGO
+		STATE:			IL
+		ZIP:			60606
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Nuveen Municipal Credit Opportunities Fund
+		CENTRAL INDEX KEY:			0001774342
+		ORGANIZATION NAME:           	
+		EIN:				000000000
+		STATE OF INCORPORATION:			MA
+
+	BUSINESS ADDRESS:	
+		STREET 1:		333 WEST WACKER DR.
+		CITY:			CHICAGO
+		STATE:			IL
+		ZIP:			60606
+		BUSINESS PHONE:		312-917-8146
+
+	MAIL ADDRESS:	
+		STREET 1:		333 WEST WACKER DR.
+		CITY:			CHICAGO
+		STATE:			IL
+		ZIP:			60606
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>doc4.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-20</periodOfReport>
+
+    <issuer>
+        <issuerCik>0001774342</issuerCik>
+        <issuerName>Nuveen Municipal Credit Opportunities Fund</issuerName>
+        <issuerTradingSymbol>NMCO</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001677581</rptOwnerCik>
+            <rptOwnerName>Jones Nathaniel T.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O NUVEEN</rptOwnerStreet1>
+            <rptOwnerStreet2>333 W. WACKER DRIVE</rptOwnerStreet2>
+            <rptOwnerCity>CHICAGO</rptOwnerCity>
+            <rptOwnerState>IL</rptOwnerState>
+            <rptOwnerZipCode>60606</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isOfficer>1</isOfficer>
+            <officerTitle>Vice President</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-20</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>450.0000</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>8.2500</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>2250.0000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>Subscription Right</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>0.2500</value>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-20</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>X</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>1800.0000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>8.2500</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <value>2026-10-20</value>
+            </exerciseDate>
+            <expirationDate>
+                <value>2026-10-20</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>450.0000</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>0.0000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents shares acquired upon exercise of subscription rights allocated to the reporting person in the prorata rights offering conducted by the issuer. The acquisition of the rights by the reporting person was exemptfrom Section 16 by virtue of rule 16a-9(b) and the acquisition of shares by the reporting person upon exercise of the rights was exempt from Section 16(b) by virtue of Section 16(b)-6(b).</footnote>
+    </footnotes>
+
+    <remarks>jonespoa.txt</remarks>
+
+    <ownerSignature>
+        <signatureName>Mark L. Winget/ Signed Under POA</signatureName>
+        <signatureDate>2026-10-22</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>EX-24
+<SEQUENCE>2
+<FILENAME>jonespoa.txt
+<TEXT>
+POWER OF ATTORNEY
+
+	For Executing Forms 3, 4 and 5
+
+Know all by these present, that the undersigned hereby constitutes and appoints
+each Kevin J. McCarthy, Christopher
+M. Rohrbacher and Mark L. Winget, his/her true and lawful attorney-in-fact to:
+
+(1)		execute for and on behalf of the undersigned Forms 3, 4 and 5 (and any
+amendments thereto) in
+connection with the Nuveen Investments Closed-End Funds and in accordance with
+the requirements
+of Section 16(a) of the Securities Exchange Act of 1934 and Section 30(f) of the
+  Investment
+Company Act of 1940 and the rules thereunder;
+
+(2)		do and perform any and all acts for and on behalf of the undersigned which
+may be necessary or
+desirable in connection with the execution and timely filing of any such Form 3,
+  4 and 5 (and any
+amendment thereto) with the United States Securities and Exchange Commission,
+the New York
+Stock Exchange and any other authority; and
+
+(3)		take any other action of any type whatsoever in connection with the
+foregoing which, in the opinion
+of such attorney-in-fact, may be of benefit to, in the best interest of, or
+legally required by, the
+undersigned, it being understood that the documents executed by such
+attorney-in-fact on behalf of
+the undersigned pursuant to this Power of Attorney shall be in such form and
+shall contain such
+terms and conditions as such attorney-in-fact may approve in his/her discretion.
+
+The undersigned hereby grants to each such attorney-in-fact full power and
+authority to do and perform each and every
+act and thing whatsoever requisite, necessary and proper to be done in the
+exercise of any of the rights and powers
+herein granted, as fully to all intents and purposes as such attorney-in-fact
+might or could do if personally present, with
+the full power of substitute, by virtue of this power of attorney and the rights
+  and powers herein granted.  The
+undersigned acknowledges that the foregoing attorneys-in-fact, in serving in
+such capacity at the request of the
+undersigned, are not assuming any of the undersigned's responsibilities to
+comply with Section 16 of the Securities
+Exchange Act of 1934 and Section 30(f) of the Investment Company Act of 1940.
+
+IN WITNESS WHEREOF, the undersigned has caused this Power of Attorney to be
+executed as of this 22nd day of
+
+June 2021.
+
+
+									/S/ Nathaniel T. Jones
+									Signature
+
+									Nathaniel T. Jones
+									Print Name
+
+
+
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,161 @@
+<SEC-DOCUMENT>0001213900-26-116071.txt : 20261104
+<SEC-HEADER>0001213900-26-116071.hdr.sgml : 20261104
+<ACCEPTANCE-DATETIME>20261104205026
+ACCESSION NUMBER:		0001213900-26-116071
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261102
+FILED AS OF DATE:		20261104
+DATE AS OF CHANGE:		20261104
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Savchenko Sergey
+		CENTRAL INDEX KEY:			0002088934
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-41973
+		FILM NUMBER:		261524325
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		MAPLES CORPORATE SERVICES (BVI) LIMITED
+		STREET 2:		KINGSTON CHAMBERS, PO BOX 173
+		CITY:			ROAD TOWN
+		PROVINCE COUNTRY:   	D8
+		ZIP:			VG1110
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Critical Metals Corp.
+		CENTRAL INDEX KEY:			0001951089
+		STANDARD INDUSTRIAL CLASSIFICATION:	METAL MINING [1000]
+		ORGANIZATION NAME:           	01 Energy & Transportation
+		EIN:				000000000
+		STATE OF INCORPORATION:			D8
+
+	BUSINESS ADDRESS:	
+		STREET 1:		32 HARROGATE STREET
+		CITY:			WEST LEEDERVILLE
+		STATE:			C3
+		ZIP:			66007
+		BUSINESS PHONE:		61 (8) 6181 9792
+
+	MAIL ADDRESS:	
+		STREET 1:		32 HARROGATE STREET
+		CITY:			WEST LEEDERVILLE
+		STATE:			C3
+		ZIP:			66007
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Critical Metals Ltd
+		DATE OF NAME CHANGE:	20221018
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-02</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001951089</issuerCik>
+        <issuerName>Critical Metals Corp.</issuerName>
+        <issuerTradingSymbol>CRML</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002088934</rptOwnerCik>
+            <rptOwnerName>Savchenko Sergey</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>251 LITTLE FALLS DRIVE</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>WILMINGTON</rptOwnerCity>
+            <rptOwnerState>DE</rptOwnerState>
+            <rptOwnerZipCode>19808</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>Chief Financial Officer</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Ordinary Shares par value $0.001</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-02</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>66667</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>6.806</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>93333</value>
+                    <footnoteId id="F1"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents the remaining ordinary shares of the Issuer, par value $0.001 per share, beneficially owned by the reporting person following the reported transaction, which underlie restricted stock units (&quot;RSUs&quot;) granted on November 1, 2025. The remaining RSUs will vest in two equal annual installments on November 1, 2027 and November 1, 2028, subject to the reporting person's continued service through each applicable vesting date. Each RSU represents a contingent right to receive one Ordinary Share.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Sergey Savchenko</signatureName>
+        <signatureDate>2026-11-04</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

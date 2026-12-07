@@ -1,0 +1,160 @@
+<SEC-DOCUMENT>0002033528-26-000001.txt : 20261117
+<SEC-HEADER>0002033528-26-000001.hdr.sgml : 20261117
+<ACCEPTANCE-DATETIME>20261117193210
+ACCESSION NUMBER:		0002033528-26-000001
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261116
+FILED AS OF DATE:		20261117
+DATE AS OF CHANGE:		20261117
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Quinlan Shane Kevin
+		CENTRAL INDEX KEY:			0002033528
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	811-02328
+		FILM NUMBER:		261567719
+
+	MAIL ADDRESS:	
+		STREET 1:		715 W NICHOLS ROAD
+		CITY:			ARLINGTON HEIGHTS
+		STATE:			IL
+		ZIP:			60004
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			SRH Total Return Fund, Inc.
+		CENTRAL INDEX KEY:			0000102426
+		ORGANIZATION NAME:           	
+		EIN:				132729672
+		STATE OF INCORPORATION:			MD
+		FISCAL YEAR END:			1130
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1700 BROADWAY
+		STREET 2:		SUITE 2100
+		CITY:			DENVER
+		STATE:			CO
+		BUSINESS PHONE:		7209170764
+
+	MAIL ADDRESS:	
+		STREET 1:		1700 BROADWAY
+		STREET 2:		SUITE 2100
+		CITY:			DENVER
+		STATE:			CO
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	BOULDER GROWTH & INCOME FUND
+		DATE OF NAME CHANGE:	20020731
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	USLIFE INCOME FUND INC
+		DATE OF NAME CHANGE:	19920703
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>primary_doc.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-16</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0000102426</issuerCik>
+        <issuerName>SRH Total Return Fund, Inc.</issuerName>
+        <issuerTradingSymbol>STEW</issuerTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002033528</rptOwnerCik>
+            <rptOwnerName>Quinlan Shane Kevin</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O SRH TOTAL RETURN FUND</rptOwnerStreet1>
+            <rptOwnerStreet2>1700 BROADWAY STE 2100</rptOwnerStreet2>
+            <rptOwnerCity>DENVER</rptOwnerCity>
+            <rptOwnerState>CO</rptOwnerState>
+            <rptOwnerZipCode>80290</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-16</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>P</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness>
+                <value></value>
+            </transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>5300</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>18.8278</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>5300</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Trust</value>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <ownerSignature>
+        <signatureName>/s/ Shane Quinlan</signatureName>
+        <signatureDate>2026-11-17</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

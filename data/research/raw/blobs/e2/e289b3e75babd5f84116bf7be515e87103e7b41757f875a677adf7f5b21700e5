@@ -1,0 +1,306 @@
+<SEC-DOCUMENT>0001176401-26-000007.txt : 20261022
+<SEC-HEADER>0001176401-26-000007.hdr.sgml : 20261022
+<ACCEPTANCE-DATETIME>20261022170745
+ACCESSION NUMBER:		0001176401-26-000007
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261021
+FILED AS OF DATE:		20261022
+DATE AS OF CHANGE:		20261022
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			FORD JOE T
+		CENTRAL INDEX KEY:			0001176401
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-41485
+		FILM NUMBER:		261479431
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O ENPRO INDUSTRIES INC
+		STREET 2:		5605 CARNEGIE BLVD
+		CITY:			CHARLOTTE
+		STATE:			NC
+		ZIP:			28209-4674
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Westrock Coffee Co
+		CENTRAL INDEX KEY:			0001806347
+		STANDARD INDUSTRIAL CLASSIFICATION:	BEVERAGES [2080]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				264767812
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		4009 N. RODNEY PARHAM RD.
+		STREET 2:		3RD FLOOR
+		CITY:			LITTLE ROCK
+		STATE:			AR
+		ZIP:			72212
+		BUSINESS PHONE:		(501) 320-4880
+
+	MAIL ADDRESS:	
+		STREET 1:		4009 N. RODNEY PARHAM RD.
+		STREET 2:		3RD FLOOR
+		CITY:			LITTLE ROCK
+		STATE:			AR
+		ZIP:			72212
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Westrock Coffee Holdings, LLC
+		DATE OF NAME CHANGE:	20200311
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>primary_doc.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-21</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001806347</issuerCik>
+        <issuerName>Westrock Coffee Co</issuerName>
+        <issuerTradingSymbol>WEST</issuerTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001176401</rptOwnerCik>
+            <rptOwnerName>FORD JOE T</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>4009 N. RODNEY PARHAM RD., 4TH FLOOR</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>LITTLE ROCK</rptOwnerCity>
+            <rptOwnerState>AR</rptOwnerState>
+            <rptOwnerZipCode>72212</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>COMMON STOCK</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-21</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>J</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionTimeliness>
+                <value></value>
+            </transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>297265</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>3579241</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By LLC</value>
+                    <footnoteId id="F2"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>COMMON STOCK</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>550714</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>COMMON STOCK</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>41800</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Trust</value>
+                    <footnoteId id="F3"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>COMMON STOCK</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>273000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Trust</value>
+                    <footnoteId id="F4"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>COMMON STOCK</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>183000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By Trust</value>
+                    <footnoteId id="F5"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>5% Convertible Note due 2029</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2026-10-21</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>J</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionTimeliness>
+                <value></value>
+            </transactionTimeliness>
+            <transactionAmounts>
+                <transactionTotalValue>
+                    <value>5000000</value>
+                </transactionTotalValue>
+                <transactionPricePerShare>
+                    <value>5000000</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <value>2024-08-15</value>
+            </exerciseDate>
+            <expirationDate>
+                <value>2029-02-15</value>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>Common Stock</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityValue>
+                    <value>5000000</value>
+                    <footnoteId id="F1"/>
+                </underlyingSecurityValue>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <valueOwnedFollowingTransaction>
+                    <value>0</value>
+                </valueOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By LLC</value>
+                    <footnoteId id="F6"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">On October 21, 2026, Westrock Coffee Company (the &quot;Issuer&quot;) repurchased the total aggregate principal amount of the Reporting Person's 5% Convertible Notes due 2029, with fifty percent (50%) of the principal amount being repaid in cash and fifty percent (50%) of the principal amount being repaid in shares of the Issuer's common stock, par value $0.01 per share (&quot;Common Stock&quot;), resulting in the issuance of 297,265 shares of Common Stock.</footnote>
+        <footnote id="F2">Consists of 3,579,241 shares of Common Stock, held of record by Wooster Capital, LLC, over which Mr. Ford may be deemed to exercise voting and investment control. Mr. Ford disclaims beneficial ownership over all shares of Common Stock held by Wooster Capital, LLC over which he does not have any pecuniary interest and this report shall not be deemed an admission that Mr. Ford is the beneficial owner of the disclaimed securities for purposes of Section 16 of the Securities Exchange Act of 1934, as amended, or for any other purpose.</footnote>
+        <footnote id="F3">Consists of 41,800 shares of Common Stock, held of record by a trust, of which Mr. Ford is the trustee. Mr. Ford disclaims beneficial ownership over all shares of Common Stock held by the trust over which he does not have any pecuniary interest and this report shall not be deemed an admission that Mr. Ford is the beneficial owner of the disclaimed securities for purposes of Section 16 of the Securities Exchange Act of 1934, as amended, or for any other purpose.</footnote>
+        <footnote id="F4">Consists of 273,000 shares of Common Stock, held of record by a trust, of which Mr. Ford is the trustee. Mr. Ford disclaims beneficial ownership over all shares of Common Stock held by the trust over which he does not have any pecuniary interest and this report shall not be deemed an admission that Mr. Ford is the beneficial owner of the disclaimed securities for purposes of Section 16 of the Securities Exchange Act of 1934, as amended, or for any other purpose.</footnote>
+        <footnote id="F5">Consists of 183,000 shares of Common Stock, held of record by a trust, of which Mr. Ford is the trustee. Mr. Ford disclaims beneficial ownership over all shares of Common Stock held by the trust over which he does not have any pecuniary interest and this report shall not be deemed an admission that Mr. Ford is the beneficial owner of the disclaimed securities for purposes of Section 16 of the Securities Exchange Act of 1934, as amended, or for any other purpose.</footnote>
+        <footnote id="F6">Held of record by Wooster Capital, LLC, over which Mr. Ford may be deemed to exercise voting and investment control. Mr. Ford disclaims beneficial ownership over all securities held by Wooster Capital, LLC over which he does not have any pecuniary interest and this report shall not be deemed an admission that Mr. Ford is the beneficial owner of the disclaimed securities for purposes of Section 16 of the Securities Exchange Act of 1934, as amended, or for any other purpose.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ BY: BLAKE SCHUHMACHER AS ATTORNEY-IN-FACT FOR JOE T. FORD</signatureName>
+        <signatureDate>2026-10-22</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

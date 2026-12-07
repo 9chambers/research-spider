@@ -1,0 +1,192 @@
+<SEC-DOCUMENT>0001218802-26-000006.txt : 20261014
+<SEC-HEADER>0001218802-26-000006.hdr.sgml : 20261014
+<ACCEPTANCE-DATETIME>20261014171050
+ACCESSION NUMBER:		0001218802-26-000006
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261012
+FILED AS OF DATE:		20261014
+DATE AS OF CHANGE:		20261014
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			FRANCIS LAURA
+		CENTRAL INDEX KEY:			0001218802
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-38701
+		FILM NUMBER:		261460531
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O SI-BONE, INC.
+		STREET 2:		471 EL CAMINO REAL, SUITE 101
+		CITY:			SANTA CLARA
+		STATE:			CA
+		ZIP:			95050
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			SI-BONE, Inc.
+		CENTRAL INDEX KEY:			0001459839
+		STANDARD INDUSTRIAL CLASSIFICATION:	SURGICAL & MEDICAL INSTRUMENTS & APPARATUS [3841]
+		ORGANIZATION NAME:           	08 Industrial Applications and Services
+		EIN:				262216351
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		471 EL CAMINO REAL, SUITE 101
+		CITY:			SANTA CLARA
+		STATE:			CA
+		ZIP:			95050
+		BUSINESS PHONE:		4082070700
+
+	MAIL ADDRESS:	
+		STREET 1:		471 EL CAMINO REAL, SUITE 101
+		CITY:			SANTA CLARA
+		STATE:			CA
+		ZIP:			95050
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	SI-Bone Inc.
+		DATE OF NAME CHANGE:	20090326
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>primarydocument.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-12</periodOfReport>
+
+    <notSubjectToSection16>false</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001459839</issuerCik>
+        <issuerName>SI-BONE, Inc.</issuerName>
+        <issuerTradingSymbol>SIBN</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001218802</rptOwnerCik>
+            <rptOwnerName>FRANCIS LAURA</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O SI-BONE, INC.</rptOwnerStreet1>
+            <rptOwnerStreet2>471 EL CAMINO REAL, SUITE 101</rptOwnerStreet2>
+            <rptOwnerCity>SANTA CLARA</rptOwnerCity>
+            <rptOwnerState>CA</rptOwnerState>
+            <rptOwnerZipCode>95050</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>true</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+            <officerTitle>Chief Executive Officer</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>true</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-12</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+                <footnoteId id="F1"/>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>38006.00</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>20.0498</value>
+                    <footnoteId id="F2"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>379256.00</value>
+                    <footnoteId id="F3"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>by Trust</value>
+                    <footnoteId id="F4"/>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>368129.00</value>
+                    <footnoteId id="F5"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <derivativeTable></derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The sale reported on this Form 4 was effected pursuant to a 10b5-1 trading plan dated May 21, 2026.</footnote>
+        <footnote id="F2">The price reported in column 4 is a weighted-average price. The shares were sold in multiple transactions ranging from $20.00 to $20.1050, inclusive. The Reporting Person undertakes to provide the Issuer, any securityholder of the Issuer, or the Staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in these footnotes.</footnote>
+        <footnote id="F3">Reflects the transfer of shares from the Reporting Person to The David &amp; Laura Joint Rev Tr.</footnote>
+        <footnote id="F4">Shares held by The David &amp; Laura Joint Rev Tr.</footnote>
+        <footnote id="F5">Includes 355,697 shares issuable on settlement of restricted stock units granted to the Reporting Person. Each restricted stock unit represents a contingent right to receive one shares of the Issuer's common stock.</footnote>
+    </footnotes>
+
+    <remarks></remarks>
+
+    <ownerSignature>
+        <signatureName>/s/ Michael A. Pisetsky, Attorney-in-Fact for Laura A. Francis</signatureName>
+        <signatureDate>2026-10-14</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

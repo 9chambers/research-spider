@@ -1,0 +1,167 @@
+<SEC-DOCUMENT>0001213900-26-116895.txt : 20261106
+<SEC-HEADER>0001213900-26-116895.hdr.sgml : 20261106
+<ACCEPTANCE-DATETIME>20261106161626
+ACCESSION NUMBER:		0001213900-26-116895
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261001
+FILED AS OF DATE:		20261106
+DATE AS OF CHANGE:		20261106
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Buchanan Christopher Scott
+		CENTRAL INDEX KEY:			0001952421
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-41606
+		FILM NUMBER:		261532152
+
+	MAIL ADDRESS:	
+		STREET 1:		2870 PEACHTREE RD #327
+		CITY:			ATLANTA
+		STATE:			GA
+		ZIP:			30305
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Solmate Infrastructure PLC
+		CENTRAL INDEX KEY:			0001939965
+		STANDARD INDUSTRIAL CLASSIFICATION:	FINANCE SERVICES [6199]
+		ORGANIZATION NAME:           	09 Crypto Assets
+		EIN:				000000000
+		STATE OF INCORPORATION:			L2
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		CONNAUGHT HOUSE, 5TH FLOOR
+		STREET 2:		ONE BURLINGTON ROAD
+		CITY:			DUBLIN 4
+		PROVINCE COUNTRY:   	L2
+		BUSINESS PHONE:		949-233-7869
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		CONNAUGHT HOUSE, 5TH FLOOR
+		STREET 2:		ONE BURLINGTON ROAD
+		CITY:			DUBLIN 4
+		PROVINCE COUNTRY:   	L2
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Brera Holdings PLC
+		DATE OF NAME CHANGE:	20221104
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	Brera Holdings Ltd
+		DATE OF NAME CHANGE:	20220726
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-01</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001939965</issuerCik>
+        <issuerName>Solmate Infrastructure PLC</issuerName>
+        <issuerTradingSymbol>SLMT</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001952421</rptOwnerCik>
+            <rptOwnerName>Buchanan Christopher Scott</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>CONNAUGHT HOUSE, 5TH FLOOR</rptOwnerStreet1>
+            <rptOwnerStreet2>ONE BURLINGTON ROAD</rptOwnerStreet2>
+            <rptOwnerCity>DUBLIN 4</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory></rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>L2</rptOwnerCountry>
+            <rptOwnerZipCode>D04 C5Y6</rptOwnerZipCode>
+            <rptOwnerStateDescription>IRELAND</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>Chief Financial Officer</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Class B Ordinary Shares</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-01</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>80000</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>80000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents restricted stock units (&quot;RSUs&quot;) granted under the registrant's 2022 Equity Incentive Plan (the &quot;Plan&quot;). Each RSU represents a contingent right to receive one Class B ordinary share of the registrant upon vesting. 25% of the RSUs will vest on October 1, 2027, and the remainder will vest in equal quarterly installments over the following 36 months, in each case subject to the Reporting Person's continued employment with the registrant through the applicable vesting date.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Christopher Scott Buchanan</signatureName>
+        <signatureDate>2026-11-06</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

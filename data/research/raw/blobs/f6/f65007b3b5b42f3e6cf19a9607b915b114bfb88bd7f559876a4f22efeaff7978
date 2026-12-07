@@ -1,0 +1,156 @@
+<SEC-DOCUMENT>0001225208-26-008499.txt : 20261026
+<SEC-HEADER>0001225208-26-008499.hdr.sgml : 20261026
+<ACCEPTANCE-DATETIME>20261026161130
+ACCESSION NUMBER:		0001225208-26-008499
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261026
+FILED AS OF DATE:		20261026
+DATE AS OF CHANGE:		20261026
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Nicholson Cynthia S
+		CENTRAL INDEX KEY:			0001470648
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-33067
+		FILM NUMBER:		261486042
+
+	MAIL ADDRESS:	
+		STREET 1:		40 WANTAGE AVENUE
+		CITY:			BRANCHVILLE
+		STATE:			NJ
+		ZIP:			07890
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			SELECTIVE INSURANCE GROUP INC
+		CENTRAL INDEX KEY:			0000230557
+		STANDARD INDUSTRIAL CLASSIFICATION:	FIRE, MARINE & CASUALTY INSURANCE [6331]
+		ORGANIZATION NAME:           	02 Finance
+		EIN:				222168890
+		STATE OF INCORPORATION:			NJ
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		40 WANTAGE AVENUE
+		CITY:			BRANCHVILLE
+		STATE:			NJ
+		ZIP:			07890
+		BUSINESS PHONE:		9739483000
+
+	MAIL ADDRESS:	
+		STREET 1:		40 WANTAGE AVE
+		STREET 2:		40 WANTAGE AVE
+		CITY:			BRANCHVILLE
+		STATE:			NJ
+		ZIP:			07890
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	SRI CORP
+		DATE OF NAME CHANGE:	19860508
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>doc4.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-26</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000230557</issuerCik>
+        <issuerName>SELECTIVE INSURANCE GROUP INC</issuerName>
+        <issuerTradingSymbol>SIGI</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001470648</rptOwnerCik>
+            <rptOwnerName>Nicholson Cynthia S</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>40 WANTAGE AVENUE</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>BRANCHVILLE</rptOwnerCity>
+            <rptOwnerState>NJ</rptOwnerState>
+            <rptOwnerZipCode>07890</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-26</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>S</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>3691.0000</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>98.7110</value>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>17463.0122</value>
+                    <footnoteId id="F2"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable></derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents the weighted average sale price.  The highest price at which shares were sold was $98.75 and the lowest price at which shares were sold was $98.71.  The reporting person hereby undertakes to provide upon request to the SEC's staff, the issuer or its security holders, full information regarding the number of shares sold at each separate price.</footnote>
+        <footnote id="F2">Includes 16.9373 dividend equivalent units.  Each dividend equivalent unit is the economic equivalent of one share of Selective Insurance Group, Inc. common stock.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Cynthia S. Nicholson</signatureName>
+        <signatureDate>2026-10-26</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

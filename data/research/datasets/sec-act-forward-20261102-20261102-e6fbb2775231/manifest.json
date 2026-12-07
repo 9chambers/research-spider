@@ -1,0 +1,102 @@
+{
+ "code": {
+  "commit": "986698714aed6268b1307fd07f673241802cbecc",
+  "dirty": false,
+  "spider_version": "3.0"
+ },
+ "created_at": "2026-11-09T05:27:38+00:00",
+ "dataset_id": "sec-act-forward-20261102-20261102-e6fbb2775231",
+ "documents": 22,
+ "duplicates_identical": 0,
+ "environment": "FORWARD",
+ "event_types": [
+  "ACT"
+ ],
+ "family": "ACT",
+ "files": {
+  "events.jsonl": {
+   "bytes": 34054,
+   "records": 20,
+   "sha256": "13e3dfd7d64e7f21100e85ba506e56960aec2935f5c604ed06391e485432b25a"
+  },
+  "quarantine.jsonl": {
+   "bytes": 0,
+   "records": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ },
+ "firewall": {
+  "calendar": [
+   "2026-10-06",
+   null
+  ],
+  "environment": "FORWARD",
+  "sealed": {
+   "HOLDOUT": [
+    "2021-01-01",
+    "2025-12-31"
+   ]
+  },
+  "sources": [
+   "INS docs/research_families/INS/preregistration_draft.md D29 (frozen): discovery 2006-2015, validation 2016-2020, holdout 2021-2025",
+   "ACT-13D docs/research_families/ACT-13D/preregistration_draft.md AD32 (frozen): same periods",
+   "FOMC-A proposal: nothing after 2020-12-31 while the INS holdout is sealed (cross-sectional equity firewall)",
+   "INS-FWD docs/research_families/INS-FWD/preregistration.md (frozen 2026-10-06): forward collection from 2026-10-06",
+   "13F has no lab family yet; the shared equity calendar applies because the INS holdout seal covers it",
+   "F144 (Form 144, RET-144 IDEA): researcher decision R-4 2026-10-09; forward collection only; 2023-2025 (first electronic Form 144s) lies in the sealed HOLDOUT"
+  ]
+ },
+ "index_dates": [
+  "2026-11-02"
+ ],
+ "job_id": "20261109T052729Z-www.sec.gov",
+ "manifest_version": 1,
+ "missing": [],
+ "parsed": {
+  "path": "jobs/20261109T052729Z-www.sec.gov/parsed.jsonl",
+  "sha256": "5474df051c5372bd1bbf75cf20707055ce4b7be7a69e319a9bb5525c530bd3b3"
+ },
+ "parser_version": "sec-parser/2",
+ "quarantine_count": 0,
+ "quarantine_reasons": {},
+ "raw_hashes": [
+  "0d444b610ce245fc54ed568148c9e9cebe16dcd9bbdd824eabbbcd265ef81cad",
+  "1918a5d858ea574580656148199d15df5dec678ed778d33edc333173dc42a277",
+  "1bfcf12fe5771d58839cc6ecb1858cd589e53d00bdee846416dd12d58d794062",
+  "206913364581acf16153f55c87686b381a8989603b27ab6344065e7c5427732b",
+  "2344687300f3e06db2a6dbb44b3d8e15f96b63cbe951a08686983d0c3ceaef5e",
+  "248ed45b06c338c9815709c36f0fccf5bd3055d32cf72ec6b97943ba52df4cb1",
+  "2e0ea5692cf131404126d0ab7c9d72ef5c5592d6fb7c20ecac7a3943e1568f39",
+  "4286806ed5b1e5d444768fcaac2dbbf6660469a458d8a996cb1ccca37632c97f",
+  "501d01361bbb6ce0d04b5787359010e27f95f40efadaa631c7f99d44da029e25",
+  "59e2f97b16c6232975948c77c8c8deb7a7fb03d75ee12c96cc9b8ee304595332",
+  "5a2212a5a86a16098c66e733b36c8206226718cbd65c8b6aeff5a6511008d4db",
+  "7d8b8a8b37ec1f30094587d88cafd11cf9d87c3e66f1e4d82e3267b92013be5f",
+  "7fb917ffea9216f70c115ac9883de23a4d546f23c1c4834d68e78e529b1b099b",
+  "88865cf98561b4aadd8d016615ea05dfbb7045ac48f286fc9ebecc4f81d55fa1",
+  "914c2e364c04b0b9bc159412efb21dab6eaf4360776103607c26af2a21c5839a",
+  "c0a60412bbb62c0522a88b00b7e2cc539fc6854544f1253c7d7e0f0f24955939",
+  "c245ba5b16d5db6eaec77caf1dd27739d161065401a803ba6142f652332d5727",
+  "c92c57e37eb79ca623db786314d41517f87e89f0f389b08eefbb97c44344cfe0",
+  "dd8022c8901b7cfdcc8a5ad7b2dde19ac789970de6556c5f7be9e4226561d186",
+  "ebe674226071578076f834394ebb2041b2eade294c7b3b4c233cbef9e072b38e",
+  "ec032d4421bf4d11e93360bd333b1e28407d354e05295d65a5f459f0f5d17f42",
+  "f65e3527f7e5d75d9c2404bfefc2da0ba47e47d8b5b77b89c391fad33eda770e"
+ ],
+ "record_count": 20,
+ "retrieval_window": {
+  "first": "2026-11-09T05:27:29+00:00",
+  "last": "2026-11-09T05:27:38+00:00"
+ },
+ "schema_version": "sec-event/2",
+ "source": "sec",
+ "status": "COMPLETE",
+ "time_basis": "see each event's time_basis; null timestamps are unknown, never estimated",
+ "torn_parsed_lines": 0,
+ "window": {
+  "basis": "EDGAR filing date (daily form index date), inclusive",
+  "end": "2026-11-02",
+  "start": "2026-11-02"
+ },
+ "withheld_documents": 0
+}

@@ -1,0 +1,162 @@
+<SEC-DOCUMENT>0001213900-26-109030.txt : 20261013
+<SEC-HEADER>0001213900-26-109030.hdr.sgml : 20261013
+<ACCEPTANCE-DATETIME>20261013161543
+ACCESSION NUMBER:		0001213900-26-109030
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261005
+FILED AS OF DATE:		20261013
+DATE AS OF CHANGE:		20261013
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Segal Yossi
+		CENTRAL INDEX KEY:			0002087542
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-41427
+		FILM NUMBER:		261457070
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		1 RAKEFET STREET
+		CITY:			SHOHAM
+		PROVINCE COUNTRY:   	L3
+		ZIP:			6083705
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Mobilicom Ltd
+		CENTRAL INDEX KEY:			0001898643
+		STANDARD INDUSTRIAL CLASSIFICATION:	AIRCRAFT [3721]
+		ORGANIZATION NAME:           	04 Manufacturing
+		EIN:				000000000
+		STATE OF INCORPORATION:			C3
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		459 COLLINS STREET
+		STREET 2:		LEVEL 21
+		CITY:			MELBOURNE
+		STATE:			C3
+		ZIP:			3000
+		BUSINESS PHONE:		61 413535222
+
+	MAIL ADDRESS:	
+		STREET 1:		459 COLLINS STREET
+		STREET 2:		LEVEL 21
+		CITY:			MELBOURNE
+		STATE:			C3
+		ZIP:			3000
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-05</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001898643</issuerCik>
+        <issuerName>Mobilicom Ltd</issuerName>
+        <issuerTradingSymbol>MOB</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002087542</rptOwnerCik>
+            <rptOwnerName>Segal Yossi</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O MOBILICOM LTD.</rptOwnerStreet1>
+            <rptOwnerStreet2>1 RAKEFET STREET</rptOwnerStreet2>
+            <rptOwnerCity>SHOHAM</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory></rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>L3</rptOwnerCountry>
+            <rptOwnerZipCode>6083705</rptOwnerZipCode>
+            <rptOwnerStateDescription>ISRAEL</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>VP, Research and Development</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Restricted Share Units</value>
+                <footnoteId id="F1"/>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-05</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>500000</value>
+                    <footnoteId id="F2"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>740000</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">To qualify for certain tax benefits under Section 102 of the Israeli Tax Ordinance, securities issued to an employee in connection with the Mobilicom Limited Employee Security Incentive Plan must be registered in the name of a trustee.</footnote>
+        <footnote id="F2">The restricted stock units vest in 12 substantially equal installments over a three-year period, with the first installment vesting on November 5, 2026, the second installment vesting on January 5, 2027, and the remaining installments vesting every three months thereafter through July 5, 2029, subject to the Reporting Person's continued service.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Yossi Segal</signatureName>
+        <signatureDate>2026-10-13</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

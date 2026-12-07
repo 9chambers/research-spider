@@ -1,0 +1,3767 @@
+{
+ "catalogue_version": 1,
+ "generated_at": "2026-12-07T01:22:03+00:00",
+ "rule": "read only COMPLETE datasets of your environment; verify events_sha256 before use",
+ "datasets": [
+  {
+   "dataset_id": "sec-13f-forward-20261006-20261006-8f17ba386d7c",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-06",
+    "start": "2026-10-06"
+   },
+   "status": "COMPLETE",
+   "record_count": 35,
+   "quarantine_count": 0,
+   "created_at": "2026-10-07T04:03:06+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261006-20261006-8f17ba386d7c/events.jsonl",
+   "events_sha256": "26b842b3fdf93c0d4eca0beb65610aab44281eaa0fbb6b33e994550c58eced7f",
+   "manifest": "datasets/sec-13f-forward-20261006-20261006-8f17ba386d7c/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261006-20261006-9f218953da93",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-06",
+    "start": "2026-10-06"
+   },
+   "status": "COMPLETE",
+   "record_count": 35,
+   "quarantine_count": 0,
+   "created_at": "2026-10-07T03:58:27+00:00",
+   "parser_version": "sec-parser/1",
+   "schema_version": "sec-event/1",
+   "events": "datasets/sec-13f-forward-20261006-20261006-9f218953da93/events.jsonl",
+   "events_sha256": "b799c939ec9cc63264079e477248ee270fde50f307f2b07536540b8a168055ea",
+   "manifest": "datasets/sec-13f-forward-20261006-20261006-9f218953da93/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261007-20261007-94b16bc92406",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-07",
+    "start": "2026-10-07"
+   },
+   "status": "COMPLETE",
+   "record_count": 86,
+   "quarantine_count": 0,
+   "created_at": "2026-10-09T02:29:22+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261007-20261007-94b16bc92406/events.jsonl",
+   "events_sha256": "76ea928fb9a961dc934d370a3b8a280832dd49bf52e744e26ea34a00a2ec5608",
+   "manifest": "datasets/sec-13f-forward-20261007-20261007-94b16bc92406/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261008-20261008-20aca7492129",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-08",
+    "start": "2026-10-08"
+   },
+   "status": "COMPLETE",
+   "record_count": 86,
+   "quarantine_count": 0,
+   "created_at": "2026-10-09T02:29:41+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261008-20261008-20aca7492129/events.jsonl",
+   "events_sha256": "d7d7d7b254e91340cd8c21913e8f649461316a8ef2ab05eeb2a4d08811ff4e22",
+   "manifest": "datasets/sec-13f-forward-20261008-20261008-20aca7492129/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261009-20261009-16894899c74e",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-09",
+    "start": "2026-10-09"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-09T21:25:34+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261009-20261009-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-13f-forward-20261009-20261009-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261009-20261009-4f8edc262f62",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-09",
+    "start": "2026-10-09"
+   },
+   "status": "COMPLETE",
+   "record_count": 157,
+   "quarantine_count": 0,
+   "created_at": "2026-10-12T15:34:50+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261009-20261009-4f8edc262f62/events.jsonl",
+   "events_sha256": "d3246db15551d3a792dd8957b80d388c7072cb82f981cafbdafffa38532e424f",
+   "manifest": "datasets/sec-13f-forward-20261009-20261009-4f8edc262f62/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261013-20261013-16894899c74e",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-13",
+    "start": "2026-10-13"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-13T18:16:23+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261013-20261013-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-13f-forward-20261013-20261013-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261013-20261013-79d037dc21aa",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-13",
+    "start": "2026-10-13"
+   },
+   "status": "COMPLETE",
+   "record_count": 337,
+   "quarantine_count": 0,
+   "created_at": "2026-10-14T04:57:30+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261013-20261013-79d037dc21aa/events.jsonl",
+   "events_sha256": "4365b0aa14d909c3ff8deefa2da186ebfc61d007471f5514e37df587bec8c71e",
+   "manifest": "datasets/sec-13f-forward-20261013-20261013-79d037dc21aa/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261014-20261014-16894899c74e",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-14",
+    "start": "2026-10-14"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-14T04:57:30+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261014-20261014-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-13f-forward-20261014-20261014-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261014-20261014-610115e7e884",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-14",
+    "start": "2026-10-14"
+   },
+   "status": "COMPLETE",
+   "record_count": 244,
+   "quarantine_count": 1,
+   "created_at": "2026-10-16T02:12:31+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261014-20261014-610115e7e884/events.jsonl",
+   "events_sha256": "51ae4806206989930ab5a98bbd21383ccd12f928df0f9d65cab209cb06555117",
+   "manifest": "datasets/sec-13f-forward-20261014-20261014-610115e7e884/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261015-20261015-16894899c74e",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-15",
+    "start": "2026-10-15"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-16T02:12:32+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261015-20261015-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-13f-forward-20261015-20261015-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261015-20261015-deeaee045f26",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-15",
+    "start": "2026-10-15"
+   },
+   "status": "COMPLETE",
+   "record_count": 197,
+   "quarantine_count": 1,
+   "created_at": "2026-10-16T02:24:43+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261015-20261015-deeaee045f26/events.jsonl",
+   "events_sha256": "e0dc93c40f30f1aade6c6e535f470f1be429517563e9569999e43e8bccec0aea",
+   "manifest": "datasets/sec-13f-forward-20261015-20261015-deeaee045f26/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261016-20261016-16894899c74e",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-16",
+    "start": "2026-10-16"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-16T04:38:30+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261016-20261016-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-13f-forward-20261016-20261016-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261016-20261016-e3e3505ad5ff",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-16",
+    "start": "2026-10-16"
+   },
+   "status": "COMPLETE",
+   "record_count": 235,
+   "quarantine_count": 0,
+   "created_at": "2026-10-17T16:32:06+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261016-20261016-e3e3505ad5ff/events.jsonl",
+   "events_sha256": "7f7ee2f8cfc157f7829dc58d5ef0f687c78ff5deb96fee2d8e3130d8a4a86af8",
+   "manifest": "datasets/sec-13f-forward-20261016-20261016-e3e3505ad5ff/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261019-20261019-16894899c74e",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-19",
+    "start": "2026-10-19"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-20T01:01:46+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261019-20261019-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-13f-forward-20261019-20261019-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261019-20261019-4cec6694dcea",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-19",
+    "start": "2026-10-19"
+   },
+   "status": "COMPLETE",
+   "record_count": 230,
+   "quarantine_count": 0,
+   "created_at": "2026-10-21T20:15:48+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261019-20261019-4cec6694dcea/events.jsonl",
+   "events_sha256": "19a913017861a3601041dd4b0a22db7a6e3a7c4aff59603fe19304c85635dc4f",
+   "manifest": "datasets/sec-13f-forward-20261019-20261019-4cec6694dcea/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261020-20261020-ba119261991d",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-20",
+    "start": "2026-10-20"
+   },
+   "status": "COMPLETE",
+   "record_count": 304,
+   "quarantine_count": 0,
+   "created_at": "2026-10-21T20:17:39+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261020-20261020-ba119261991d/events.jsonl",
+   "events_sha256": "498809e14047a46fb6e0b698cd395ce1c27cc026b77d2ebd7bcd3ead29f88106",
+   "manifest": "datasets/sec-13f-forward-20261020-20261020-ba119261991d/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261021-20261021-16894899c74e",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-21",
+    "start": "2026-10-21"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-21T20:17:39+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261021-20261021-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-13f-forward-20261021-20261021-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261021-20261021-3f5a5eef7322",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-21",
+    "start": "2026-10-21"
+   },
+   "status": "COMPLETE",
+   "record_count": 219,
+   "quarantine_count": 0,
+   "created_at": "2026-10-24T03:02:26+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261021-20261021-3f5a5eef7322/events.jsonl",
+   "events_sha256": "0affde059b8e1586c228b5cfa45081215b40de812820d771d5645b579046158f",
+   "manifest": "datasets/sec-13f-forward-20261021-20261021-3f5a5eef7322/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261022-20261022-95011c11beaa",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-22",
+    "start": "2026-10-22"
+   },
+   "status": "COMPLETE",
+   "record_count": 204,
+   "quarantine_count": 0,
+   "created_at": "2026-10-24T03:03:11+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261022-20261022-95011c11beaa/events.jsonl",
+   "events_sha256": "591cf36a6d1ec9de98e52e7bb11fe10f5270af497c300739aa727981e2d7538d",
+   "manifest": "datasets/sec-13f-forward-20261022-20261022-95011c11beaa/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261023-20261023-a2fe305386fb",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-23",
+    "start": "2026-10-23"
+   },
+   "status": "COMPLETE",
+   "record_count": 210,
+   "quarantine_count": 0,
+   "created_at": "2026-10-24T03:03:59+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261023-20261023-a2fe305386fb/events.jsonl",
+   "events_sha256": "8484f968d0c43731613eb50e0ce3bbea58fd8f97df7985822818bb761c2e36d8",
+   "manifest": "datasets/sec-13f-forward-20261023-20261023-a2fe305386fb/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261026-20261026-371bcac0bac5",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-26",
+    "start": "2026-10-26"
+   },
+   "status": "COMPLETE",
+   "record_count": 203,
+   "quarantine_count": 0,
+   "created_at": "2026-10-30T04:21:18+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261026-20261026-371bcac0bac5/events.jsonl",
+   "events_sha256": "5f7e394a4801a10f3b1f82ceca84edbdccde5b538ef1f4e9fef5c66918407ebb",
+   "manifest": "datasets/sec-13f-forward-20261026-20261026-371bcac0bac5/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261027-20261027-2aa94ed9b672",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-27",
+    "start": "2026-10-27"
+   },
+   "status": "COMPLETE",
+   "record_count": 202,
+   "quarantine_count": 0,
+   "created_at": "2026-10-30T04:22:00+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261027-20261027-2aa94ed9b672/events.jsonl",
+   "events_sha256": "c98eb1f3e35dc6528c50628a68da03602fc45cb0f3a0d69dc5de7b4cc1adab95",
+   "manifest": "datasets/sec-13f-forward-20261027-20261027-2aa94ed9b672/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261028-20261028-5c6eb14656f1",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-28",
+    "start": "2026-10-28"
+   },
+   "status": "COMPLETE",
+   "record_count": 213,
+   "quarantine_count": 0,
+   "created_at": "2026-10-30T04:22:51+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261028-20261028-5c6eb14656f1/events.jsonl",
+   "events_sha256": "a650ae11268db10fe67230749b60d24b05e7098685b86bd8ac61c512a5c47b32",
+   "manifest": "datasets/sec-13f-forward-20261028-20261028-5c6eb14656f1/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261029-20261029-9b1448e89311",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-29",
+    "start": "2026-10-29"
+   },
+   "status": "COMPLETE",
+   "record_count": 192,
+   "quarantine_count": 0,
+   "created_at": "2026-10-30T04:23:38+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261029-20261029-9b1448e89311/events.jsonl",
+   "events_sha256": "0e0253941e797d814c77a5a6797ddf7cea120778a76871e0c9f6dc9d3d5fb5b0",
+   "manifest": "datasets/sec-13f-forward-20261029-20261029-9b1448e89311/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261030-20261030-16894899c74e",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-30",
+    "start": "2026-10-30"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-30T04:23:39+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261030-20261030-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-13f-forward-20261030-20261030-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261030-20261030-6bee051b854b",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-30",
+    "start": "2026-10-30"
+   },
+   "status": "COMPLETE",
+   "record_count": 200,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T05:29:30+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261030-20261030-6bee051b854b/events.jsonl",
+   "events_sha256": "3fb28959f0d970ca512424bf5b1d0bff7ca484cbba3f0af28d9cce7132ff5dd3",
+   "manifest": "datasets/sec-13f-forward-20261030-20261030-6bee051b854b/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261102-20261102-c5e90bb6105d",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-02",
+    "start": "2026-11-02"
+   },
+   "status": "COMPLETE",
+   "record_count": 255,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T05:31:37+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261102-20261102-c5e90bb6105d/events.jsonl",
+   "events_sha256": "2740f7b4395695f367729033b5b166af398b7ef568378053ddfff41dc8eb03f9",
+   "manifest": "datasets/sec-13f-forward-20261102-20261102-c5e90bb6105d/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261103-20261103-375a7a594322",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-03",
+    "start": "2026-11-03"
+   },
+   "status": "COMPLETE",
+   "record_count": 299,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T05:33:22+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261103-20261103-375a7a594322/events.jsonl",
+   "events_sha256": "2aedc8268c7d783bffe65e6919b178575d1a2fd753c469a1710903ef83fc21ca",
+   "manifest": "datasets/sec-13f-forward-20261103-20261103-375a7a594322/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261104-20261104-33e2f48b720c",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-04",
+    "start": "2026-11-04"
+   },
+   "status": "COMPLETE",
+   "record_count": 236,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T05:34:56+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261104-20261104-33e2f48b720c/events.jsonl",
+   "events_sha256": "5f02808121d459a0e5bcb5f55f061caf4ba500f4efc4e5c539f0f798bf2965f8",
+   "manifest": "datasets/sec-13f-forward-20261104-20261104-33e2f48b720c/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261105-20261105-dc372d5def80",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-05",
+    "start": "2026-11-05"
+   },
+   "status": "COMPLETE",
+   "record_count": 279,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T05:36:27+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261105-20261105-dc372d5def80/events.jsonl",
+   "events_sha256": "b488ca54ceab4d5ab4848af31acf9c3c5e76a0d23a6121750fee696b56a72e6d",
+   "manifest": "datasets/sec-13f-forward-20261105-20261105-dc372d5def80/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261106-20261106-61cdc2bf2145",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-06",
+    "start": "2026-11-06"
+   },
+   "status": "COMPLETE",
+   "record_count": 316,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T05:37:45+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261106-20261106-61cdc2bf2145/events.jsonl",
+   "events_sha256": "d034b2065bdcc852086c3e6b473e480535bfe0816c831baa8bac21676775584b",
+   "manifest": "datasets/sec-13f-forward-20261106-20261106-61cdc2bf2145/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261109-20261109-16894899c74e",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-09",
+    "start": "2026-11-09"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T05:37:45+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261109-20261109-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-13f-forward-20261109-20261109-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261109-20261109-b6e28d8fd996",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-09",
+    "start": "2026-11-09"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 346,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T04:08:52+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261109-20261109-b6e28d8fd996/events.jsonl",
+   "events_sha256": "84a7e54c4bcd6536c4212b0e98f03a0743a3f7666cb3c8ca2d4fe1176999d3c1",
+   "manifest": "datasets/sec-13f-forward-20261109-20261109-b6e28d8fd996/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261109-20261109-f0c73f5e75b6",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-09",
+    "start": "2026-11-09"
+   },
+   "status": "COMPLETE",
+   "record_count": 349,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T04:38:31+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261109-20261109-f0c73f5e75b6/events.jsonl",
+   "events_sha256": "198ba7fa01cbb67e83642c4066aec28d130378796cc72b63f3492f861db100c3",
+   "manifest": "datasets/sec-13f-forward-20261109-20261109-f0c73f5e75b6/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261110-20261110-21d255fa3fcb",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-10",
+    "start": "2026-11-10"
+   },
+   "status": "COMPLETE",
+   "record_count": 400,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:07:18+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261110-20261110-21d255fa3fcb/events.jsonl",
+   "events_sha256": "64c0431bbf1ee971ea70743997a259d3be5a28c64c837941477d691aa850fbb6",
+   "manifest": "datasets/sec-13f-forward-20261110-20261110-21d255fa3fcb/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261110-20261110-c693a2be9d21",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-10",
+    "start": "2026-11-10"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 399,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T04:15:21+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261110-20261110-c693a2be9d21/events.jsonl",
+   "events_sha256": "4c4da178affdeaacb4c6cad517bfee6bfc061d2e038e1b1a75763baf09637ca1",
+   "manifest": "datasets/sec-13f-forward-20261110-20261110-c693a2be9d21/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261110-20261110-e37541f02db8",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-10",
+    "start": "2026-11-10"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 399,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T04:48:47+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261110-20261110-e37541f02db8/events.jsonl",
+   "events_sha256": "fd9fe116e44759860c722fa290c9f68c7a82e8b2fbb697a0d8f02521d4e1035f",
+   "manifest": "datasets/sec-13f-forward-20261110-20261110-e37541f02db8/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261112-20261112-119abafdfd77",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-12",
+    "start": "2026-11-12"
+   },
+   "status": "COMPLETE",
+   "record_count": 782,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:10:43+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261112-20261112-119abafdfd77/events.jsonl",
+   "events_sha256": "35473c355afda120afe268fa9c7a87d4a113317ac27589e239d52c8872c49660",
+   "manifest": "datasets/sec-13f-forward-20261112-20261112-119abafdfd77/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261113-20261113-536c1715e1f4",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-13",
+    "start": "2026-11-13"
+   },
+   "status": "COMPLETE",
+   "record_count": 1079,
+   "quarantine_count": 8,
+   "created_at": "2026-11-26T03:21:07+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261113-20261113-536c1715e1f4/events.jsonl",
+   "events_sha256": "d8f9243afe887a418502a092c4ac368853372bc3760a100af1d9e169cad509b0",
+   "manifest": "datasets/sec-13f-forward-20261113-20261113-536c1715e1f4/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261116-20261116-9386fe9b1496",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-16",
+    "start": "2026-11-16"
+   },
+   "status": "COMPLETE",
+   "record_count": 1712,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:28:31+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261116-20261116-9386fe9b1496/events.jsonl",
+   "events_sha256": "cf9956d5bc66c1c21bddd98ea8b9cfd80239e100223d1c5098c9d55767a1d365",
+   "manifest": "datasets/sec-13f-forward-20261116-20261116-9386fe9b1496/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261117-20261117-7ba44f931279",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-17",
+    "start": "2026-11-17"
+   },
+   "status": "COMPLETE",
+   "record_count": 95,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:28:54+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261117-20261117-7ba44f931279/events.jsonl",
+   "events_sha256": "107a74c6c03fc7db09c81262fbddb8a5743eec3c7b326c7d1e291c6874598d4b",
+   "manifest": "datasets/sec-13f-forward-20261117-20261117-7ba44f931279/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261118-20261118-d3086386dd71",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-18",
+    "start": "2026-11-18"
+   },
+   "status": "COMPLETE",
+   "record_count": 36,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:29:02+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261118-20261118-d3086386dd71/events.jsonl",
+   "events_sha256": "eb8b0238b75ddec591ec121f6917a07e29fdaedfde72566f3ce06696a859820e",
+   "manifest": "datasets/sec-13f-forward-20261118-20261118-d3086386dd71/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261119-20261119-36a27e279c36",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-19",
+    "start": "2026-11-19"
+   },
+   "status": "COMPLETE",
+   "record_count": 32,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:29:12+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261119-20261119-36a27e279c36/events.jsonl",
+   "events_sha256": "b1d9b85bf613f416cf890cc5ac2345a1703d25f509df3e39bbcb3af466ccd3f9",
+   "manifest": "datasets/sec-13f-forward-20261119-20261119-36a27e279c36/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261120-20261120-baf49c9326d9",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-20",
+    "start": "2026-11-20"
+   },
+   "status": "COMPLETE",
+   "record_count": 16,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:29:22+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261120-20261120-baf49c9326d9/events.jsonl",
+   "events_sha256": "8047a7372aa6e5f2f8b4dbe98537b5d0378ceac479593a538c85cce2b2986a4d",
+   "manifest": "datasets/sec-13f-forward-20261120-20261120-baf49c9326d9/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261123-20261123-181adae179d9",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-23",
+    "start": "2026-11-23"
+   },
+   "status": "COMPLETE",
+   "record_count": 7,
+   "quarantine_count": 1,
+   "created_at": "2026-11-26T03:29:24+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261123-20261123-181adae179d9/events.jsonl",
+   "events_sha256": "9ce14a0c9309d534c98a34af0956eef053104438f1d377c3c68026d2be6a3c38",
+   "manifest": "datasets/sec-13f-forward-20261123-20261123-181adae179d9/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261124-20261124-fc9685509ca1",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-24",
+    "start": "2026-11-24"
+   },
+   "status": "COMPLETE",
+   "record_count": 13,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:29:28+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261124-20261124-fc9685509ca1/events.jsonl",
+   "events_sha256": "c20554e3a71dc5d05ceb9f65495a9d7b9bb21ed2021904761a32a75fe33598f6",
+   "manifest": "datasets/sec-13f-forward-20261124-20261124-fc9685509ca1/manifest.json"
+  },
+  {
+   "dataset_id": "sec-13f-forward-20261125-20261125-f32b4381dabf",
+   "source": "sec",
+   "family": "13F",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-25",
+    "start": "2026-11-25"
+   },
+   "status": "COMPLETE",
+   "record_count": 16,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:29:34+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-13f-forward-20261125-20261125-f32b4381dabf/events.jsonl",
+   "events_sha256": "3ab302e7aac9cc534feac48c7d85a0880a48f81028cc10c277dd334090edf788",
+   "manifest": "datasets/sec-13f-forward-20261125-20261125-f32b4381dabf/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-discovery-20151127-20151127-107fc7c64a9c",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "DISCOVERY",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2015-11-27",
+    "start": "2015-11-27"
+   },
+   "status": "COMPLETE",
+   "record_count": 16,
+   "quarantine_count": 0,
+   "created_at": "2026-10-07T04:02:06+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-discovery-20151127-20151127-107fc7c64a9c/events.jsonl",
+   "events_sha256": "18d31230491da0236eae6d3fc2c506e3c2a50a106ee4be0676b4f9ce39067b20",
+   "manifest": "datasets/sec-act-discovery-20151127-20151127-107fc7c64a9c/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-discovery-20151127-20151127-46b394a14e19",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "DISCOVERY",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2015-11-27",
+    "start": "2015-11-27"
+   },
+   "status": "COMPLETE",
+   "record_count": 16,
+   "quarantine_count": 0,
+   "created_at": "2026-10-07T03:47:29+00:00",
+   "parser_version": "sec-parser/1",
+   "schema_version": "sec-event/1",
+   "events": "datasets/sec-act-discovery-20151127-20151127-46b394a14e19/events.jsonl",
+   "events_sha256": "a9bea1b02c507e9a89ad0a10daa2c4aeda1cde25ceb7b44eafccd19d97d9cd1a",
+   "manifest": "datasets/sec-act-discovery-20151127-20151127-46b394a14e19/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261006-20261006-a491aa4f8715",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-06",
+    "start": "2026-10-06"
+   },
+   "status": "COMPLETE",
+   "record_count": 21,
+   "quarantine_count": 0,
+   "created_at": "2026-10-07T03:48:07+00:00",
+   "parser_version": "sec-parser/1",
+   "schema_version": "sec-event/1",
+   "events": "datasets/sec-act-forward-20261006-20261006-a491aa4f8715/events.jsonl",
+   "events_sha256": "357fdf94f8831a8e642b97cb31b9998b8887e09faa29dd9c7a319c49079122ed",
+   "manifest": "datasets/sec-act-forward-20261006-20261006-a491aa4f8715/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261006-20261006-c8d8b58ddd03",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-06",
+    "start": "2026-10-06"
+   },
+   "status": "COMPLETE",
+   "record_count": 21,
+   "quarantine_count": 0,
+   "created_at": "2026-10-07T04:02:29+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261006-20261006-c8d8b58ddd03/events.jsonl",
+   "events_sha256": "7e42f5e8458f6d56a719c1bee69ee8557ce3b52c56a1d744c2252ac6344e0332",
+   "manifest": "datasets/sec-act-forward-20261006-20261006-c8d8b58ddd03/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261007-20261007-c3b12376b3f9",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-07",
+    "start": "2026-10-07"
+   },
+   "status": "COMPLETE",
+   "record_count": 24,
+   "quarantine_count": 0,
+   "created_at": "2026-10-09T02:28:57+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261007-20261007-c3b12376b3f9/events.jsonl",
+   "events_sha256": "2e97194a8aea7e09c52b5597139b6a981ef0148e996ba432f2369dba673d0926",
+   "manifest": "datasets/sec-act-forward-20261007-20261007-c3b12376b3f9/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261008-20261008-fdda34e9ab0d",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-08",
+    "start": "2026-10-08"
+   },
+   "status": "COMPLETE",
+   "record_count": 22,
+   "quarantine_count": 0,
+   "created_at": "2026-10-09T02:29:02+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261008-20261008-fdda34e9ab0d/events.jsonl",
+   "events_sha256": "e13c963b19e7d9856b4c5e953f836ecda0dba1c2b95cd8f0c0bb56f7191d1d7b",
+   "manifest": "datasets/sec-act-forward-20261008-20261008-fdda34e9ab0d/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261009-20261009-16894899c74e",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-09",
+    "start": "2026-10-09"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-09T21:25:33+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261009-20261009-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-act-forward-20261009-20261009-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261009-20261009-b1ada197a8ed",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-09",
+    "start": "2026-10-09"
+   },
+   "status": "COMPLETE",
+   "record_count": 11,
+   "quarantine_count": 0,
+   "created_at": "2026-10-12T15:34:06+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261009-20261009-b1ada197a8ed/events.jsonl",
+   "events_sha256": "0e2907c070aa130d93bd45ae192e858e6392c2d19741a5f0d3292f9e38bbab10",
+   "manifest": "datasets/sec-act-forward-20261009-20261009-b1ada197a8ed/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261013-20261013-16894899c74e",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-13",
+    "start": "2026-10-13"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-13T18:16:22+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261013-20261013-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-act-forward-20261013-20261013-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261013-20261013-ca7f2b65eadf",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-13",
+    "start": "2026-10-13"
+   },
+   "status": "COMPLETE",
+   "record_count": 22,
+   "quarantine_count": 0,
+   "created_at": "2026-10-14T04:56:18+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261013-20261013-ca7f2b65eadf/events.jsonl",
+   "events_sha256": "d5c5d814bf738a88d54de566f827cd04bc000af31cb4241098f1596484dedc93",
+   "manifest": "datasets/sec-act-forward-20261013-20261013-ca7f2b65eadf/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261014-20261014-16894899c74e",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-14",
+    "start": "2026-10-14"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-14T04:56:19+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261014-20261014-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-act-forward-20261014-20261014-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261014-20261014-aed8e7dbc213",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-14",
+    "start": "2026-10-14"
+   },
+   "status": "COMPLETE",
+   "record_count": 19,
+   "quarantine_count": 0,
+   "created_at": "2026-10-16T02:11:39+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261014-20261014-aed8e7dbc213/events.jsonl",
+   "events_sha256": "374c6e54b29dd5621abae1b2510b48f4ea260876b3e4b75d8021a32b2073d443",
+   "manifest": "datasets/sec-act-forward-20261014-20261014-aed8e7dbc213/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261015-20261015-16894899c74e",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-15",
+    "start": "2026-10-15"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-16T02:11:39+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261015-20261015-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-act-forward-20261015-20261015-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261015-20261015-51e4b2ef3e25",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-15",
+    "start": "2026-10-15"
+   },
+   "status": "COMPLETE",
+   "record_count": 18,
+   "quarantine_count": 0,
+   "created_at": "2026-10-16T02:23:55+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261015-20261015-51e4b2ef3e25/events.jsonl",
+   "events_sha256": "f592e09fee479803319f0ac5aca82061c2422d060832869a0a0fade9c323664b",
+   "manifest": "datasets/sec-act-forward-20261015-20261015-51e4b2ef3e25/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261016-20261016-16894899c74e",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-16",
+    "start": "2026-10-16"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-16T04:38:30+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261016-20261016-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-act-forward-20261016-20261016-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261016-20261016-b523febc373c",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-16",
+    "start": "2026-10-16"
+   },
+   "status": "COMPLETE",
+   "record_count": 26,
+   "quarantine_count": 0,
+   "created_at": "2026-10-17T16:31:18+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261016-20261016-b523febc373c/events.jsonl",
+   "events_sha256": "9a146910b63ce3af0b77d264c635a9912af14c12932c772d8bc7f67b1d8a6f01",
+   "manifest": "datasets/sec-act-forward-20261016-20261016-b523febc373c/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261019-20261019-16894899c74e",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-19",
+    "start": "2026-10-19"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-20T01:01:46+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261019-20261019-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-act-forward-20261019-20261019-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261019-20261019-bffdcecc6fa5",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-19",
+    "start": "2026-10-19"
+   },
+   "status": "COMPLETE",
+   "record_count": 13,
+   "quarantine_count": 0,
+   "created_at": "2026-10-21T20:14:53+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261019-20261019-bffdcecc6fa5/events.jsonl",
+   "events_sha256": "96b5d9f0e1b78e921daa157edc1bce8b13dcbfdd57b23f35dcdd1565d13e7292",
+   "manifest": "datasets/sec-act-forward-20261019-20261019-bffdcecc6fa5/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261020-20261020-e3181beaab58",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-20",
+    "start": "2026-10-20"
+   },
+   "status": "COMPLETE",
+   "record_count": 16,
+   "quarantine_count": 0,
+   "created_at": "2026-10-21T20:14:57+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261020-20261020-e3181beaab58/events.jsonl",
+   "events_sha256": "7080e69a6e8af84873efbea60bb5fc657fdde8010416eb20cff3fe386e0560a9",
+   "manifest": "datasets/sec-act-forward-20261020-20261020-e3181beaab58/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261021-20261021-16894899c74e",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-21",
+    "start": "2026-10-21"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-21T20:14:58+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261021-20261021-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-act-forward-20261021-20261021-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261021-20261021-df574ef91a22",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-21",
+    "start": "2026-10-21"
+   },
+   "status": "COMPLETE",
+   "record_count": 11,
+   "quarantine_count": 0,
+   "created_at": "2026-10-24T03:01:18+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261021-20261021-df574ef91a22/events.jsonl",
+   "events_sha256": "ec01898a3aba7a91227eb880028982213a13651699f7f689bbdeafac12908e66",
+   "manifest": "datasets/sec-act-forward-20261021-20261021-df574ef91a22/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261022-20261022-c43a1585595c",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-22",
+    "start": "2026-10-22"
+   },
+   "status": "COMPLETE",
+   "record_count": 16,
+   "quarantine_count": 0,
+   "created_at": "2026-10-24T03:01:24+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261022-20261022-c43a1585595c/events.jsonl",
+   "events_sha256": "271495a9ee343bea4d26ef41371f82c4659755b48dd221d2e1c26cecdd6f0471",
+   "manifest": "datasets/sec-act-forward-20261022-20261022-c43a1585595c/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261023-20261023-9c16b52969c8",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-23",
+    "start": "2026-10-23"
+   },
+   "status": "COMPLETE",
+   "record_count": 13,
+   "quarantine_count": 0,
+   "created_at": "2026-10-24T03:01:29+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261023-20261023-9c16b52969c8/events.jsonl",
+   "events_sha256": "fa24bede66d52354b99681d3799bc1dd452767f267a3a304b9b8c1388701af36",
+   "manifest": "datasets/sec-act-forward-20261023-20261023-9c16b52969c8/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261026-20261026-2110c5f0c634",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-26",
+    "start": "2026-10-26"
+   },
+   "status": "COMPLETE",
+   "record_count": 19,
+   "quarantine_count": 0,
+   "created_at": "2026-10-30T04:20:22+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261026-20261026-2110c5f0c634/events.jsonl",
+   "events_sha256": "2d082df4e1f71834992c6ac30c17e2ecaffa254670a8c4ba8b66245044d7a40e",
+   "manifest": "datasets/sec-act-forward-20261026-20261026-2110c5f0c634/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261027-20261027-8362124fdfd8",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-27",
+    "start": "2026-10-27"
+   },
+   "status": "COMPLETE",
+   "record_count": 16,
+   "quarantine_count": 0,
+   "created_at": "2026-10-30T04:20:26+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261027-20261027-8362124fdfd8/events.jsonl",
+   "events_sha256": "d90b76a83957484e970f8a7a827c733eb98b5c087031279db27dfbfe079e99ee",
+   "manifest": "datasets/sec-act-forward-20261027-20261027-8362124fdfd8/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261028-20261028-b17d92ef4a63",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-28",
+    "start": "2026-10-28"
+   },
+   "status": "COMPLETE",
+   "record_count": 22,
+   "quarantine_count": 0,
+   "created_at": "2026-10-30T04:20:31+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261028-20261028-b17d92ef4a63/events.jsonl",
+   "events_sha256": "abf1e1a4678fcbb2c6281bd0e2c58e460142ac1a8c33a85c09bcf61017b7a0a8",
+   "manifest": "datasets/sec-act-forward-20261028-20261028-b17d92ef4a63/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261029-20261029-f6057d4514e0",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-29",
+    "start": "2026-10-29"
+   },
+   "status": "COMPLETE",
+   "record_count": 16,
+   "quarantine_count": 0,
+   "created_at": "2026-10-30T04:20:35+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261029-20261029-f6057d4514e0/events.jsonl",
+   "events_sha256": "00f601d8c2666a3fc1c1312e61ca320cb5a604e480e7eb5a520cbe49958e7353",
+   "manifest": "datasets/sec-act-forward-20261029-20261029-f6057d4514e0/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261030-20261030-16894899c74e",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-30",
+    "start": "2026-10-30"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-30T04:20:35+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261030-20261030-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-act-forward-20261030-20261030-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261030-20261030-c697c370522c",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-30",
+    "start": "2026-10-30"
+   },
+   "status": "COMPLETE",
+   "record_count": 16,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T05:27:29+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261030-20261030-c697c370522c/events.jsonl",
+   "events_sha256": "194379df4a5f368ba71eca813a06cf7fc665c159b16ebb52173bf66b77647241",
+   "manifest": "datasets/sec-act-forward-20261030-20261030-c697c370522c/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261102-20261102-e6fbb2775231",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-02",
+    "start": "2026-11-02"
+   },
+   "status": "COMPLETE",
+   "record_count": 20,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T05:27:38+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261102-20261102-e6fbb2775231/events.jsonl",
+   "events_sha256": "13e3dfd7d64e7f21100e85ba506e56960aec2935f5c604ed06391e485432b25a",
+   "manifest": "datasets/sec-act-forward-20261102-20261102-e6fbb2775231/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261103-20261103-e9f4c9cf709d",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-03",
+    "start": "2026-11-03"
+   },
+   "status": "COMPLETE",
+   "record_count": 22,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T05:27:45+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261103-20261103-e9f4c9cf709d/events.jsonl",
+   "events_sha256": "9fcc4cda7d8ee1e64dc073c01ef9aab3957f04fbbe62c34946d803d6ddd5dfba",
+   "manifest": "datasets/sec-act-forward-20261103-20261103-e9f4c9cf709d/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261104-20261104-2424718ae588",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-04",
+    "start": "2026-11-04"
+   },
+   "status": "COMPLETE",
+   "record_count": 19,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T05:27:50+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261104-20261104-2424718ae588/events.jsonl",
+   "events_sha256": "935c6182ae79cca25be68b7290f6d6662890f33fbf9a36d5fb989d49f78c215d",
+   "manifest": "datasets/sec-act-forward-20261104-20261104-2424718ae588/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261105-20261105-d790d12ae27d",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-05",
+    "start": "2026-11-05"
+   },
+   "status": "COMPLETE",
+   "record_count": 15,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T05:27:55+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261105-20261105-d790d12ae27d/events.jsonl",
+   "events_sha256": "97d52035c533136ff6bb247f95314b267b4705affdfc5b073660aecedab21808",
+   "manifest": "datasets/sec-act-forward-20261105-20261105-d790d12ae27d/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261106-20261106-1ac3b0e567d4",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-06",
+    "start": "2026-11-06"
+   },
+   "status": "COMPLETE",
+   "record_count": 40,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T05:28:04+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261106-20261106-1ac3b0e567d4/events.jsonl",
+   "events_sha256": "ee951512dcf48bf17d10a0ea979ad2fea222773b1bb187d4ddf163d908f54bbb",
+   "manifest": "datasets/sec-act-forward-20261106-20261106-1ac3b0e567d4/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261109-20261109-16894899c74e",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-09",
+    "start": "2026-11-09"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T05:28:04+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261109-20261109-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-act-forward-20261109-20261109-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261109-20261109-1b17d207ee5f",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-09",
+    "start": "2026-11-09"
+   },
+   "status": "COMPLETE",
+   "record_count": 40,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T03:59:47+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261109-20261109-1b17d207ee5f/events.jsonl",
+   "events_sha256": "9646f2b01392d7ef31b68b3af6b2c920fdcd47abba3711774299d271ba084829",
+   "manifest": "datasets/sec-act-forward-20261109-20261109-1b17d207ee5f/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261110-20261110-dbd72e9f3bdf",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-10",
+    "start": "2026-11-10"
+   },
+   "status": "COMPLETE",
+   "record_count": 27,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T04:00:07+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261110-20261110-dbd72e9f3bdf/events.jsonl",
+   "events_sha256": "07fedfe901feafdb816cc076e2dd708d9dd9cb4a5341cfdc0c2e5eee7ddab1be",
+   "manifest": "datasets/sec-act-forward-20261110-20261110-dbd72e9f3bdf/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261112-20261112-23e13f07ce6c",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-12",
+    "start": "2026-11-12"
+   },
+   "status": "COMPLETE",
+   "record_count": 34,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T04:00:43+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261112-20261112-23e13f07ce6c/events.jsonl",
+   "events_sha256": "c9f67e091f86c82c7cdfbd961fa7a74b60217a629a0d22fb07032f9dc4778fef",
+   "manifest": "datasets/sec-act-forward-20261112-20261112-23e13f07ce6c/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261113-20261113-95e1ba6d861d",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-13",
+    "start": "2026-11-13"
+   },
+   "status": "COMPLETE",
+   "record_count": 26,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T04:01:14+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261113-20261113-95e1ba6d861d/events.jsonl",
+   "events_sha256": "00e04e165d0136b7b92492c91299414f216875387d32cd4847796b9251b49718",
+   "manifest": "datasets/sec-act-forward-20261113-20261113-95e1ba6d861d/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261116-20261116-88912b69fde7",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-16",
+    "start": "2026-11-16"
+   },
+   "status": "COMPLETE",
+   "record_count": 23,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T04:01:32+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261116-20261116-88912b69fde7/events.jsonl",
+   "events_sha256": "40b8c6d5f7e7c5396cbd26345dab72a0d351fb4bd7531f98904f4840ce9bafa8",
+   "manifest": "datasets/sec-act-forward-20261116-20261116-88912b69fde7/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261117-20261117-944c7568769f",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-17",
+    "start": "2026-11-17"
+   },
+   "status": "COMPLETE",
+   "record_count": 28,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T04:01:39+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261117-20261117-944c7568769f/events.jsonl",
+   "events_sha256": "08e9c4ec553a0bcc4ed98ca493f4ca7cecabed1f4ffdfc09642b1971daa359c2",
+   "manifest": "datasets/sec-act-forward-20261117-20261117-944c7568769f/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261118-20261118-f7ab4368d0aa",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-18",
+    "start": "2026-11-18"
+   },
+   "status": "COMPLETE",
+   "record_count": 25,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T04:01:47+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261118-20261118-f7ab4368d0aa/events.jsonl",
+   "events_sha256": "4a2713df3f2257659f692960231cd8ea0c201544e7f20db1b6e42ac277815ca1",
+   "manifest": "datasets/sec-act-forward-20261118-20261118-f7ab4368d0aa/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261119-20261119-c717933eb288",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-19",
+    "start": "2026-11-19"
+   },
+   "status": "COMPLETE",
+   "record_count": 12,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T04:01:51+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261119-20261119-c717933eb288/events.jsonl",
+   "events_sha256": "70fe3b139d9c37f7c97613e71ccc871d8ba1bba11ccf0bdef4cb59d33b58c45f",
+   "manifest": "datasets/sec-act-forward-20261119-20261119-c717933eb288/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261120-20261120-20be12e8467a",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-20",
+    "start": "2026-11-20"
+   },
+   "status": "COMPLETE",
+   "record_count": 31,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T04:01:58+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261120-20261120-20be12e8467a/events.jsonl",
+   "events_sha256": "aaa76cd2482a3951001ac1b0d07b4ddb28369f4369fff95589ba04339e6b6f14",
+   "manifest": "datasets/sec-act-forward-20261120-20261120-20be12e8467a/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261123-20261123-098294efbc64",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-23",
+    "start": "2026-11-23"
+   },
+   "status": "COMPLETE",
+   "record_count": 32,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T04:02:08+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261123-20261123-098294efbc64/events.jsonl",
+   "events_sha256": "26e693d117fadde8c635f9c6880329ec2e0b0d9af2e031b471aa7b94ed489793",
+   "manifest": "datasets/sec-act-forward-20261123-20261123-098294efbc64/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261124-20261124-03c281e694a0",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-24",
+    "start": "2026-11-24"
+   },
+   "status": "COMPLETE",
+   "record_count": 26,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:05:05+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261124-20261124-03c281e694a0/events.jsonl",
+   "events_sha256": "03d8aece0b50c3d387caf79f0159bbbde209f6bfd1be0764ad0de13fabf57905",
+   "manifest": "datasets/sec-act-forward-20261124-20261124-03c281e694a0/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261125-20261125-16894899c74e",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-25",
+    "start": "2026-11-25"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:05:06+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261125-20261125-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-act-forward-20261125-20261125-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-act-forward-20261125-20261125-5fc25e7fd134",
+   "source": "sec",
+   "family": "ACT",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-25",
+    "start": "2026-11-25"
+   },
+   "status": "COMPLETE",
+   "record_count": 32,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T04:37:57+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-act-forward-20261125-20261125-5fc25e7fd134/events.jsonl",
+   "events_sha256": "cc22fce51fd3a1c40385a9aa340f62033a5de5f21c0f77101ecfb01e7998aaaa",
+   "manifest": "datasets/sec-act-forward-20261125-20261125-5fc25e7fd134/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261006-20261006-c6e4309815a4",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-06",
+    "start": "2026-10-06"
+   },
+   "status": "COMPLETE",
+   "record_count": 85,
+   "quarantine_count": 0,
+   "created_at": "2026-10-09T22:46:08+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261006-20261006-c6e4309815a4/events.jsonl",
+   "events_sha256": "706a799a76eb7c4d6db1648f0142a7c1143663cf79ca2c552cdeac8e4d173244",
+   "manifest": "datasets/sec-f144-forward-20261006-20261006-c6e4309815a4/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261007-20261007-fedd7d9230f0",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-07",
+    "start": "2026-10-07"
+   },
+   "status": "COMPLETE",
+   "record_count": 39,
+   "quarantine_count": 0,
+   "created_at": "2026-10-09T22:46:16+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261007-20261007-fedd7d9230f0/events.jsonl",
+   "events_sha256": "0e72750baa0b8aae61bc13c1fe2d58b8903951a10aaceed6288e9167cf61da73",
+   "manifest": "datasets/sec-f144-forward-20261007-20261007-fedd7d9230f0/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261008-20261008-9eb0dc7e2154",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-08",
+    "start": "2026-10-08"
+   },
+   "status": "COMPLETE",
+   "record_count": 40,
+   "quarantine_count": 0,
+   "created_at": "2026-10-09T22:46:25+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261008-20261008-9eb0dc7e2154/events.jsonl",
+   "events_sha256": "483fd9fc485858842a2df8f6c19f2b9111f6d9d498f383e3035daf928d9f378a",
+   "manifest": "datasets/sec-f144-forward-20261008-20261008-9eb0dc7e2154/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261009-20261009-16894899c74e",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-09",
+    "start": "2026-10-09"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-09T22:46:25+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261009-20261009-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-f144-forward-20261009-20261009-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261009-20261009-b1f59c841e8d",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-09",
+    "start": "2026-10-09"
+   },
+   "status": "COMPLETE",
+   "record_count": 52,
+   "quarantine_count": 0,
+   "created_at": "2026-10-12T15:35:05+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261009-20261009-b1f59c841e8d/events.jsonl",
+   "events_sha256": "ffeb3ef2fcfbde0daf421d1aeca93047c42ea15309d2c5777113bd77103de75f",
+   "manifest": "datasets/sec-f144-forward-20261009-20261009-b1f59c841e8d/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261013-20261013-16894899c74e",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-13",
+    "start": "2026-10-13"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-13T18:16:23+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261013-20261013-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-f144-forward-20261013-20261013-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261013-20261013-8d80020eb555",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-13",
+    "start": "2026-10-13"
+   },
+   "status": "COMPLETE",
+   "record_count": 116,
+   "quarantine_count": 0,
+   "created_at": "2026-10-14T04:57:54+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261013-20261013-8d80020eb555/events.jsonl",
+   "events_sha256": "6c0f6a68c621a262b8756f97dc2f65db1e79b494bfdcc20d80de4c7660ae620e",
+   "manifest": "datasets/sec-f144-forward-20261013-20261013-8d80020eb555/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261014-20261014-16894899c74e",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-14",
+    "start": "2026-10-14"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-14T04:57:55+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261014-20261014-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-f144-forward-20261014-20261014-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261014-20261014-261135041c31",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-14",
+    "start": "2026-10-14"
+   },
+   "status": "COMPLETE",
+   "record_count": 52,
+   "quarantine_count": 0,
+   "created_at": "2026-10-16T02:12:47+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261014-20261014-261135041c31/events.jsonl",
+   "events_sha256": "7025879e5a4d0046d560fa6963df3e8f3df3ede2aecabd1472bfd3cfa9bf8176",
+   "manifest": "datasets/sec-f144-forward-20261014-20261014-261135041c31/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261015-20261015-0a88f8fff0cb",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-15",
+    "start": "2026-10-15"
+   },
+   "status": "COMPLETE",
+   "record_count": 122,
+   "quarantine_count": 0,
+   "created_at": "2026-10-16T02:25:11+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261015-20261015-0a88f8fff0cb/events.jsonl",
+   "events_sha256": "f165b3fac5a1ad1d4807ad8452e1f16e8d1c4c856f8f828148054b402c094746",
+   "manifest": "datasets/sec-f144-forward-20261015-20261015-0a88f8fff0cb/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261015-20261015-16894899c74e",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-15",
+    "start": "2026-10-15"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-16T02:12:47+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261015-20261015-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-f144-forward-20261015-20261015-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261016-20261016-16894899c74e",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-16",
+    "start": "2026-10-16"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-16T04:38:31+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261016-20261016-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-f144-forward-20261016-20261016-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261016-20261016-6d6d1ac40c0b",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-16",
+    "start": "2026-10-16"
+   },
+   "status": "COMPLETE",
+   "record_count": 43,
+   "quarantine_count": 0,
+   "created_at": "2026-10-17T16:32:16+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261016-20261016-6d6d1ac40c0b/events.jsonl",
+   "events_sha256": "6c3d15411cc5c5c6f8f131019e537b26ceeb19427b1d8d46f628e257e848291b",
+   "manifest": "datasets/sec-f144-forward-20261016-20261016-6d6d1ac40c0b/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261019-20261019-16894899c74e",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-19",
+    "start": "2026-10-19"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-20T01:01:47+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261019-20261019-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-f144-forward-20261019-20261019-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261019-20261019-65df3b68220e",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-19",
+    "start": "2026-10-19"
+   },
+   "status": "COMPLETE",
+   "record_count": 47,
+   "quarantine_count": 0,
+   "created_at": "2026-10-21T20:17:50+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261019-20261019-65df3b68220e/events.jsonl",
+   "events_sha256": "e642d9740067e876b0f8774e8853b588d3da4642114650ba2b951f6a567ee570",
+   "manifest": "datasets/sec-f144-forward-20261019-20261019-65df3b68220e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261020-20261020-4d1d78bd2157",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-20",
+    "start": "2026-10-20"
+   },
+   "status": "COMPLETE",
+   "record_count": 52,
+   "quarantine_count": 0,
+   "created_at": "2026-10-21T20:18:06+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261020-20261020-4d1d78bd2157/events.jsonl",
+   "events_sha256": "0775571ad5e954f6f8f74312d7037037ffa58bf5bed3f43c59d5820cca2a9126",
+   "manifest": "datasets/sec-f144-forward-20261020-20261020-4d1d78bd2157/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261021-20261021-094478a929e9",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-21",
+    "start": "2026-10-21"
+   },
+   "status": "COMPLETE",
+   "record_count": 46,
+   "quarantine_count": 0,
+   "created_at": "2026-10-24T03:04:13+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261021-20261021-094478a929e9/events.jsonl",
+   "events_sha256": "eec741c6b65e900f58653d21308bc04f7456f3ca4c4257f2b4794805103d0938",
+   "manifest": "datasets/sec-f144-forward-20261021-20261021-094478a929e9/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261021-20261021-16894899c74e",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-21",
+    "start": "2026-10-21"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-21T20:18:06+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261021-20261021-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-f144-forward-20261021-20261021-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261022-20261022-dd5b6db9a57f",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-22",
+    "start": "2026-10-22"
+   },
+   "status": "COMPLETE",
+   "record_count": 49,
+   "quarantine_count": 0,
+   "created_at": "2026-10-24T03:04:23+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261022-20261022-dd5b6db9a57f/events.jsonl",
+   "events_sha256": "de5d97a44c56fa89f05cc9521c4a4b747d0210b64154d02237f866cef26b9e25",
+   "manifest": "datasets/sec-f144-forward-20261022-20261022-dd5b6db9a57f/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261023-20261023-38bcc8de4f35",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-23",
+    "start": "2026-10-23"
+   },
+   "status": "COMPLETE",
+   "record_count": 62,
+   "quarantine_count": 0,
+   "created_at": "2026-10-24T03:04:37+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261023-20261023-38bcc8de4f35/events.jsonl",
+   "events_sha256": "9d7f16eeb99362207e8d096ef0fa0c2651c78fa425e5aad4510b402754f660c6",
+   "manifest": "datasets/sec-f144-forward-20261023-20261023-38bcc8de4f35/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261026-20261026-45caadb79535",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-26",
+    "start": "2026-10-26"
+   },
+   "status": "COMPLETE",
+   "record_count": 75,
+   "quarantine_count": 0,
+   "created_at": "2026-10-30T04:23:56+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261026-20261026-45caadb79535/events.jsonl",
+   "events_sha256": "aac1c05cb8cb9303f2a18e922e862c9221755d9bc82dd52101d69e26e8117dae",
+   "manifest": "datasets/sec-f144-forward-20261026-20261026-45caadb79535/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261027-20261027-f41fcd2beeb4",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-27",
+    "start": "2026-10-27"
+   },
+   "status": "COMPLETE",
+   "record_count": 71,
+   "quarantine_count": 0,
+   "created_at": "2026-10-30T04:24:12+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261027-20261027-f41fcd2beeb4/events.jsonl",
+   "events_sha256": "f8c0e01fdd24aa664fdbfc3b6736d9ef49f8deb09452152988e4c2d14b8472b6",
+   "manifest": "datasets/sec-f144-forward-20261027-20261027-f41fcd2beeb4/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261028-20261028-e409746a14b0",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-28",
+    "start": "2026-10-28"
+   },
+   "status": "COMPLETE",
+   "record_count": 54,
+   "quarantine_count": 0,
+   "created_at": "2026-10-30T04:24:24+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261028-20261028-e409746a14b0/events.jsonl",
+   "events_sha256": "71d3fdefda5972f215f05f9a62b02d93c2eb855d62b94073113527cbf11481a8",
+   "manifest": "datasets/sec-f144-forward-20261028-20261028-e409746a14b0/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261029-20261029-36e52d9f0e98",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-29",
+    "start": "2026-10-29"
+   },
+   "status": "COMPLETE",
+   "record_count": 100,
+   "quarantine_count": 0,
+   "created_at": "2026-10-30T04:24:45+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261029-20261029-36e52d9f0e98/events.jsonl",
+   "events_sha256": "ce88375f4f479849f7c85fbecc11df93055c70610f5947cc7b22f0731fbfc742",
+   "manifest": "datasets/sec-f144-forward-20261029-20261029-36e52d9f0e98/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261030-20261030-16894899c74e",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-30",
+    "start": "2026-10-30"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-30T04:24:46+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261030-20261030-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-f144-forward-20261030-20261030-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261030-20261030-83941131218d",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-30",
+    "start": "2026-10-30"
+   },
+   "status": "COMPLETE",
+   "record_count": 97,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T05:39:04+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261030-20261030-83941131218d/events.jsonl",
+   "events_sha256": "7ec004e6b5b854e148efe8fc46e60974d45c62c7fa16d87237037c4edfcef8cc",
+   "manifest": "datasets/sec-f144-forward-20261030-20261030-83941131218d/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261102-20261102-d01b44afc392",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-02",
+    "start": "2026-11-02"
+   },
+   "status": "COMPLETE",
+   "record_count": 272,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T05:42:48+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261102-20261102-d01b44afc392/events.jsonl",
+   "events_sha256": "311da9080099584f03a43457a8fa9d8e2670e1751e2d502bae0490532da3848c",
+   "manifest": "datasets/sec-f144-forward-20261102-20261102-d01b44afc392/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261103-20261103-bac1ca74719e",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-03",
+    "start": "2026-11-03"
+   },
+   "status": "COMPLETE",
+   "record_count": 142,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T05:45:06+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261103-20261103-bac1ca74719e/events.jsonl",
+   "events_sha256": "9bb819c10abdb644ccd2e10ad54b0383a6c65ed496888f4e581f3c0cf097a96f",
+   "manifest": "datasets/sec-f144-forward-20261103-20261103-bac1ca74719e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261104-20261104-8c790a017643",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-04",
+    "start": "2026-11-04"
+   },
+   "status": "COMPLETE",
+   "record_count": 190,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T05:48:11+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261104-20261104-8c790a017643/events.jsonl",
+   "events_sha256": "8279423f73685c773663dcde1aed84f218a9c3311ec9d2865072b1fa9cf4fe5f",
+   "manifest": "datasets/sec-f144-forward-20261104-20261104-8c790a017643/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261105-20261105-68d2af7260e3",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-05",
+    "start": "2026-11-05"
+   },
+   "status": "COMPLETE",
+   "record_count": 148,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T05:50:15+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261105-20261105-68d2af7260e3/events.jsonl",
+   "events_sha256": "7942c5666b0c9dfc8562114643ae3919494c5c44f48ce3acd9b1196eb9380e0d",
+   "manifest": "datasets/sec-f144-forward-20261105-20261105-68d2af7260e3/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261106-20261106-17306982ba47",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-06",
+    "start": "2026-11-06"
+   },
+   "status": "COMPLETE",
+   "record_count": 127,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T05:52:06+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261106-20261106-17306982ba47/events.jsonl",
+   "events_sha256": "7ce42f6c3efe25712761b7abbee264ea21fd8bb0b3fa0fab38ba7a3deb60ca6e",
+   "manifest": "datasets/sec-f144-forward-20261106-20261106-17306982ba47/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261109-20261109-0d5377373bd9",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-09",
+    "start": "2026-11-09"
+   },
+   "status": "COMPLETE",
+   "record_count": 217,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:30:23+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261109-20261109-0d5377373bd9/events.jsonl",
+   "events_sha256": "2f2003e37c0bc64bb8719a9c5f736eeb9467e965346a5e7ab33362ef1580f3d5",
+   "manifest": "datasets/sec-f144-forward-20261109-20261109-0d5377373bd9/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261109-20261109-16894899c74e",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-09",
+    "start": "2026-11-09"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T05:52:06+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261109-20261109-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-f144-forward-20261109-20261109-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261110-20261110-b1003410144c",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-10",
+    "start": "2026-11-10"
+   },
+   "status": "COMPLETE",
+   "record_count": 202,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:31:17+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261110-20261110-b1003410144c/events.jsonl",
+   "events_sha256": "72e56a41e438af10260db2f5e4bd69291fde22d01d13332b47f89f1f5a1c3e12",
+   "manifest": "datasets/sec-f144-forward-20261110-20261110-b1003410144c/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261112-20261112-e0bb0eb39bc1",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-12",
+    "start": "2026-11-12"
+   },
+   "status": "COMPLETE",
+   "record_count": 240,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:32:12+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261112-20261112-e0bb0eb39bc1/events.jsonl",
+   "events_sha256": "db310a5d5540d269eb1740faf043481aedfe17d2a810fa78ba0318e8a17408df",
+   "manifest": "datasets/sec-f144-forward-20261112-20261112-e0bb0eb39bc1/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261113-20261113-314c5816c370",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-13",
+    "start": "2026-11-13"
+   },
+   "status": "COMPLETE",
+   "record_count": 127,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:33:01+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261113-20261113-314c5816c370/events.jsonl",
+   "events_sha256": "026c9d05333fca084b0343428e9d4ca1f0f78db36602cb04020b8ceb8fb121d1",
+   "manifest": "datasets/sec-f144-forward-20261113-20261113-314c5816c370/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261116-20261116-0cfe1edfd227",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-16",
+    "start": "2026-11-16"
+   },
+   "status": "COMPLETE",
+   "record_count": 248,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:34:03+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261116-20261116-0cfe1edfd227/events.jsonl",
+   "events_sha256": "a5284072d8b9dd24d665f86f37f617302a2c74cc049470ed6a9d157c633dc68a",
+   "manifest": "datasets/sec-f144-forward-20261116-20261116-0cfe1edfd227/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261117-20261117-3f1bbb2a6ef2",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-17",
+    "start": "2026-11-17"
+   },
+   "status": "COMPLETE",
+   "record_count": 184,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:34:43+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261117-20261117-3f1bbb2a6ef2/events.jsonl",
+   "events_sha256": "f07e13d0736027e9da6f1379db5f2c461487ba2be6cd75e8fed0227187933ad2",
+   "manifest": "datasets/sec-f144-forward-20261117-20261117-3f1bbb2a6ef2/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261118-20261118-b38cc5ea13a1",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-18",
+    "start": "2026-11-18"
+   },
+   "status": "COMPLETE",
+   "record_count": 154,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:35:15+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261118-20261118-b38cc5ea13a1/events.jsonl",
+   "events_sha256": "8af1217d7aa7713d604ecc1df4bf421add0a33dc356a5cf01fa3ef043739f47e",
+   "manifest": "datasets/sec-f144-forward-20261118-20261118-b38cc5ea13a1/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261119-20261119-37bcd625baca",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-19",
+    "start": "2026-11-19"
+   },
+   "status": "COMPLETE",
+   "record_count": 98,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:35:38+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261119-20261119-37bcd625baca/events.jsonl",
+   "events_sha256": "83169f814e676e528ed3ece433d42aacb0808b3a3d4909074caf815a15e8249c",
+   "manifest": "datasets/sec-f144-forward-20261119-20261119-37bcd625baca/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261120-20261120-f515887384df",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-20",
+    "start": "2026-11-20"
+   },
+   "status": "COMPLETE",
+   "record_count": 115,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:36:03+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261120-20261120-f515887384df/events.jsonl",
+   "events_sha256": "2feb749a05f3f06a3c1474798143f8f160dffd1bc6645a04d1da1bf7da73a20b",
+   "manifest": "datasets/sec-f144-forward-20261120-20261120-f515887384df/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261123-20261123-32e1b9d87371",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-23",
+    "start": "2026-11-23"
+   },
+   "status": "COMPLETE",
+   "record_count": 152,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:36:39+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261123-20261123-32e1b9d87371/events.jsonl",
+   "events_sha256": "f16f6c4f22d75a1fb6a6441deeee0fcc0dd998487af3be196f0812339d05024b",
+   "manifest": "datasets/sec-f144-forward-20261123-20261123-32e1b9d87371/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261124-20261124-01418cd6ad9a",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-24",
+    "start": "2026-11-24"
+   },
+   "status": "COMPLETE",
+   "record_count": 162,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:37:14+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261124-20261124-01418cd6ad9a/events.jsonl",
+   "events_sha256": "3f1d43851a1c2b19f4f7d5b6d09e763834718f3c5d3698084026a4063169902f",
+   "manifest": "datasets/sec-f144-forward-20261124-20261124-01418cd6ad9a/manifest.json"
+  },
+  {
+   "dataset_id": "sec-f144-forward-20261125-20261125-e81f18f7ba24",
+   "source": "sec",
+   "family": "F144",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-25",
+    "start": "2026-11-25"
+   },
+   "status": "COMPLETE",
+   "record_count": 126,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:37:41+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-f144-forward-20261125-20261125-e81f18f7ba24/events.jsonl",
+   "events_sha256": "dd244d87a77b493120fe548dc89d8bf8d83423a326bb751423e60e1a8fdd06e4",
+   "manifest": "datasets/sec-f144-forward-20261125-20261125-e81f18f7ba24/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-discovery-20151127-20151127-e836e431d9a6",
+   "source": "sec",
+   "family": "INS",
+   "environment": "DISCOVERY",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2015-11-27",
+    "start": "2015-11-27"
+   },
+   "status": "COMPLETE",
+   "record_count": 178,
+   "quarantine_count": 0,
+   "created_at": "2026-10-07T03:51:31+00:00",
+   "parser_version": "sec-parser/1",
+   "schema_version": "sec-event/1",
+   "events": "datasets/sec-ins-discovery-20151127-20151127-e836e431d9a6/events.jsonl",
+   "events_sha256": "7e15d9c0a7b682984a4d9fcb586f697200127b2ea1ac6eda038a5ddede5f1905",
+   "manifest": "datasets/sec-ins-discovery-20151127-20151127-e836e431d9a6/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-discovery-20151127-20151127-f478b67b6156",
+   "source": "sec",
+   "family": "INS",
+   "environment": "DISCOVERY",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2015-11-27",
+    "start": "2015-11-27"
+   },
+   "status": "COMPLETE",
+   "record_count": 178,
+   "quarantine_count": 0,
+   "created_at": "2026-10-07T04:06:07+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-discovery-20151127-20151127-f478b67b6156/events.jsonl",
+   "events_sha256": "0fe7dd1113bc3450598bbdff205a57a7faad568418cab86fa4fe2d6d2f958b13",
+   "manifest": "datasets/sec-ins-discovery-20151127-20151127-f478b67b6156/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261006-20261006-c548e8d4d25d",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-06",
+    "start": "2026-10-06"
+   },
+   "status": "COMPLETE",
+   "record_count": 414,
+   "quarantine_count": 0,
+   "created_at": "2026-10-07T18:02:23+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261006-20261006-c548e8d4d25d/events.jsonl",
+   "events_sha256": "7fafa7047ebca9a4ce2ec6f3f56fd6c8e682c0881e6deee60be820c61e55db52",
+   "manifest": "datasets/sec-ins-forward-20261006-20261006-c548e8d4d25d/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261007-20261007-f3c08345bbb4",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-07",
+    "start": "2026-10-07"
+   },
+   "status": "COMPLETE",
+   "record_count": 325,
+   "quarantine_count": 0,
+   "created_at": "2026-10-09T02:25:08+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261007-20261007-f3c08345bbb4/events.jsonl",
+   "events_sha256": "5e51940e143328407ab1d38d0dca5153ed6f271da122a625654d88ff4ca1797c",
+   "manifest": "datasets/sec-ins-forward-20261007-20261007-f3c08345bbb4/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261008-20261008-62d182e09ff1",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-08",
+    "start": "2026-10-08"
+   },
+   "status": "COMPLETE",
+   "record_count": 323,
+   "quarantine_count": 0,
+   "created_at": "2026-10-09T02:26:13+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261008-20261008-62d182e09ff1/events.jsonl",
+   "events_sha256": "14020e041963829c2a30996479feb997a12b1794b9c053ddcc484eaf472b287c",
+   "manifest": "datasets/sec-ins-forward-20261008-20261008-62d182e09ff1/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261009-20261009-16894899c74e",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-09",
+    "start": "2026-10-09"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-09T21:25:33+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261009-20261009-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-ins-forward-20261009-20261009-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261009-20261009-e4874f6c18e2",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-09",
+    "start": "2026-10-09"
+   },
+   "status": "COMPLETE",
+   "record_count": 292,
+   "quarantine_count": 0,
+   "created_at": "2026-10-12T15:34:03+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261009-20261009-e4874f6c18e2/events.jsonl",
+   "events_sha256": "f4f783aa5372cdfd52dabeb0bf8ebf0855305bab193fa6f450c13b96d6fdbe4c",
+   "manifest": "datasets/sec-ins-forward-20261009-20261009-e4874f6c18e2/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261013-20261013-16894899c74e",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-13",
+    "start": "2026-10-13"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-13T18:16:22+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261013-20261013-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-ins-forward-20261013-20261013-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261013-20261013-311428319f48",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-13",
+    "start": "2026-10-13"
+   },
+   "status": "COMPLETE",
+   "record_count": 522,
+   "quarantine_count": 0,
+   "created_at": "2026-10-14T04:56:11+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261013-20261013-311428319f48/events.jsonl",
+   "events_sha256": "b9aa462b5a2bc00b0cf164c916b0ce8b5074842b1a66f159947ece1eb78137fa",
+   "manifest": "datasets/sec-ins-forward-20261013-20261013-311428319f48/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261014-20261014-16894899c74e",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-14",
+    "start": "2026-10-14"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-14T04:56:11+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261014-20261014-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-ins-forward-20261014-20261014-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261014-20261014-9c69b5841e98",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-14",
+    "start": "2026-10-14"
+   },
+   "status": "COMPLETE",
+   "record_count": 298,
+   "quarantine_count": 0,
+   "created_at": "2026-10-16T02:11:33+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261014-20261014-9c69b5841e98/events.jsonl",
+   "events_sha256": "80dcc36de34e4909e70be3e4674a0604e707e3ffcb9819fdfda1a815d2bc8f05",
+   "manifest": "datasets/sec-ins-forward-20261014-20261014-9c69b5841e98/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261015-20261015-16894899c74e",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-15",
+    "start": "2026-10-15"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-16T02:11:34+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261015-20261015-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-ins-forward-20261015-20261015-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261015-20261015-d49dff82dd4a",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-15",
+    "start": "2026-10-15"
+   },
+   "status": "COMPLETE",
+   "record_count": 303,
+   "quarantine_count": 0,
+   "created_at": "2026-10-16T02:23:51+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261015-20261015-d49dff82dd4a/events.jsonl",
+   "events_sha256": "580bc78db93103e9dd91937105a63af76e0e1afed4f354906b51dea0bec915aa",
+   "manifest": "datasets/sec-ins-forward-20261015-20261015-d49dff82dd4a/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261016-20261016-16894899c74e",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-16",
+    "start": "2026-10-16"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-16T04:38:29+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261016-20261016-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-ins-forward-20261016-20261016-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261016-20261016-b745728a80f0",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-16",
+    "start": "2026-10-16"
+   },
+   "status": "COMPLETE",
+   "record_count": 455,
+   "quarantine_count": 0,
+   "created_at": "2026-10-17T16:31:12+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261016-20261016-b745728a80f0/events.jsonl",
+   "events_sha256": "52a4e1a27cc1af5f1a3f7e4951711c146e2ffdf6b6f6dde1b547ae64abd423c1",
+   "manifest": "datasets/sec-ins-forward-20261016-20261016-b745728a80f0/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261019-20261019-0112382fd96c",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-19",
+    "start": "2026-10-19"
+   },
+   "status": "COMPLETE",
+   "record_count": 480,
+   "quarantine_count": 0,
+   "created_at": "2026-10-21T20:13:01+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261019-20261019-0112382fd96c/events.jsonl",
+   "events_sha256": "7bdedc4c24d12ccc97f2bc40acd0127fec4b4ff404c46ad0ce480e34dde8c139",
+   "manifest": "datasets/sec-ins-forward-20261019-20261019-0112382fd96c/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261019-20261019-16894899c74e",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-19",
+    "start": "2026-10-19"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-20T01:01:45+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261019-20261019-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-ins-forward-20261019-20261019-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261020-20261020-4f47bf43b247",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-20",
+    "start": "2026-10-20"
+   },
+   "status": "COMPLETE",
+   "record_count": 292,
+   "quarantine_count": 0,
+   "created_at": "2026-10-21T20:14:20+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261020-20261020-4f47bf43b247/events.jsonl",
+   "events_sha256": "4b2affc3ee4e9df67f005dd5411eb43087b9a119a9b456af3da80962eddd40fc",
+   "manifest": "datasets/sec-ins-forward-20261020-20261020-4f47bf43b247/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261021-20261021-16894899c74e",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-21",
+    "start": "2026-10-21"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-21T20:14:30+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261021-20261021-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-ins-forward-20261021-20261021-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261021-20261021-18b91419902e",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-21",
+    "start": "2026-10-21"
+   },
+   "status": "COMPLETE",
+   "record_count": 210,
+   "quarantine_count": 0,
+   "created_at": "2026-10-24T02:59:24+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261021-20261021-18b91419902e/events.jsonl",
+   "events_sha256": "e277d6cf2a98bb5ca84dae29d3e27fa4c009163a25f08582adcac174b95d7ec2",
+   "manifest": "datasets/sec-ins-forward-20261021-20261021-18b91419902e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261022-20261022-fa6638de88ff",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-22",
+    "start": "2026-10-22"
+   },
+   "status": "COMPLETE",
+   "record_count": 246,
+   "quarantine_count": 0,
+   "created_at": "2026-10-24T03:00:18+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261022-20261022-fa6638de88ff/events.jsonl",
+   "events_sha256": "59ba5bf34f59ead2305acde766b540e202f8a928145ce07ced3427d4e851a45e",
+   "manifest": "datasets/sec-ins-forward-20261022-20261022-fa6638de88ff/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261023-20261023-fe501abcd6db",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-23",
+    "start": "2026-10-23"
+   },
+   "status": "COMPLETE",
+   "record_count": 238,
+   "quarantine_count": 0,
+   "created_at": "2026-10-24T03:01:14+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261023-20261023-fe501abcd6db/events.jsonl",
+   "events_sha256": "a856500b1284c425fe33071eeb072606c28f0a0587928b5d31120a5920eacb30",
+   "manifest": "datasets/sec-ins-forward-20261023-20261023-fe501abcd6db/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261026-20261026-bc8b7373a4a3",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-26",
+    "start": "2026-10-26"
+   },
+   "status": "COMPLETE",
+   "record_count": 297,
+   "quarantine_count": 0,
+   "created_at": "2026-10-30T04:17:16+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261026-20261026-bc8b7373a4a3/events.jsonl",
+   "events_sha256": "dbfbe021f6b6d450e9f4a1f18e9ad995c93011a20784234f66499c1f75251523",
+   "manifest": "datasets/sec-ins-forward-20261026-20261026-bc8b7373a4a3/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261027-20261027-d3aa6bfbee16",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-27",
+    "start": "2026-10-27"
+   },
+   "status": "COMPLETE",
+   "record_count": 341,
+   "quarantine_count": 0,
+   "created_at": "2026-10-30T04:18:33+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261027-20261027-d3aa6bfbee16/events.jsonl",
+   "events_sha256": "dd1dfebb013966b0229f21e5e7ba863270758f5ca6640134eec1276e5190b874",
+   "manifest": "datasets/sec-ins-forward-20261027-20261027-d3aa6bfbee16/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261028-20261028-3bd994aeaa16",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-28",
+    "start": "2026-10-28"
+   },
+   "status": "COMPLETE",
+   "record_count": 238,
+   "quarantine_count": 0,
+   "created_at": "2026-10-30T04:19:23+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261028-20261028-3bd994aeaa16/events.jsonl",
+   "events_sha256": "f16d2444d69299655a97f783d3b1ae918c2a3d162ea4d72c7210b268ab2264ff",
+   "manifest": "datasets/sec-ins-forward-20261028-20261028-3bd994aeaa16/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261029-20261029-acb928844a89",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-29",
+    "start": "2026-10-29"
+   },
+   "status": "COMPLETE",
+   "record_count": 262,
+   "quarantine_count": 0,
+   "created_at": "2026-10-30T04:20:17+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261029-20261029-acb928844a89/events.jsonl",
+   "events_sha256": "39081577342a16908d190bdb75387dbef3c95deb264081912d3225052772ae16",
+   "manifest": "datasets/sec-ins-forward-20261029-20261029-acb928844a89/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261030-20261030-16894899c74e",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-30",
+    "start": "2026-10-30"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-10-30T04:20:18+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261030-20261030-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-ins-forward-20261030-20261030-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261030-20261030-3ba9c7642e4d",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-10-30",
+    "start": "2026-10-30"
+   },
+   "status": "COMPLETE",
+   "record_count": 318,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T04:30:57+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261030-20261030-3ba9c7642e4d/events.jsonl",
+   "events_sha256": "b35c67e1a497a20f61a295e1ae5ddef6849c2817389fcc94b6e5364298722e2d",
+   "manifest": "datasets/sec-ins-forward-20261030-20261030-3ba9c7642e4d/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261102-20261102-0e87bee19bc4",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-02",
+    "start": "2026-11-02"
+   },
+   "status": "COMPLETE",
+   "record_count": 462,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T04:39:58+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261102-20261102-0e87bee19bc4/events.jsonl",
+   "events_sha256": "e0ba833c920b458ef0a54b3e32aaebcdaa1c2fcdd2a8e40a377ff1bdc35b4b87",
+   "manifest": "datasets/sec-ins-forward-20261102-20261102-0e87bee19bc4/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261103-20261103-7fb4b0b3d753",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-03",
+    "start": "2026-11-03"
+   },
+   "status": "COMPLETE",
+   "record_count": 820,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T04:56:10+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261103-20261103-7fb4b0b3d753/events.jsonl",
+   "events_sha256": "073ba342c553ca5647386fbca79b23a141d4c9f5e21aaf8cc56d66a3e4d7e798",
+   "manifest": "datasets/sec-ins-forward-20261103-20261103-7fb4b0b3d753/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261104-20261104-05c36296d79b",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-04",
+    "start": "2026-11-04"
+   },
+   "status": "COMPLETE",
+   "record_count": 603,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T05:07:04+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261104-20261104-05c36296d79b/events.jsonl",
+   "events_sha256": "b89dbdda9d52240361beff56dace34245213c5ca4ed740ef5c40a0aeb4d8318d",
+   "manifest": "datasets/sec-ins-forward-20261104-20261104-05c36296d79b/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261105-20261105-a3843b51f9db",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-05",
+    "start": "2026-11-05"
+   },
+   "status": "COMPLETE",
+   "record_count": 442,
+   "quarantine_count": 1,
+   "created_at": "2026-11-09T05:18:15+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261105-20261105-a3843b51f9db/events.jsonl",
+   "events_sha256": "83b12efb0f6c129abdc08ad19fd65df45508d54c46c3bcf14d428508542865ec",
+   "manifest": "datasets/sec-ins-forward-20261105-20261105-a3843b51f9db/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261106-20261106-9813401a8977",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-06",
+    "start": "2026-11-06"
+   },
+   "status": "COMPLETE",
+   "record_count": 514,
+   "quarantine_count": 1,
+   "created_at": "2026-11-09T05:27:24+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261106-20261106-9813401a8977/events.jsonl",
+   "events_sha256": "73abbeed7c0bf1b2a8113b8dad1bfc4c3b0d23ad0cae8a0f669279a369b194d1",
+   "manifest": "datasets/sec-ins-forward-20261106-20261106-9813401a8977/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261109-20261109-16894899c74e",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-09",
+    "start": "2026-11-09"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-11-09T05:27:25+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261109-20261109-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-ins-forward-20261109-20261109-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261109-20261109-e9c505f41c48",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-09",
+    "start": "2026-11-09"
+   },
+   "status": "COMPLETE",
+   "record_count": 485,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T03:36:43+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261109-20261109-e9c505f41c48/events.jsonl",
+   "events_sha256": "fab087c3c407c42a107ac4745fd93062890bfe934a84015ce1890c82d3b047c6",
+   "manifest": "datasets/sec-ins-forward-20261109-20261109-e9c505f41c48/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261110-20261110-a2a86e642db7",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-10",
+    "start": "2026-11-10"
+   },
+   "status": "COMPLETE",
+   "record_count": 555,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T03:38:45+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261110-20261110-a2a86e642db7/events.jsonl",
+   "events_sha256": "cbf2216803e50874b6561fbbcfb3ce69f20a6c8555612f2be419d3fb01787b95",
+   "manifest": "datasets/sec-ins-forward-20261110-20261110-a2a86e642db7/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261112-20261112-75b3d2f25d96",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-12",
+    "start": "2026-11-12"
+   },
+   "status": "COMPLETE",
+   "record_count": 841,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T03:41:40+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261112-20261112-75b3d2f25d96/events.jsonl",
+   "events_sha256": "b8bcb2491a39c965ead0f57a2a484d1531345ed560a85866f51206172b57709e",
+   "manifest": "datasets/sec-ins-forward-20261112-20261112-75b3d2f25d96/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261113-20261113-c656da62f692",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-13",
+    "start": "2026-11-13"
+   },
+   "status": "COMPLETE",
+   "record_count": 675,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T03:44:11+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261113-20261113-c656da62f692/events.jsonl",
+   "events_sha256": "f8f0529522705162caf602107d3966f73c09e53ab5d33c4a3e57fade2f2efa27",
+   "manifest": "datasets/sec-ins-forward-20261113-20261113-c656da62f692/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261116-20261116-c936ad659420",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-16",
+    "start": "2026-11-16"
+   },
+   "status": "COMPLETE",
+   "record_count": 624,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T03:46:35+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261116-20261116-c936ad659420/events.jsonl",
+   "events_sha256": "3df82ac21411034ea0289de3a291f1536fc075ef2de88de95db08b068e4ea10c",
+   "manifest": "datasets/sec-ins-forward-20261116-20261116-c936ad659420/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261117-20261117-cb7d2887005a",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-17",
+    "start": "2026-11-17"
+   },
+   "status": "COMPLETE",
+   "record_count": 1047,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T03:50:14+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261117-20261117-cb7d2887005a/events.jsonl",
+   "events_sha256": "92406a19567f8f50b69f2ba89435b16cc55ad35fc308a4f50ac761863e9bb8c3",
+   "manifest": "datasets/sec-ins-forward-20261117-20261117-cb7d2887005a/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261118-20261118-6e64cb245eca",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-18",
+    "start": "2026-11-18"
+   },
+   "status": "COMPLETE",
+   "record_count": 762,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T03:52:52+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261118-20261118-6e64cb245eca/events.jsonl",
+   "events_sha256": "d49898f84b768ccd863d397d1d5749a359979c03a15f2b2d37ce5f5be1f20575",
+   "manifest": "datasets/sec-ins-forward-20261118-20261118-6e64cb245eca/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261119-20261119-22068c548d84",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-19",
+    "start": "2026-11-19"
+   },
+   "status": "COMPLETE",
+   "record_count": 578,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T03:54:54+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261119-20261119-22068c548d84/events.jsonl",
+   "events_sha256": "9623806f3a69034a1cf971fbed08c77da276b9ac05fdf92e43fa09077cd78504",
+   "manifest": "datasets/sec-ins-forward-20261119-20261119-22068c548d84/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261120-20261120-9a831dc2274a",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-20",
+    "start": "2026-11-20"
+   },
+   "status": "COMPLETE",
+   "record_count": 593,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T03:57:02+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261120-20261120-9a831dc2274a/events.jsonl",
+   "events_sha256": "e968a6a931ad1f30f06a9bdab796c6f9f400fb14764606386a683e193caea9bb",
+   "manifest": "datasets/sec-ins-forward-20261120-20261120-9a831dc2274a/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261123-20261123-aee4222dd049",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-23",
+    "start": "2026-11-23"
+   },
+   "status": "COMPLETE",
+   "record_count": 647,
+   "quarantine_count": 0,
+   "created_at": "2026-11-24T03:59:18+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261123-20261123-aee4222dd049/events.jsonl",
+   "events_sha256": "64c3742390c02c92b3b424310d35cf53de083adce97fa9e1743a4c70ec9562d6",
+   "manifest": "datasets/sec-ins-forward-20261123-20261123-aee4222dd049/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261124-20261124-d3b9fd277285",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-24",
+    "start": "2026-11-24"
+   },
+   "status": "COMPLETE",
+   "record_count": 662,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:04:56+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261124-20261124-d3b9fd277285/events.jsonl",
+   "events_sha256": "afc0757d7f1feed44b2ce373d6630e09b99d3b41d38dc978a1df509fca37baf0",
+   "manifest": "datasets/sec-ins-forward-20261124-20261124-d3b9fd277285/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261125-20261125-16894899c74e",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-25",
+    "start": "2026-11-25"
+   },
+   "status": "INCOMPLETE",
+   "record_count": 0,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T03:04:58+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261125-20261125-16894899c74e/events.jsonl",
+   "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "manifest": "datasets/sec-ins-forward-20261125-20261125-16894899c74e/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261125-20261125-25fc633798e6",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-25",
+    "start": "2026-11-25"
+   },
+   "status": "COMPLETE",
+   "record_count": 530,
+   "quarantine_count": 0,
+   "created_at": "2026-11-26T04:37:46+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261125-20261125-25fc633798e6/events.jsonl",
+   "events_sha256": "6c2b1b38b8ee8e3561b21ef3eb99596326ee2527437030c542e1b8e3c9cccdb7",
+   "manifest": "datasets/sec-ins-forward-20261125-20261125-25fc633798e6/manifest.json"
+  },
+  {
+   "dataset_id": "sec-ins-forward-20261127-20261127-ad96dd745d07",
+   "source": "sec",
+   "family": "INS",
+   "environment": "FORWARD",
+   "window": {
+    "basis": "EDGAR filing date (daily form index date), inclusive",
+    "end": "2026-11-27",
+    "start": "2026-11-27"
+   },
+   "status": "COMPLETE",
+   "record_count": 250,
+   "quarantine_count": 0,
+   "created_at": "2026-12-07T01:22:03+00:00",
+   "parser_version": "sec-parser/2",
+   "schema_version": "sec-event/2",
+   "events": "datasets/sec-ins-forward-20261127-20261127-ad96dd745d07/events.jsonl",
+   "events_sha256": "e3bf7e2b9c0ed12b8011cba0f04f1919833046e38ba0c8a02898940c2d76beb2",
+   "manifest": "datasets/sec-ins-forward-20261127-20261127-ad96dd745d07/manifest.json"
+  }
+ ]
+}

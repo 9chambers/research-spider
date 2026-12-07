@@ -1,0 +1,4 @@
+RETRACTED 2026-10-07 by the assistant.
+Reason: built before EDGAR published the 2026-10-07 daily index; status COMPLETE with 0 events was wrong (index_dates empty).
+Fix: research.build_dataset now marks a recent business day without a read index INCOMPLETE ("not published yet").
+The files are kept unchanged here for the record.

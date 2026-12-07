@@ -1,0 +1,174 @@
+<SEC-DOCUMENT>0000357301-15-000015.txt : 20151127
+<SEC-HEADER>0000357301-15-000015.hdr.sgml : 20151126
+<ACCEPTANCE-DATETIME>20151127123050
+ACCESSION NUMBER:		0000357301-15-000015
+CONFORMED SUBMISSION TYPE:	4/A
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20151120
+FILED AS OF DATE:		20151127
+DATE AS OF CHANGE:		20151127
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			TRUSTCO BANK CORP N Y
+		CENTRAL INDEX KEY:			0000357301
+		STANDARD INDUSTRIAL CLASSIFICATION:	STATE COMMERCIAL BANKS [6022]
+		IRS NUMBER:				141630287
+		STATE OF INCORPORATION:			NY
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		5 SARNOWSKI DRIVE
+		CITY:			GLENVILLE
+		STATE:			NY
+		ZIP:			12302
+		BUSINESS PHONE:		5183773311
+
+	MAIL ADDRESS:	
+		STREET 1:		5 SARNOWSKI DRIVE
+		CITY:			GLENVILLE
+		STATE:			NY
+		ZIP:			12302
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Parvis Sharon J
+		CENTRAL INDEX KEY:			0001321404
+
+	FILING VALUES:
+		FORM TYPE:		4/A
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-10592
+		FILM NUMBER:		151257688
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O TRUSTCO BANK CORP NY
+		STREET 2:		5 SARNOWSKI DRIVE
+		CITY:			GLENVILLE
+		STATE:			NY
+		ZIP:			12302
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4/A
+<SEQUENCE>1
+<FILENAME>primary_doc.xml
+<DESCRIPTION>PRIMARY DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0306</schemaVersion>
+
+    <documentType>4/A</documentType>
+
+    <periodOfReport>2015-11-20</periodOfReport>
+
+    <dateOfOriginalSubmission>2015-11-24</dateOfOriginalSubmission>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0000357301</issuerCik>
+        <issuerName>TRUSTCO BANK CORP N Y</issuerName>
+        <issuerTradingSymbol>TRST</issuerTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001321404</rptOwnerCik>
+            <rptOwnerName>Parvis Sharon J</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerStreet1>C/O TRUSTCO BANK CORP NY</rptOwnerStreet1>
+            <rptOwnerStreet2>5 SARNOWSKI DRIVE</rptOwnerStreet2>
+            <rptOwnerCity>GLENVILLE</rptOwnerCity>
+            <rptOwnerState>NY</rptOwnerState>
+            <rptOwnerZipCode>12302</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>VP &amp; ASSISTANT SECRETARY</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle>
+                <value>RESTRICTED STOCK UNIT</value>
+            </securityTitle>
+            <conversionOrExercisePrice>
+                <value>0</value>
+                <footnoteId id="F1"/>
+            </conversionOrExercisePrice>
+            <transactionDate>
+                <value>2015-11-20</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>M</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness>
+                <value></value>
+            </transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>1300</value>
+                    <footnoteId id="F3"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>D</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <exerciseDate>
+                <footnoteId id="F2"/>
+            </exerciseDate>
+            <expirationDate>
+                <footnoteId id="F2"/>
+            </expirationDate>
+            <underlyingSecurity>
+                <underlyingSecurityTitle>
+                    <value>COMMON</value>
+                </underlyingSecurityTitle>
+                <underlyingSecurityShares>
+                    <value>1300</value>
+                </underlyingSecurityShares>
+            </underlyingSecurity>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>0</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </derivativeTransaction>
+    </derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Each restricted stock unit represents a contingent right to receive a payment in cash equal to the value of one share of Issuer Common Stock on the settlement date.</footnote>
+        <footnote id="F2">The restricted stock units &quot;vested&quot; in whole November 20, 2015 and were settled in cash.</footnote>
+        <footnote id="F3">Original filing showed 1,300 shares acquired, when in actuality should have been 1,300 shares disposed.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>By Power of Attorney, Michael M. Ozimek</signatureName>
+        <signatureDate>2015-11-27</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,184 @@
+<SEC-DOCUMENT>0001213900-26-124322.txt : 20261127
+<SEC-HEADER>0001213900-26-124322.hdr.sgml : 20261127
+<ACCEPTANCE-DATETIME>20261127070755
+ACCESSION NUMBER:		0001213900-26-124322
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261112
+FILED AS OF DATE:		20261127
+DATE AS OF CHANGE:		20261127
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			HOO VOON HIM
+		CENTRAL INDEX KEY:			0001912875
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-41678
+		FILM NUMBER:		261602904
+
+	MAIL ADDRESS:	
+		STREET 1:		276 5TH AVENUE
+		STREET 2:		SUITE 704 #739
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10001
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			VCI Global Ltd
+		CENTRAL INDEX KEY:			0001930510
+		STANDARD INDUSTRIAL CLASSIFICATION:	SERVICES-FACILITIES SUPPORT MANAGEMENT SERVICES [8744]
+		ORGANIZATION NAME:           	07 Trade & Services
+		EIN:				000000000
+		STATE OF INCORPORATION:			N8
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		SUITE 33.03 OF LEVEL 33, MENARA EXCHANGE
+		STREET 2:		106, LINGKARAN TRX, TUN RAZAK EXCHANGE
+		CITY:			KUALA LUMPUR
+		PROVINCE COUNTRY:   	N8
+		ZIP:			55188
+		BUSINESS PHONE:		603 2201 5249
+
+	MAIL ADDRESS:	
+		ADDRESS IS A NON US LOCATION: 	YES
+		STREET 1:		SUITE 33.03 OF LEVEL 33, MENARA EXCHANGE
+		STREET 2:		106, LINGKARAN TRX, TUN RAZAK EXCHANGE
+		CITY:			KUALA LUMPUR
+		PROVINCE COUNTRY:   	N8
+		ZIP:			55188
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-11-12</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0001930510</issuerCik>
+        <issuerName>VCI Global Ltd</issuerName>
+        <issuerTradingSymbol>VCIG</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001912875</rptOwnerCik>
+            <rptOwnerName>HOO VOON HIM</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>true</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>SUITE 33.03 OF LEVEL 33, 106, LINGKARAN</rptOwnerStreet1>
+            <rptOwnerStreet2>TRX, TUN RAZAK EXCHANGE</rptOwnerStreet2>
+            <rptOwnerCity>KUALA LUMPUR</rptOwnerCity>
+            <rptOwnerNonUSStateTerritory></rptOwnerNonUSStateTerritory>
+            <rptOwnerCountry>N8</rptOwnerCountry>
+            <rptOwnerZipCode>55188</rptOwnerZipCode>
+            <rptOwnerStateDescription>MALAYSIA</rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>CEO and Director</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>0</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Ordinary Shares</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-11-12</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionTimeliness></transactionTimeliness>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>26316</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>0</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>45302</value>
+                    <footnoteId id="F2"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Ordinary Shares</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>1</value>
+                    <footnoteId id="F3"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>By VCI Equity Fund Limited</value>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents 26,316 ordinary shares issued by the Issuer to the reporting person as a bonus share award in recognition of the reporting person's services as a C-level officer of the Issuer, for no cash consideration. The shares were fully vested upon issuance. The issuance was approved by the Issuer's board of directors and is exempt from Section 16(b) pursuant to Rule 16b-3(d)(1).</footnote>
+        <footnote id="F2">Based on 18,986 ordinary shares held directly after the reverse split on November 2, 2026 and as reported on the reporting person's Form 4 filed October 5, 2026, plus the 26,316 shares reported herein.</footnote>
+        <footnote id="F3">1 ordinary share is directly owned by VCI Equity Fund Limited and may be deemed beneficially owned by Hoo Voon Him. Hoo Voon Him is the sole shareholder of VCI Equity Fund Limited.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Hoo Voon Him</signatureName>
+        <signatureDate>2026-11-27</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

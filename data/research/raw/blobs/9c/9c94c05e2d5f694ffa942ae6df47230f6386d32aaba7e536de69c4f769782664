@@ -1,0 +1,175 @@
+<SEC-DOCUMENT>0001193125-26-443696.txt : 20261102
+<SEC-HEADER>0001193125-26-443696.hdr.sgml : 20261102
+<ACCEPTANCE-DATETIME>20261102161947
+ACCESSION NUMBER:		0001193125-26-443696
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20261030
+FILED AS OF DATE:		20261102
+DATE AS OF CHANGE:		20261102
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			Beall Pamela K.M.
+		CENTRAL INDEX KEY:			0001067429
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-11290
+		FILM NUMBER:		261512645
+
+	MAIL ADDRESS:	
+		STREET 1:		450 S. ORANGE AVE.
+		STREET 2:		SUITE 900
+		CITY:			ORLANDO
+		STATE:			FL
+
+	FORMER NAME:	
+		FORMER CONFORMED NAME:	BEALL PAMELA KM
+		DATE OF NAME CHANGE:	19980803
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			NNN REIT, INC.
+		CENTRAL INDEX KEY:			0000751364
+		STANDARD INDUSTRIAL CLASSIFICATION:	REAL ESTATE INVESTMENT TRUSTS [6798]
+		ORGANIZATION NAME:           	05 Real Estate & Construction
+		EIN:				561431377
+		STATE OF INCORPORATION:			MD
+		FISCAL YEAR END:			1231
+
+	BUSINESS ADDRESS:	
+		STREET 1:		450 S ORANGE AVE
+		STREET 2:		SUITE 900
+		CITY:			ORLANDO
+		STATE:			FL
+		ZIP:			32801
+		BUSINESS PHONE:		407-265-7348
+
+	MAIL ADDRESS:	
+		STREET 1:		450 SOUTH ORANGE AVE
+		STREET 2:		SUITE 900
+		CITY:			ORLANDO
+		STATE:			FL
+		ZIP:			32801
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	NATIONAL RETAIL PROPERTIES, INC.
+		DATE OF NAME CHANGE:	20060501
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	COMMERCIAL NET LEASE REALTY INC
+		DATE OF NAME CHANGE:	19930510
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	CNL REALTY INVESTORS INC /DE/
+		DATE OF NAME CHANGE:	19930429
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>ownership.xml
+<DESCRIPTION>4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0609</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2026-10-30</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000751364</issuerCik>
+        <issuerName>NNN REIT, INC.</issuerName>
+        <issuerTradingSymbol>NNN</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001067429</rptOwnerCik>
+            <rptOwnerName>Beall Pamela K.M.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>450 S. ORANGE AVE., SUITE 900</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>ORLANDO</rptOwnerCity>
+            <rptOwnerState>FL</rptOwnerState>
+            <rptOwnerZipCode>32801</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>true</isDirector>
+            <isOfficer>false</isOfficer>
+            <isTenPercentOwner>false</isTenPercentOwner>
+            <isOther>false</isOther>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2026-10-30</value>
+            </transactionDate>
+            <deemedExecutionDate>
+                <value>2026-10-30</value>
+            </deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>false</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>963</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <value>41.52</value>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>38333</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>I</value>
+                </directOrIndirectOwnership>
+                <natureOfOwnership>
+                    <value>Family Trust</value>
+                </natureOfOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Shares were acquired pursuant to a stock award under the NNN REIT 2017 Performance Incentive Plan, as amended by Amendment No. 1 in 2023, in a transacton 16-b.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>/s/ Pamela K.M. Beall</signatureName>
+        <signatureDate>2026-11-02</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>
